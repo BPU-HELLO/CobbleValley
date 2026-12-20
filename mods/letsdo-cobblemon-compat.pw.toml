@@ -1,0 +1,13 @@
+name = "Let's Do, Cobblemon! - Farm & Charm/Bakery Compat"
+filename = "letsdo-cobblemon-compat-0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hxbH4GPT/versions/CuuFuBY6/letsdo-cobblemon-compat-0.2.jar"
+hash-format = "sha512"
+hash = "94b93bb2f39a813bc6e144d9c2942abb3ccd1b6fdff90be3bfeea48a0f76c080d354f2f2c56eb7b2bfed7106fc79b599b4d1c8e05e1e5624125b2249fd130e5d"
+
+[update]
+[update.modrinth]
+mod-id = "hxbH4GPT"
+version = "CuuFuBY6"

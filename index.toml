@@ -111,6 +111,11 @@ hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
 preserve = true
 
 [[files]]
+file = "config/create-server.toml"
+hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
+preserve = true
+
+[[files]]
 file = "config/defaultoptions-common.toml"
 hash = "c66415e4ab330ab9621233c00c54a6600771cd928d53950108cc61918a6c0f99"
 preserve = true
@@ -9815,7 +9820,7 @@ preserve = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "b2e9e93c35b5cb67f3f96fbdb62de3d4d89b1a501a0f0304924e2c54862c0767"
+hash = "21d05904b92a7f664122863f31ee81966c79f77f9159565caa12d9cd86b42654"
 preserve = true
 
 [[files]]
@@ -10104,6 +10109,11 @@ hash = "27cff19ba001a00d1cf7900d94453e75dd6fce81c2edcbdacaacde967c53c6bc"
 preserve = true
 
 [[files]]
+file = "config/ftbteams-server.snbt"
+hash = "61b37c30c24d841f4d993e933df0d60f198fbcf06671a87a73b9a23f8434858d"
+preserve = true
+
+[[files]]
 file = "config/invmove.json"
 hash = "136d24f9c91bd78d88907a6dbf3487a9ddfd50fa8c65d60e07f32bfced1c34fa"
 preserve = true
@@ -10135,7 +10145,7 @@ preserve = true
 
 [[files]]
 file = "config/invmove/unrecognized.json"
-hash = "e456e514f5dfbbb4e577ffd5d91b744f385dbdc8e2b5cdd67fd73cb50e0c99d1"
+hash = "85c49cdbb9783a946d2a5cc6c1454b59756f59ad9e088226b020fea074da921d"
 preserve = true
 
 [[files]]
@@ -10254,6 +10264,11 @@ hash = "b93efb452b74d100f254258571c74e3b06d598cb1522c51a05259f6e52b28058"
 preserve = true
 
 [[files]]
+file = "config/jei/server/world/default/jei-server.ini"
+hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
+preserve = true
+
+[[files]]
 file = "config/konkrete/locals/de_de.local"
 hash = "79a34cfd15c2d9c06498dc221be79279507d9b57666cd44f8d2c2cf95d3582ef"
 preserve = true
@@ -10351,6 +10366,11 @@ preserve = true
 [[files]]
 file = "config/numismatics-common.toml"
 hash = "67330b19e5cdf7d84377cb760a6f01b1e60c0ab6f3d92c10c38f5d4af4475c68"
+preserve = true
+
+[[files]]
+file = "config/numismatics-server.toml"
+hash = "0066e12634bdec56ed5c794f1cce2e9d5d315ed6dc8dd76ee9ce48fecb5854bd"
 preserve = true
 
 [[files]]
@@ -10598,8 +10618,48 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "152a0b17b9ad3ec2060af66b7a52ebe12302a938248ae2068415af6cbf540036"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/ko_kr.json"
+hash = "44b3a890d377fab1784205d1fc057acf265baf05d8277edd2c5d688c35e191c5"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/shipping_bin.json"
+hash = "8374809db67c32071ae410436bdcc0cc93ef4ae86eeac2e4f9ae4e7bf413e96a"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/shipping_bin_base.json"
+hash = "9a3435cfb98160a42213f61cf8666e6e684bf162f8fd728686a5dade188c8ad9"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/shipping_bin.json"
+hash = "8374809db67c32071ae410436bdcc0cc93ef4ae86eeac2e4f9ae4e7bf413e96a"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/shipping_bin_front.png"
+hash = "4a7381b651f039b09c17352099d4b2927ecff398aaea39b8856a597a760e2935"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/shipping_bin_inside.png"
+hash = "378397411c09d5791181ebcd007a0674eebe173a07657b5fa38df6445403c4ad"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/shipping_bin_produce.png"
+hash = "b653b0b958a9df5d59811e5853d13d5b49f7837938652e0cc6f9a6386816d86f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/shipping_bin_side.png"
+hash = "5e337998d240e2f314e2629b8acf69aea0ba6346d14aba076432cdd72ccbb2e9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/shipping_bin_top.png"
+hash = "5e337998d240e2f314e2629b8acf69aea0ba6346d14aba076432cdd72ccbb2e9"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/example_item.png"
@@ -10608,6 +10668,14 @@ hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 [[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
+
+[[files]]
+file = "kubejs/client_scripts/shipping_bin.js"
+hash = "7db33ca6902f75ce0f7e1f93229ddbeb41fd6ed2e03fb67665a68790259c0768"
+
+[[files]]
+file = "kubejs/client_scripts/tooltip_frames.js"
+hash = "533e710ac95d36099d76e283a533204ae68c05ebe30d41747f08a751864dc303"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -10622,8 +10690,20 @@ file = "kubejs/config/web_server.json"
 hash = "5c748fbe87a9ffd1d159ee3dbd04acce089c004f8e052186d2c1fb404be3222f"
 
 [[files]]
+file = "kubejs/server_scripts/shipping_bin.js"
+hash = "2370a8dc2daf82547f62fe702e8234d68eea6c64fcbdda92b41e620f23171147"
+
+[[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
+
+[[files]]
+file = "kubejs/startup_scripts/shipping_bin.js"
+hash = "0452f3180d5d1244bc8bf5667710bb6c6c0d377c32212ef5f3b9478bf1090550"
+
+[[files]]
+file = "kubejs/startup_scripts/shipping_prices.js"
+hash = "94046beac64defc0082c5c5757fe5014710b7982d5f2fcde9115b4aba5b38d1a"
 
 [[files]]
 file = "mods/advanced-core-info.pw.toml"

@@ -19,12 +19,14 @@
     "xaero.common.gui.GuiWaypoints": false,
     "net.minecraft.client.gui.screens.PauseScreen": false,
     "net.minecraft.client.gui.screens.options.OptionsScreen": false,
-    "net.minecraft.client.gui.screens.options.LanguageSelectScreen": false
+    "net.minecraft.client.gui.screens.options.LanguageSelectScreen": false,
+    "dev.latvian.mods.kubejs.gui.KubeJSScreen": false
   },
   "hideBackground": {
     "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
     "com.cobblemon.mod.common.client.gui.summary.Summary": true,
     "com.cobblemon.mod.common.client.gui.pokedex.PokedexGUI": true,
-    "dev.emi.emi.screen.RecipeScreen": true
+    "dev.emi.emi.screen.RecipeScreen": true,
+    "dev.latvian.mods.kubejs.gui.KubeJSScreen": true
   }
 }

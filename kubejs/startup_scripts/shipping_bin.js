@@ -1,0 +1,17 @@
+// 출하함 블록: 물건을 넣어 두면 다음 날 아침 6시에 팔려서 동전으로 바뀌어요 (판매는 server_scripts/shipping_bin.js)
+// 'cardinal' = 놓을 때 밀 문양 앞면이 나를 봐요. 모양은 assets/kubejs/models/block/shipping_bin_base.json (윗면이 트인 상자)
+StartupEvents.registry('block', (event) => {
+  event.create('kubejs:shipping_bin', 'cardinal')
+    .woodSoundType()
+    .hardness(2.0)
+    .resistance(3.0)
+    .notSolid()
+    .tagBlock('minecraft:mineable/axe')
+    .blockEntity((be) => {
+      be.inventory('inventory', ['up', 'down', 'north', 'south', 'east', 'west'], 9, 3)
+      be.rightClickOpensInventory('inventory')
+      be.serverTicking()
+      be.tickFrequency(20)
+    })
+    .parentModel('kubejs:block/shipping_bin_base')
+})

@@ -9581,7 +9581,7 @@ hash = "70074e17491ae047e10c5a80458bf885c4ce8957bc27681a3b9db81a9f82975e"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "091b884d5cc514338c8b0423e17b206dcff806e281dd517ee73818d348fe0586"
+hash = "3d89f3624c101240ace1449327a72dc5200203a3b42daa694b99ca2a273991d8"
 
 [[files]]
 file = "config/dungeonconfig/dungeonconfig.json5"

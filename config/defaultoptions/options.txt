@@ -51,7 +51,7 @@ narratorHotkey:true
 resourcePacks:["mod_resources","vanilla","fabric"]
 incompatibleResourcePacks:[]
 lastServer:
-lang:en_us
+lang:ko_kr
 chatVisibility:0
 chatOpacity:1.0
 chatLineSpacing:0.0

@@ -9582,7 +9582,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "70074e17491ae047e10c5a80458bf885c4ce8957bc27681a3b9db81a9f82975e"
+hash = "cbd9bc27c8592f24a777464dd88c6d7158b8f2de7569c39f41d5e1f6d3f6f9ae"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -9820,7 +9820,7 @@ preserve = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "21d05904b92a7f664122863f31ee81966c79f77f9159565caa12d9cd86b42654"
+hash = "505932f6115f9157a3120360911f0d2560308fe333a1ad4ebc7cd45d2c28838f"
 preserve = true
 
 [[files]]
@@ -10109,6 +10109,51 @@ hash = "27cff19ba001a00d1cf7900d94453e75dd6fce81c2edcbdacaacde967c53c6bc"
 preserve = true
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapters/cook.snbt"
+hash = "db04c51ca9a0c356075b6ec6e6227073c9af551e82b06b9dc03cdbf1906a6af4"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapters/farm.snbt"
+hash = "6de0a9ffd5b7adfee7654f8eafae9637b6f70cd53575b8cf56e2bf298dfc10b4"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapters/money.snbt"
+hash = "55d6f7f042f7ca596f2e8974c495a57ba1c8a3ba0c45a73b0bc1b0707017d3ed"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pokemon.snbt"
+hash = "10ece51bc651aafde9861c674a963b3e8b3e454b3f1f2eb71dfa59bfe0aa714c"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapters/start.snbt"
+hash = "46e1cf2c0485ddda017f786eed7d404095e26c1610f9615669e297fbe901d9fb"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "5c9c058dd7074f1bd6c5f9b7241968288a384a08f97b8a960cdebf817ac4c7a8"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "7cf8076b0e2313871295f5dfa12242651634757c2010e4d170452fb538e285f8"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/lang/ko_kr.snbt"
+hash = "130572abafe32c4458724935f04ee80730df72b4bb23a6d1abb4f58d790ed8cd"
+preserve = true
+
+[[files]]
 file = "config/ftbteams-server.snbt"
 hash = "61b37c30c24d841f4d993e933df0d60f198fbcf06671a87a73b9a23f8434858d"
 preserve = true
@@ -10145,7 +10190,7 @@ preserve = true
 
 [[files]]
 file = "config/invmove/unrecognized.json"
-hash = "85c49cdbb9783a946d2a5cc6c1454b59756f59ad9e088226b020fea074da921d"
+hash = "fe0c8235b5fbfa7e40e484f9ceda1a6c1b3313c3bd83407d773251bde8f30171"
 preserve = true
 
 [[files]]
@@ -10619,11 +10664,11 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "152a0b17b9ad3ec2060af66b7a52ebe12302a938248ae2068415af6cbf540036"
+hash = "9059b74e6ba4f4e4a64b4031c0009748c26dbd9c438df4307f915504df89f2fe"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ko_kr.json"
-hash = "44b3a890d377fab1784205d1fc057acf265baf05d8277edd2c5d688c35e191c5"
+hash = "2a32f86ded30062dca03f114c132f7a36f92e9627da1fe752cccdd38b2adf393"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/shipping_bin.json"
@@ -10671,7 +10716,7 @@ hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
 file = "kubejs/client_scripts/shipping_bin.js"
-hash = "7db33ca6902f75ce0f7e1f93229ddbeb41fd6ed2e03fb67665a68790259c0768"
+hash = "44b86bf94a2b0f5b241fe0add54e4395a77caa5ff11d01e7a4431d35a29dd956"
 
 [[files]]
 file = "kubejs/client_scripts/tooltip_frames.js"
@@ -10690,12 +10735,20 @@ file = "kubejs/config/web_server.json"
 hash = "5c748fbe87a9ffd1d159ee3dbd04acce089c004f8e052186d2c1fb404be3222f"
 
 [[files]]
+file = "kubejs/server_scripts/merchants.js"
+hash = "86ad419134ef2afaa398ea67d6a4dc7ee53032e0f5e0cf8977225af4f139b264"
+
+[[files]]
 file = "kubejs/server_scripts/shipping_bin.js"
 hash = "2370a8dc2daf82547f62fe702e8234d68eea6c64fcbdda92b41e620f23171147"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
+
+[[files]]
+file = "kubejs/startup_scripts/merchants.js"
+hash = "48de1c52bd9e030420aa0dbd36577dc54bc788dc2bdea1dda5b5f67169e1b131"
 
 [[files]]
 file = "kubejs/startup_scripts/shipping_bin.js"
@@ -10806,14 +10859,13 @@ hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
 
 [[files]]
-file = "mods/cobblemon-quests.pw.toml"
-hash = "101c2bab0ec74d4265cdb1fd9c2d2c3987773be3ecbb4bb7b759db47df8412ad"
-metafile = true
-
-[[files]]
 file = "mods/cobblemon.pw.toml"
 hash = "63338ce7e20f31e1aef44bf82ea0377dc66ae2dfc5724ad4617e5212e09235e0"
 metafile = true
+
+[[files]]
+file = "mods/cobblemon_quests-[1.21.1]-neoforge-1.2.0.jar"
+hash = "0ef2be6dbe077e53495aab6829b4e655c15276689a9a0ccd76f363a2ee8f1d5b"
 
 [[files]]
 file = "mods/connector.pw.toml"

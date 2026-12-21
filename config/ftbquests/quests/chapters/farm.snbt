@@ -1,0 +1,350 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "farm"
+	group: ""
+	icon: {
+		id: "minecraft:wheat"
+	}
+	id: "72CB4F5CBDBEB00A"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "1FDAFBC72C29727B"
+			rewards: [{
+				count: 4
+				id: "4A0B727431340A8F"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "14701AA782F82887"
+				item: { count: 1, id: "sereneseasons:calendar" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FDAFBC72C29727B"]
+			id: "454B9031D2C9DA13"
+			rewards: [
+				{
+					count: 4
+					id: "7EB7B4898A7225BF"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "00A2C069943B356B"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "3194EC9E2E57197D"
+				item: { count: 1, id: "farmersdelight:cabbage" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["454B9031D2C9DA13"]
+			id: "11B12D840C4E0775"
+			rewards: [
+				{
+					count: 4
+					id: "578364909B03D0D6"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3457F32E8F144DAE"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "559F6F0B8B24003B"
+				item: { count: 1, id: "farmersdelight:tomato" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11B12D840C4E0775"]
+			id: "055943D1138CED54"
+			rewards: [{
+				count: 2
+				id: "348AAD8640BF08DC"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "7410F9EAB3624C14"
+				item: { count: 1, id: "minecraft:carrot" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["055943D1138CED54"]
+			id: "1B027DB3B0E943E4"
+			rewards: [{
+				count: 2
+				id: "01A9A87C1390E086"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "6245B6058B07FCA9"
+				item: { count: 1, id: "minecraft:potato" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B027DB3B0E943E4"]
+			id: "6F3CDB099A4B8DDC"
+			rewards: [
+				{
+					count: 4
+					id: "700302CC1CE532FD"
+					item: {
+						count: 1
+						id: "farm_and_charm:barley_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5B590F4B5A57F005"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "773EE03E6D63B599"
+				item: { count: 1, id: "farm_and_charm:barley" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6F3CDB099A4B8DDC"]
+			id: "61E2DF666449EE9C"
+			rewards: [
+				{
+					count: 4
+					id: "112FC551B53E821D"
+					item: {
+						count: 1
+						id: "farm_and_charm:oat_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4250BA95DC4C7390"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "04B7E4394FB5C281"
+				item: { count: 1, id: "farm_and_charm:oat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["61E2DF666449EE9C"]
+			id: "25B9F1FC6DED0FE4"
+			rewards: [
+				{
+					count: 4
+					id: "24EA112B5FB9EAB7"
+					item: {
+						count: 1
+						id: "farm_and_charm:lettuce_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "36DA87534E579CC7"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "616D1F7C31AD16FF"
+				item: { count: 1, id: "farm_and_charm:lettuce" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["25B9F1FC6DED0FE4"]
+			id: "08E28C5366423BD9"
+			rewards: [
+				{
+					count: 4
+					id: "7EF5AB6951A1F8CD"
+					item: {
+						count: 1
+						id: "farm_and_charm:strawberry_seeds"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "44F20A3548D4635C"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "512FB65E33A38D99"
+				item: { count: 1, id: "farm_and_charm:strawberry" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["08E28C5366423BD9"]
+			id: "55048F7E0450DF30"
+			rewards: [{
+				count: 4
+				id: "280277950E181023"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "305C1C055E5FA6C7"
+					item: { count: 1, id: "minecraft:pumpkin" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4E8356772C04044F"
+					item: { count: 1, id: "minecraft:melon_slice" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["55048F7E0450DF30"]
+			id: "394B7F96E41F014C"
+			rewards: [
+				{
+					id: "6A66EC4350580B71"
+					item: {
+						count: 1
+						id: "kubejs:merchant_ticket_seed"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0178E85BC3D39B6D"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "5E291C7147250DB3"
+				item: { count: 1, id: "vinery:red_grape" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["394B7F96E41F014C"]
+			id: "21D0F0A6A1675C94"
+			rewards: [{
+				count: 8
+				id: "066F6FA0D2FE9ECA"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 64L
+				id: "48919FD8FF05E32E"
+				item: { count: 1, id: "minecraft:wheat" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+	]
+}

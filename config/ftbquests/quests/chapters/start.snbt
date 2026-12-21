@@ -1,0 +1,175 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "start"
+	group: ""
+	icon: {
+		id: "minecraft:oak_sapling"
+	}
+	id: "04419A67BF95302F"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4AD1584BCD4DDA3F"
+			rewards: [{
+				count: 16
+				id: "693DC736915F99C0"
+				item: {
+					count: 1
+					id: "minecraft:torch"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "55A34723D6B2CA7F"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AD1584BCD4DDA3F"]
+			id: "2F249F8CBE888B87"
+			rewards: [{
+				count: 4
+				id: "17DD33CBA2FF47A7"
+				item: {
+					count: 1
+					id: "minecraft:bread"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "284611D7D1EDA7C8"
+				item: { count: 1, id: "minecraft:chest" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F249F8CBE888B87"]
+			id: "162105F1319726EC"
+			rewards: [{
+				count: 5
+				id: "2B16B9C4D7CF7C5A"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "49A148BCFA119F3D"
+				type: "custom"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["162105F1319726EC"]
+			id: "3640EB97C79E3A94"
+			rewards: [{
+				count: 8
+				id: "146988438C7972A1"
+				item: {
+					count: 1
+					id: "minecraft:bone_meal"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5C70009D7A6D9C89"
+				item: { count: 1, id: "minecraft:wooden_hoe" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3640EB97C79E3A94"]
+			id: "15C0F923EC4FE46F"
+			rewards: [{
+				count: 2
+				id: "76E60D77BAFFDE02"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "03BAC389847A4F25"
+				item: { count: 1, id: "minecraft:wheat" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15C0F923EC4FE46F"]
+			id: "5E903400A584018E"
+			rewards: [{
+				count: 8
+				id: "409D98A80F8738FC"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "50174682F72684A6"
+				item: { count: 1, id: "kubejs:shipping_bin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E903400A584018E"]
+			id: "1B9B892AF0257728"
+			rewards: [{
+				count: 3
+				id: "04D8C658CC07C3F0"
+				item: {
+					count: 1
+					id: "cobblemon:potion"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3BAC001E5A39EFFE"
+				item: { count: 1, id: "numismatics:spur" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1B9B892AF0257728"]
+			id: "3C778039E4C6C90C"
+			rewards: [{
+				count: 8
+				id: "44AADB2774D5E356"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "minecraft:adventure/sleep_in_bed"
+				criterion: ""
+				id: "66F9A4D30A58D0B5"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+	]
+}

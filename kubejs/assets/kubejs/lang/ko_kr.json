@@ -1,3 +1,6 @@
 {
-  "block.kubejs.shipping_bin": "출하함"
+  "block.kubejs.shipping_bin": "출하함",
+  "item.kubejs.merchant_ticket_pokemon": "포켓몬 상인 초대권",
+  "item.kubejs.merchant_ticket_seed": "씨앗 상인 초대권",
+  "item.kubejs.merchant_ticket_general": "잡화 상인 초대권"
 }

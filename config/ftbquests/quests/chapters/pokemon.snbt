@@ -1,0 +1,256 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pokemon"
+	group: ""
+	icon: {
+		id: "cobblemon:poke_ball"
+	}
+	id: "3881DCBBD3B16E97"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "59720BA117D7B895"
+			rewards: [
+				{
+					id: "72EFCD83678134DB"
+					item: {
+						count: 1
+						id: "kubejs:merchant_ticket_pokemon"
+					}
+					type: "item"
+				}
+				{
+					count: 5
+					id: "4F2F0D704F22C8EB"
+					item: {
+						count: 1
+						id: "cobblemon:poke_ball"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6C9625A3B7773AC8"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59720BA117D7B895"]
+			id: "00433D61353DD3CD"
+			rewards: [{
+				count: 5
+				id: "2DE09AB2824868A3"
+				item: {
+					count: 1
+					id: "cobblemon:great_ball"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5C63F742982D8404"
+				type: "custom"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00433D61353DD3CD"]
+			id: "4D3BECDF3EDF2FFA"
+			rewards: [{
+				count: 5
+				id: "317364AA565A7BC5"
+				item: {
+					count: 1
+					id: "cobblemon:ultra_ball"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "58A5C1A53A542BBA"
+				type: "custom"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D3BECDF3EDF2FFA"]
+			id: "2AFE46585BD9FB31"
+			rewards: [{
+				count: 3
+				id: "02ECB0615C67F590"
+				item: {
+					count: 1
+					id: "cobblemon:potion"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2AEF69F41C149DA3"
+				type: "custom"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2AFE46585BD9FB31"]
+			id: "0ECEB9C53A6464FB"
+			rewards: [{
+				count: 3
+				id: "0F6743719FD1E2A4"
+				item: {
+					count: 1
+					id: "cobblemon:potion"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "45279D46A398B431"
+				type: "custom"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0ECEB9C53A6464FB"]
+			id: "3D393007B0AA0377"
+			rewards: [{
+				count: 3
+				id: "3A352C321DAD1028"
+				item: {
+					count: 1
+					id: "cobblemon:potion"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5DCD372EF2EAFD81"
+				type: "custom"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D393007B0AA0377"]
+			id: "33BBA9A9293D88E8"
+			rewards: [{
+				count: 4
+				id: "25921BAB260B993A"
+				item: {
+					count: 1
+					id: "cobblemon:exp_candy_s"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "56A5D37B58DBD960"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["33BBA9A9293D88E8"]
+			id: "1951E8FEB1EFCC50"
+			rewards: [{
+				count: 2
+				id: "2CE25C189DAD4BD2"
+				item: {
+					count: 1
+					id: "cobblemon:exp_candy_m"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4EABD3B02CDE87F6"
+				type: "custom"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1951E8FEB1EFCC50"]
+			id: "0968CDC960B386D8"
+			rewards: [{
+				id: "120115F3CA1231D6"
+				item: {
+					count: 1
+					id: "cobblemon:rare_candy"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "54AB6E93A5CD4C73"
+				type: "custom"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0968CDC960B386D8"]
+			id: "2BA3BC440E179E82"
+			rewards: [{
+				count: 4
+				id: "4FE5315A3B367973"
+				item: {
+					count: 1
+					id: "numismatics:spur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "0FB2642002D53304"
+				item: { count: 1, id: "cobblemon:red_apricorn" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2BA3BC440E179E82"]
+			id: "68DE43B58EC75A6C"
+			rewards: [{
+				count: 3
+				id: "49FB7DC90FCE00FB"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3BF31CC458F3C95C"
+				item: { count: 1, id: "cobblemon:poke_ball" }
+				only_from_crafting: true
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["68DE43B58EC75A6C"]
+			id: "06F1E550FE4F14B8"
+			rewards: [{
+				count: 3
+				id: "1C9E76D06FC570F1"
+				item: {
+					count: 1
+					id: "cobblemon:super_potion"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7B17366ADDA49F16"
+				type: "custom"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+	]
+}

@@ -1,0 +1,11 @@
+{
+ "cobbleworkers.ui.interact.rest": "쉬기",
+ "cobbleworkers.ui.rest.started": "포켓몬이 쉬고 있어요",
+ "cobbleworkers.ui.rest.stopped": "포켓몬이 다시 일해요",
+ "item.cobbleworkers.worker_inventory_selector": "일꾼 상자 고르개",
+ "item.cobbleworkers.worker_inventory_selector.tooltip.use": "상자에 우클릭하면 포켓몬이 물건을 넣을 상자로 골라요 (다시 누르면 취소)",
+ "item.cobbleworkers.worker_inventory_selector.tooltip.fallback": "고른 상자가 없으면 가까운 상자에 넣어요",
+ "cobbleworkers.inventory_selector.added": "포켓몬이 물건을 넣을 상자로 골랐어요",
+ "cobbleworkers.inventory_selector.removed": "고른 상자를 취소했어요",
+ "cobbleworkers.inventory_selector.out_of_range": "방목 블록에서 옆으로 %s칸, 위아래로 %s칸 안의 상자만 고를 수 있어요"
+}

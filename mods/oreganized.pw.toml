@@ -1,0 +1,13 @@
+name = "Oreganized"
+filename = "Oreganized 5.7.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2FJutzEL/versions/7XRFCBPV/Oreganized%205.7.0%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "5209a2cf1b62cd5dc69af84c70c474287974b75f01babdee787f48494f026be3a1315ead0af998efefe03dfd8d059e185ce91d92b2cc60f9135f7b50919dcb67"
+
+[update]
+[update.modrinth]
+mod-id = "2FJutzEL"
+version = "7XRFCBPV"

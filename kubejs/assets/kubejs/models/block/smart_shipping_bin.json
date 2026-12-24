@@ -1,0 +1,12 @@
+{
+ "parent": "kubejs:block/shipping_bin_base",
+ "textures": {
+  "particle": "kubejs:block/smart_shipping_bin_side",
+  "front": "kubejs:block/smart_shipping_bin_front",
+  "side": "kubejs:block/smart_shipping_bin_side",
+  "inside": "kubejs:block/smart_shipping_bin_inside",
+  "top": "kubejs:block/smart_shipping_bin_top",
+  "bottom": "minecraft:block/dark_oak_planks",
+  "produce": "kubejs:block/smart_shipping_bin_produce"
+ }
+}

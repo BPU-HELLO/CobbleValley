@@ -1,0 +1,22 @@
+{
+ "desc.seasonhud.fertility.always_winter": "늘 겨울인 곳",
+ "desc.seasonhud.fertility.fertile": "잘 자람",
+ "desc.seasonhud.fertility.infertile_biome": "작물이 안 자라는 곳",
+ "desc.seasonhud.fertility.underground": "지하",
+ "desc.seasonhud.location.custom": "직접 설정",
+ "desc.seasonhud.season.null": "오류",
+ "desc.seasonhud.season.null.mid": "중간 계절 오류",
+ "jm.minimap.info_slot.bottom": "아래",
+ "jm.minimap.info_slot.top": "위",
+ "menu.seasonhud.main.journeymap.options.button": "JourneyMap 설정",
+ "menu.seasonhud.season.fertilityReplacesSeason.button": "계절 대신 자람 정보",
+ "menu.seasonhud.season.fertilityReplacesSeason.tooltip": "계절 이름 대신 지금 작물이 자라는 정도를 보여 줘요\n\n생물 군계의 기본값과 다를 때만 작동해요",
+ "menu.seasonhud.season.scale.slider": "크기: ",
+ "menu.seasonhud.season.scale.tooltip": "미니맵이 없을 때 계절 글자의 크기",
+ "menu.seasonhud.season.serverSide.tooltip": "서버에서 정하는 설정이에요",
+ "menu.seasonhud.season.showFertility.button": "자람 정보 보기",
+ "menu.seasonhud.season.showFertility.tooltip": "지금 생물 군계에서 작물이 얼마나 잘 자라는지 보여 줘요",
+ "menu.seasonhud.season.showSubSeason.tooltip.error": "지금 계절 길이 %d일(%d틱)은 3으로 나누어떨어지지 않아요\n\n이 기능을 켜려면 'seasons.json'의 'seasonLength' 값을 3으로 나누어떨어지게 바꿔야 해요",
+ "minimap.info.seasonhud.season.description": "계절 표시",
+ "xaerominimap.seasonhud.infodisplay.fertility": "자람 정도"
+}

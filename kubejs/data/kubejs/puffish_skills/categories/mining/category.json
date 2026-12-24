@@ -1,0 +1,12 @@
+{
+ "unlocked_by_default": true,
+ "title": "채광",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:netherite_pickaxe"
+  }
+ },
+ "background": "minecraft:textures/block/stone.png",
+ "spent_points_limit": 12
+}

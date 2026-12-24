@@ -1,0 +1,12 @@
+{
+ "unlocked_by_default": true,
+ "title": "낚시",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:fishing_rod"
+  }
+ },
+ "background": "minecraft:textures/block/sand.png",
+ "spent_points_limit": 12
+}

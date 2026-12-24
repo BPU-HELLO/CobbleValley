@@ -1,0 +1,15 @@
+{
+ "id": [
+  "minecraft:wither_skeleton",
+  "minecraft:blaze",
+  "minecraft:magma_cube"
+ ],
+ "entityTypeTag": [],
+ "attachedElementalType": [
+  "Fire"
+ ],
+ "weakness": [],
+ "resistance": [],
+ "immune": [],
+ "ignoredByMoldBreaker": false
+}

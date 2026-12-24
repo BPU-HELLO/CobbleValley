@@ -1,0 +1,16 @@
+{
+ "item.sophisticatedstorage.chipped.alchemy_bench_upgrade": "Chipped: 연금술 작업대 기능",
+ "item.sophisticatedstorage.chipped.alchemy_bench_upgrade.tooltip": "기능 창에서 Chipped 연금술 작업대를 써요",
+ "item.sophisticatedstorage.chipped.botanist_workbench_upgrade": "Chipped: 식물학자 작업대 기능",
+ "item.sophisticatedstorage.chipped.botanist_workbench_upgrade.tooltip": "기능 창에서 Chipped 식물학자 작업대를 써요",
+ "item.sophisticatedstorage.chipped.carpenters_table_upgrade": "Chipped: 목수 작업대 기능",
+ "item.sophisticatedstorage.chipped.carpenters_table_upgrade.tooltip": "기능 창에서 Chipped 목수 작업대를 써요",
+ "item.sophisticatedstorage.chipped.glassblower_upgrade": "Chipped: 유리 세공대 기능",
+ "item.sophisticatedstorage.chipped.glassblower_upgrade.tooltip": "기능 창에서 Chipped 유리 세공대를 써요",
+ "item.sophisticatedstorage.chipped.loom_table_upgrade": "Chipped: 베틀 작업대 기능",
+ "item.sophisticatedstorage.chipped.loom_table_upgrade.tooltip": "기능 창에서 Chipped 베틀 작업대를 써요",
+ "item.sophisticatedstorage.chipped.mason_table_upgrade": "Chipped: 석공 작업대 기능",
+ "item.sophisticatedstorage.chipped.mason_table_upgrade.tooltip": "기능 창에서 Chipped 석공 작업대를 써요",
+ "item.sophisticatedstorage.chipped.tinkering_table_upgrade": "Chipped: 땜장이 작업대 기능",
+ "item.sophisticatedstorage.chipped.tinkering_table_upgrade.tooltip": "기능 창에서 Chipped 땜장이 작업대를 써요"
+}

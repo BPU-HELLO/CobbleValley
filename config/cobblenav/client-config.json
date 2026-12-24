@@ -1,0 +1,18 @@
+{
+  "screenScale": 1.0,
+  "enableBlurEffect": true,
+  "sendErrorMessagesToChat": true,
+  "pokefinderOverlayScale": 1.0,
+  "pokefinderOverlayOffsetX": 10,
+  "pokefinderOverlayOffsetY": 10,
+  "pokefinderOverlayAnchor": "AUTO",
+  "pokefinderOverlayLayout": "HORIZONTAL",
+  "enableDisplayOfNamesOnRadar": false,
+  "trackArrowYOffset": 80,
+  "maxCloudNumber": 8,
+  "maxCloudVelocity": 6,
+  "enableItemShaking": true,
+  "enableMultipleModelItems": true,
+  "obscureUncaughtPokemon": true,
+  "pokenavButtonReplacesFilters": false
+}

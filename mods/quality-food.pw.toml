@@ -1,0 +1,13 @@
+name = "Quality Food"
+filename = "quality_food-1.21.1-2.4.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ahdn1OE0/versions/2PuYwet3/quality_food-1.21.1-2.4.6.jar"
+hash-format = "sha512"
+hash = "f29b34c565ea3334d0dcae624febc154b9b187cb6b7ee49842c346cd441151e332decafc6c5c8387b85b58f5374676afa2bd1f7a9fdb62c7f31e3865f9a5cb00"
+
+[update]
+[update.modrinth]
+mod-id = "Ahdn1OE0"
+version = "2PuYwet3"

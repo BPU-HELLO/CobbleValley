@@ -1,0 +1,6 @@
+{
+ "parent": "kubejs:block/boulder_base",
+ "textures": {
+  "all": "minecraft:block/sandstone_bottom"
+ }
+}

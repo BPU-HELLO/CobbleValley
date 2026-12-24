@@ -1,0 +1,16 @@
+{
+ "id": [
+  "minecraft:enderman",
+  "minecraft:shulker",
+  "minecraft:phantom",
+  "species:ghoul"
+ ],
+ "entityTypeTag": [],
+ "attachedElementalType": [
+  "Psychic"
+ ],
+ "weakness": [],
+ "resistance": [],
+ "immune": [],
+ "ignoredByMoldBreaker": false
+}

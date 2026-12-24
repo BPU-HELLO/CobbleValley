@@ -1,0 +1,13 @@
+name = "Lios Hobbit Hill Village"
+filename = "hobbit_hill_village-0.0.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zI84EmO0/versions/BvNDnIwh/hobbit_hill_village-0.0.6.jar"
+hash-format = "sha512"
+hash = "71456b39bf8fcd8e44d52e5b18751a4e1e678540d68456d075408839723681b92d57846335c3c1cb6c2c0259763d294cb568aef9e37a1a1aff0fa45ace7dab37"
+
+[update]
+[update.modrinth]
+mod-id = "zI84EmO0"
+version = "BvNDnIwh"

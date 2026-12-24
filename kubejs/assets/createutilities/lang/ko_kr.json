@@ -1,0 +1,23 @@
+{
+ "itemGroup.createutilities.base": "Create 유틸리티",
+ "block.createutilities.gearcube": "6방향 기어박스",
+ "block.createutilities.lshaped_gearbox": "ㄱ자 기어박스",
+ "block.createutilities.void_motor": "공허 모터",
+ "block.createutilities.void_chest": "공허 상자",
+ "block.createutilities.void_tank": "공허 탱크",
+ "block.createutilities.void_battery": "공허 배터리",
+ "block.createutilities.void_casing": "공허 케이스",
+ "block.createutilities.void_steel_block": "공허강 블록",
+ "block.createutilities.void_steel_scaffolding": "공허강 비계",
+ "block.createutilities.void_steel_ladder": "공허강 사다리",
+ "block.createutilities.void_steel_bars": "공허강 창살",
+ "block.createutilities.amethyst_tiles": "자수정 타일",
+ "block.createutilities.small_amethyst_tiles": "작은 자수정 타일",
+ "item.createutilities.void_steel_ingot": "공허강 주괴",
+ "item.createutilities.void_steel_sheet": "공허강 판",
+ "item.createutilities.graviton_tube": "중력자관",
+ "item.createutilities.polished_amethyst": "윤나는 자수정",
+ "createutilities.logistics.owner": "주인",
+ "createutilities.logistics.void.click_to_set_owner": "눌러서 내 것으로 하기",
+ "createutilities.logistics.void.click_to_remove_owner": "눌러서 주인 자리 내놓기"
+}

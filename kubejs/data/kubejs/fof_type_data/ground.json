@@ -1,0 +1,13 @@
+{
+ "id": [
+  "minecraft:husk"
+ ],
+ "entityTypeTag": [],
+ "attachedElementalType": [
+  "Ground"
+ ],
+ "weakness": [],
+ "resistance": [],
+ "immune": [],
+ "ignoredByMoldBreaker": false
+}

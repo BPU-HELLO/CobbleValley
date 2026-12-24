@@ -1,0 +1,227 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pantry"
+	group: "7ED9464765305D68"
+	icon: {
+		id: "farm_and_charm:strawberry"
+	}
+	id: "137EB00F4C8CD0C8"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "028642395C392723"
+			rewards: [
+				{
+					id: "4CF0A860C49821E1"
+					table_id: 4958973242962800871L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "63E4202F08B961E7"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "0F6BD9A80CFACB89"
+					item: { count: 1, id: "minecraft:potato" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "08F3424D7E859556"
+					item: { count: 1, id: "farm_and_charm:strawberry" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "40A196F9F99C56CF"
+					item: { count: 1, id: "farmersdelight:onion" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "34265C394FE7B21A"
+					item: { count: 1, id: "farm_and_charm:lettuce" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "167DFD25E2EA6D8D"
+			rewards: [
+				{
+					id: "25182EED9D44B04B"
+					table_id: 4958973242962800871L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "07154B333E214DE4"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "43300291FC05B641"
+					item: { count: 1, id: "farmersdelight:tomato" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6BB96C8F4CE1457E"
+					item: { count: 1, id: "farm_and_charm:corn" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "597CAE1226FE59FA"
+					item: { count: 1, id: "minecraft:melon_slice" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "043FD8A666CCFAE0"
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "128914711B9DF235"
+			rewards: [
+				{
+					id: "4BC8676F442BC6EC"
+					table_id: 4958973242962800871L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "383A171A7834CBA4"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2C5F82210088348F"
+					item: { count: 1, id: "minecraft:pumpkin" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7FADAC589B552A14"
+					item: { count: 1, id: "minecraft:beetroot" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7679CF47E271BF52"
+					item: { count: 1, id: "farmersdelight:cabbage" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1C2758742580257A"
+					item: { count: 1, id: "farm_and_charm:barley" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "1BA599A26BD6568F"
+			rewards: [
+				{
+					id: "43AFD2C190111C1F"
+					table_id: 448842064364815158L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "36CD96C30F8AD5C4"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "2C5E0326C14A616A"
+					item: { count: 1, id: "minecraft:sweet_berries" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0979921427663D56"
+					item: { count: 1, id: "farmersdelight:cabbage" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"028642395C392723"
+				"167DFD25E2EA6D8D"
+				"128914711B9DF235"
+				"1BA599A26BD6568F"
+			]
+			id: "5DB923FB69FB4F3F"
+			rewards: [
+				{
+					count: 20
+					id: "494B534CE72AEA77"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "57C6FF30390A7460"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "103ECF70AEE3388C"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+	]
+}

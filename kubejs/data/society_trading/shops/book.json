@@ -1,0 +1,239 @@
+{
+ "shop_id": "book",
+ "name": "셀린",
+ "appearance": {
+  "texture": "dialog:textures/portraits/cv_book"
+ },
+ "hidden_from_selector": true,
+ "hidden_from_auto_trader": true,
+ "trades": [
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 20
+   },
+   "offer": {
+    "id": "kubejs:book_field",
+    "count": 1
+   },
+   "numismatics_cost": 81920,
+   "trade_id": "cv_book_book_field"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 4
+   },
+   "offer": {
+    "id": "kubejs:book_wood",
+    "count": 1
+   },
+   "numismatics_cost": 16384,
+   "trade_id": "cv_book_book_wood"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 20
+   },
+   "offer": {
+    "id": "kubejs:book_ore",
+    "count": 1
+   },
+   "numismatics_cost": 81920,
+   "trade_id": "cv_book_book_ore"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "kubejs:book_fish",
+    "count": 1
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_book_book_fish"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 4
+   },
+   "offer": {
+    "id": "kubejs:book_animal",
+    "count": 1
+   },
+   "numismatics_cost": 16384,
+   "trade_id": "cv_book_book_animal"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 4
+   },
+   "offer": {
+    "id": "kubejs:book_melee",
+    "count": 1
+   },
+   "numismatics_cost": 16384,
+   "trade_id": "cv_book_book_melee"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 8
+   },
+   "offer": {
+    "id": "kubejs:book_loot",
+    "count": 1
+   },
+   "numismatics_cost": 32768,
+   "trade_id": "cv_book_book_loot"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 8
+   },
+   "offer": {
+    "id": "kubejs:book_pokemon",
+    "count": 1
+   },
+   "numismatics_cost": 32768,
+   "trade_id": "cv_book_book_pokemon"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 8
+   },
+   "offer": {
+    "id": "kubejs:book_pond",
+    "count": 1
+   },
+   "numismatics_cost": 32768,
+   "trade_id": "cv_book_book_pond"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 8
+   },
+   "offer": {
+    "id": "kubejs:book_bull",
+    "count": 1
+   },
+   "numismatics_cost": 32768,
+   "trade_id": "cv_book_book_bull"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "kubejs:magazine_farming",
+    "count": 1
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_book_magazine_farming"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "kubejs:magazine_mining",
+    "count": 1
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_book_magazine_mining"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "kubejs:magazine_fishing",
+    "count": 1
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_book_magazine_fishing"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "kubejs:magazine_husbandry",
+    "count": 1
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_book_magazine_husbandry"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "kubejs:magazine_adventuring",
+    "count": 1
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_book_magazine_adventuring"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "kubejs:magazine_pokemon",
+    "count": 1
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_book_magazine_pokemon"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 4
+   },
+   "offer": {
+    "id": "kubejs:book_of_stars",
+    "count": 1
+   },
+   "numismatics_cost": 16384,
+   "trade_id": "cv_book_book_of_stars"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 16
+   },
+   "offer": {
+    "id": "create_enchantment_industry:mechanical_grindstone",
+    "count": 1
+   },
+   "numismatics_cost": 65536,
+   "trade_id": "cv_book_mechanical_grindstone"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 64
+   },
+   "offer": {
+    "id": "create_enchantment_industry:printer",
+    "count": 1
+   },
+   "numismatics_cost": 262144,
+   "trade_id": "cv_book_printer"
+  }
+ ]
+}

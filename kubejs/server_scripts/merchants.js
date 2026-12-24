@@ -1,73 +1,108 @@
-// 상인 초대권으로 Easy NPC 상인 소환, 놓은 사람이 웅크리고 빈손 우클릭하면 초대권으로 회수
-// 가격은 스퍼 기준: 스퍼 1, 베벨 8, 스프로킷 16, 코그 64, 크라운 512
-let MC_COINS = [['numismatics:crown', 512], ['numismatics:cog', 64], ['numismatics:sprocket', 16], ['numismatics:bevel', 8], ['numismatics:spur', 1]]
-let MC_SHOPS = {
-  pokemon: { name: '포켓몬 상인', skin: 'PROFESSOR_01', offers: [
-    ['cobblemon:poke_ball', 1, 8], ['cobblemon:great_ball', 1, 24], ['cobblemon:ultra_ball', 1, 64],
-    ['cobblemon:potion', 1, 8], ['cobblemon:super_potion', 1, 24], ['cobblemon:hyper_potion', 1, 64],
-    ['cobblemon:revive', 1, 48], ['cobblemon:antidote', 1, 8], ['cobblemon:paralyze_heal', 1, 8],
-    ['cobblemon:awakening', 1, 8], ['cobblemon:burn_heal', 1, 8], ['cobblemon:ice_heal', 1, 8],
-    ['cobblemon:rare_candy', 1, 512], ['cobblemon:exp_share', 1, 512]] },
-  seed: { name: '씨앗 상인', skin: 'FARMER_01', offers: [
-    ['minecraft:wheat_seeds', 1, 2], ['minecraft:carrot', 1, 2], ['minecraft:potato', 1, 2], ['minecraft:beetroot_seeds', 1, 2],
-    ['farmersdelight:cabbage_seeds', 1, 3], ['farmersdelight:tomato_seeds', 1, 3], ['farm_and_charm:barley_seeds', 1, 3],
-    ['farm_and_charm:oat_seeds', 1, 3], ['farm_and_charm:lettuce_seeds', 1, 3], ['farm_and_charm:strawberry_seeds', 1, 3],
-    ['minecraft:pumpkin_seeds', 1, 4], ['minecraft:melon_seeds', 1, 4],
-    ['vinery:red_grape_seeds', 1, 8], ['vinery:white_grape_seeds', 1, 8], ['minecraft:oak_sapling', 1, 8]] },
-  general: { name: '잡화 상인', skin: 'KNIGHT_01', offers: [
-    ['minecraft:iron_hoe', 1, 24], ['minecraft:bucket', 1, 24], ['minecraft:shears', 1, 16], ['minecraft:bone_meal', 8, 8],
-    ['minecraft:glass_bottle', 4, 4], ['minecraft:sugar', 4, 4], ['minecraft:cocoa_beans', 4, 8],
-    ['minecraft:honey_bottle', 1, 8], ['minecraft:torch', 16, 4]] }
+// 상인: 초대장 우클릭 → 거주지 블록 → 놓으면 상인이 오고, 캐면 떠나요
+// 파는 물건과 값: data/society_trading/shops, 첫인사: data/dialog/dialogs
+const MC_SHOPS = {
+  pokemon: { name: '포켓몬 상인 오스카', skin: 'PROFESSOR_01', type: 'humanoid' },
+  seed: { name: '씨앗 상인 마일로', skin: 'FARMER_01', type: 'humanoid' },
+  general: { name: '잡화 상인 행크', skin: 'KNIGHT_01', type: 'humanoid' },
+  book: { name: '책 상인 셀린', skin: 'KNIGHT_02', type: 'humanoid', hat: 'kubejs:celine_hat' } // 그림: assets/easy_npc (gen_skins)
+}
+const MC_KEYS = Object.keys(MC_SHOPS)
+const MC_HOMES = MC_KEYS.map((k) => `kubejs:merchant_home_${k}`)
+const mcKey = (id) => String(id).replace(/^kubejs:merchant_(ticket|home)_/, '')
+const mcTag = (x, y, z) => `cv_home_${x}_${y}_${z}`
+
+// 이 거주지에 사는 상인 (밀려났을 수도 있어서 둘레 8칸까지)
+function mcFind(level, b) {
+  let tag = mcTag(b.x, b.y, b.z), found = []
+  level.getEntitiesWithin(AABB.of(b.x - 8, b.y - 8, b.z - 8, b.x + 9, b.y + 9, b.z + 9)).forEach((e) => { if (e.tags.contains(tag)) found.push(e) })
+  return found
 }
 
-// 가격을 동전 묶음 1~2개로 (큰 동전부터)
-function mcCost(price) {
-  let out = []
-  for (let i = 0; i < MC_COINS.length; i++) {
-    let id = MC_COINS[i][0], v = MC_COINS[i][1]
-    let n = Math.floor(price / v)
-    if (n > 0) { out.push(`{id:"${id}",count:${n}}`); price -= n * v }
-  }
-  if (out.length > 2 || price > 0) throw new Error('가격을 동전 2묶음으로 못 나눠요: ' + price)
-  return out
+// 모자를 쓰는 상인이면 씌워요 (예전에 온 상인도 나타날 때 씌워요)
+function mcHat(e) {
+  let k = MC_KEYS.find((x) => e.tags.contains(`cv_m_${x}`)), h = k && MC_SHOPS[k].hat
+  if (h && String(e.headArmorItem.id) != h) e.setHeadArmorItem(Item.of(h))
+}
+EntityEvents.spawned((event) => { if (event.entity.tags.contains('cv_merchant')) mcHat(event.entity) })
+
+function mcSummon(level, b, pl) {
+  let key = mcKey(b.id), s = MC_SHOPS[key]
+  let yaw = Math.round(Number(pl.yaw) + 180) // 놓은 사람을 바라보게
+  let nbt = `{VariantType:"${s.skin}",SkinData:{Type:"DEFAULT"},CustomName:'"${s.name}"',CustomNameVisible:1b,PersistenceRequired:1b,Invulnerable:1b,` +
+    `Rotation:[${yaw}f,0f],Tags:["cv_merchant","cv_m_${key}","cv_o_${pl.uuid}","${mcTag(b.x, b.y, b.z)}"],` +
+    `ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_RESET"},{Type:"LOOK_AT_PLAYER"}]}}`
+  level.server.runCommandSilent(`execute in ${level.dimension} run summon easy_npc:${s.type} ${b.x + 0.5} ${b.y + 0.1875} ${b.z + 0.5} ${nbt}`)
+  let came = mcFind(level, b).length > 0
+  if (came) pl.tell(Text.gold(s.name).append(Text.white(' 님이 마을에 찾아왔어요!')))
+  return came
 }
 
-function mcNbt(key, owner, yaw) {
-  let s = MC_SHOPS[key]
-  let recipes = s.offers.map((o) => {
-    let id = o[0], n = o[1], c = mcCost(o[2])
-    return `{buy:${c[0]},${c[1] ? `buyB:${c[1]},` : ''}sell:{id:"${id}",count:${n}},maxUses:2147483647,uses:0,rewardExp:0b,xp:0,priceMultiplier:0f,specialPrice:0,demand:0}`
+MC_KEYS.forEach((key) => {
+  ItemEvents.rightClicked(`kubejs:merchant_ticket_${key}`, (event) => {
+    let pl = event.player
+    if (!pl.isCreative()) event.item.shrink(1)
+    pl.give(`kubejs:merchant_home_${key}`)
+    pl.tell(Text.green('상인을 두고 싶은 곳에 거주지 블록을 놓으세요! 거주지는 언제든지 옮길 수 있어요.'))
+    pl.swing('MAIN_HAND', true)
   })
-  return `{VariantType:"${s.skin}",SkinData:{Type:"DEFAULT"},CustomName:'"${s.name}"',CustomNameVisible:1b,PersistenceRequired:1b,Invulnerable:1b,` +
-    `Rotation:[${yaw}f,0f],Tags:["cv_merchant","cv_m_${key}","cv_o_${owner}"],` +
-    `ActionData:{ActionEventSet:{ON_INTERACTION:[{Type:"OPEN_TRADING_SCREEN"}]}},` +
-    `ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_RESET"},{Type:"LOOK_AT_PLAYER"}]},` +
-    `TradingData:{TradingDataSet:{Type:"ADVANCED",MaxUses:2147483647}},Offers:{Recipes:[${recipes.join(',')}]}}`
-}
+})
 
-BlockEvents.rightClicked((event) => {
-  let id = String(event.item.id)
-  if (!id.startsWith('kubejs:merchant_ticket_') || event.hand != 'MAIN_HAND') return
-  let key = id.substring('kubejs:merchant_ticket_'.length)
-  let p = event.block.pos.relative(event.facing)
-  let pl = event.player
-  let yaw = Math.round(Number(pl.yRot) + 180)  // 놓은 사람을 바라보게
-  let cmd = `summon easy_npc:humanoid ${p.x + 0.5} ${p.y} ${p.z + 0.5} ${mcNbt(key, pl.uuid, yaw)}`
-  event.server.runCommandSilent(`execute in ${event.level.dimension} run ${cmd}`)
-  if (!pl.isCreative()) event.item.shrink(1)
-  pl.tell(Text.green(`${MC_SHOPS[key].name}이(가) 왔어요. 웅크리고 빈손으로 우클릭하면 다시 초대권이 돼요.`))
+BlockEvents.placed(MC_HOMES, (event) => {
+  let b = event.block, pl = event.player
+  if (!pl || pl.isFake()) { event.cancel(); return }
+  if (!b.up.blockState.canBeReplaced() || !b.up.up.blockState.canBeReplaced()) {
+    pl.tell(Text.red('상인이 서 있을 자리가 없어요. 위로 두 칸이 비어 있어야 해요.'))
+    event.cancel(); return
+  }
+  if (!mcSummon(event.level, b, pl)) {
+    pl.tell(Text.red('여기에는 상인을 부를 수 없어요. 다른 자리에 놓아 주세요.'))
+    event.cancel()
+  }
+})
+
+BlockEvents.broken(MC_HOMES, (event) => {
+  let pl = event.player, npcs = mcFind(event.level, event.block)
+  if (npcs.length && !pl.isCreative() && !npcs[0].tags.contains(`cv_o_${pl.uuid}`)) {
+    pl.tell(Text.red('이 상인을 초대한 사람만 거주지를 옮길 수 있어요.'))
+    event.cancel(); return
+  }
+  npcs.forEach((e) => e.discard())
+})
+
+// 상인이 사라졌으면 거주지를 눌러 다시 불러요
+BlockEvents.rightClicked(MC_HOMES, (event) => {
+  if (event.hand != 'MAIN_HAND' || mcFind(event.level, event.block).length) return
+  mcSummon(event.level, event.block, event.player)
   event.cancel()
 })
 
 ItemEvents.entityInteracted((event) => {
   let t = event.target
   if (!t.tags.contains('cv_merchant')) return
-  let pl = event.player
-  if (!pl.isCrouching() || !event.item.isEmpty() || event.hand != 'MAIN_HAND') return
-  if (!t.tags.contains(`cv_o_${pl.uuid}`)) { pl.tell(Text.red('이 상인을 초대한 사람만 돌려보낼 수 있어요.')); event.cancel(); return }
-  let key = null
-  for (let k in MC_SHOPS) if (t.tags.contains(`cv_m_${k}`)) key = k
-  if (key) pl.give(`kubejs:merchant_ticket_${key}`)
-  t.discard()
+  let pl = event.player, key = MC_KEYS.find((k) => t.tags.contains(`cv_m_${k}`)), home = null
+  if (event.hand != 'MAIN_HAND' || !key) { event.cancel(); return }
+  if (String(t.customName ? t.customName.string : '') != MC_SHOPS[key].name) t.customName = Text.of(MC_SHOPS[key].name) // 이름이 생기기 전에 온 상인
+  t.tags.forEach((g) => { if (String(g).startsWith('cv_home_')) home = String(g).substring(8).split('_').map(Number) })
+  if (home) {
+    // 거주지가 폭발·기계 등으로 없어졌으면 상인도 떠나요
+    if (event.level.getBlock(home[0], home[1], home[2]).id != `kubejs:merchant_home_${key}`) {
+      pl.tell(Text.gray(`거주지가 없어져서 ${MC_SHOPS[key].name} 님이 떠났어요.`))
+      t.discard(); event.cancel(); return
+    }
+  } else if (pl.isCrouching() && event.item.isEmpty()) {
+    // 예전 방식(거주지 없이 소환한 상인): 초대장으로 돌려받기
+    if (!t.tags.contains(`cv_o_${pl.uuid}`)) { pl.tell(Text.red('이 상인을 초대한 사람만 돌려보낼 수 있어요.')); event.cancel(); return }
+    pl.give(`kubejs:merchant_ticket_${key}`)
+    t.discard(); event.cancel(); return
+  }
+  if (!pl.stages.has(`cv_met_${key}`)) {
+    pl.stages.add(`cv_met_${key}`)
+    pl.server.runCommandSilent(`execute as ${pl.uuid} run dialog show cv_${key}_intro`)
+  } else {
+    pl.server.runCommandSilent(`execute as ${pl.uuid} run openshop @s ${key}`)
+  }
   event.cancel()
 })
+
+// 자동 거래기는 우리 상점과 연결돼 있지 않아서 숨겨요
+ServerEvents.recipes((event) => event.remove({ id: 'society_trading:auto_trader' }))

@@ -1,0 +1,417 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "artisan"
+	group: ""
+	icon: {
+		id: "kubejs:preserves_jar"
+	}
+	id: "2B33C9D01AB47084"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "1D70A07FB04B68E9"
+			rewards: [{
+				count: 5
+				id: "42A4095E7FE6CDBC"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4D19FE06D109F7C5"
+					item: { count: 1, id: "kubejs:tapper" }
+					type: "item"
+				}
+				{
+					id: "159AD5C4EF61FDA8"
+					stage: "cv_m_tapper"
+					type: "gamestage"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1D70A07FB04B68E9"]
+			id: "212571B24D458625"
+			rewards: [{
+				count: 2
+				id: "44B746D57563DE5B"
+				item: {
+					count: 1
+					id: "minecraft:copper_block"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "2B66FC913BC94B39"
+				item: { count: 1, id: "kubejs:pine_tar" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1D70A07FB04B68E9"]
+			id: "50D389DEF66EAD8E"
+			rewards: [{
+				count: 5
+				id: "1425875476E5627B"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1FA8D64AD85369EF"
+					item: { count: 1, id: "kubejs:preserves_jar" }
+					type: "item"
+				}
+				{
+					id: "07AB6005AB3B719F"
+					stage: "cv_m_preserves_jar"
+					type: "gamestage"
+				}
+			]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["212571B24D458625"]
+			id: "7987347712C814D6"
+			rewards: [{
+				count: 5
+				id: "7D5358139ED085A6"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4A86682370C50CFB"
+					item: { count: 1, id: "kubejs:mayonnaise_machine" }
+					type: "item"
+				}
+				{
+					id: "54DF354B52A19287"
+					stage: "cv_m_mayonnaise_machine"
+					type: "gamestage"
+				}
+			]
+			x: 4.0d
+			y: 0.2d
+		}
+		{
+			dependencies: ["212571B24D458625"]
+			id: "737F167357E67687"
+			rewards: [{
+				count: 5
+				id: "64E1A8B986FD0CDB"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "62A52D1E32908CD0"
+					item: { count: 1, id: "kubejs:dehydrator" }
+					type: "item"
+				}
+				{
+					id: "29FBC751B55E2269"
+					stage: "cv_m_dehydrator"
+					type: "gamestage"
+				}
+			]
+			x: 4.0d
+			y: 1.4d
+		}
+		{
+			dependencies: ["1D70A07FB04B68E9"]
+			id: "15D1B3B610118580"
+			rewards: [{
+				count: 5
+				id: "1ED7933C3DFAF433"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "183568803040E523"
+					item: { count: 1, id: "kubejs:loom" }
+					type: "item"
+				}
+				{
+					id: "47B6273E99B36734"
+					stage: "cv_m_loom"
+					type: "gamestage"
+				}
+			]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["212571B24D458625"]
+			id: "4C8F507020BEF1ED"
+			rewards: [{
+				id: "6A69732B52FB16E2"
+				table_id: 4958973242962800871L
+				type: "choice"
+			}]
+			tasks: [
+				{
+					id: "641F5AC33EF4C202"
+					item: { count: 1, id: "kubejs:seed_maker" }
+					type: "item"
+				}
+				{
+					id: "47F5D88F8F38C21B"
+					stage: "cv_m_seed_maker"
+					type: "gamestage"
+				}
+			]
+			x: 4.0d
+			y: 2.6d
+		}
+		{
+			dependencies: ["212571B24D458625"]
+			id: "13FD7F93EBCA2D1A"
+			rewards: [{
+				id: "41B2EE2257054E3E"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "00FC548C01671051"
+					item: { count: 1, id: "kubejs:aging_cask" }
+					type: "item"
+				}
+				{
+					id: "4AC475FBCF586104"
+					stage: "cv_m_aging_cask"
+					type: "gamestage"
+				}
+			]
+			x: 4.0d
+			y: 3.8d
+		}
+		{
+			dependencies: ["1D70A07FB04B68E9"]
+			id: "293E7756D90F22DD"
+			rewards: [{
+				count: 5
+				id: "53225482A582DCD9"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3F3FE659A223E928"
+					item: { count: 1, id: "kubejs:oil_maker" }
+					type: "item"
+				}
+				{
+					id: "14338111F7FF69F8"
+					stage: "cv_m_oil_maker"
+					type: "gamestage"
+				}
+			]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1D70A07FB04B68E9"]
+			id: "3A384E19D01E830C"
+			rewards: [{
+				count: 5
+				id: "41533CCD1A7BD793"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1207C66635FC4C52"
+					item: { count: 1, id: "kubejs:recycling_machine" }
+					type: "item"
+				}
+				{
+					id: "787545D4E888BC82"
+					stage: "cv_m_recycling_machine"
+					type: "gamestage"
+				}
+			]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50D389DEF66EAD8E"]
+			id: "413570B3C051DFAD"
+			rewards: [{
+				id: "4C568B863A53E69D"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "509EE6CF22F8B224"
+					item: { count: 1, id: "kubejs:fish_smoker" }
+					type: "item"
+				}
+				{
+					id: "7FE36B37D9CF90F6"
+					stage: "cv_m_fish_smoker"
+					type: "gamestage"
+				}
+			]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4C8F507020BEF1ED"]
+			id: "651CEE9672001E43"
+			rewards: [{
+				count: 5
+				id: "794E72F60DC3628E"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "47E3F0C5827B7DBE"
+					item: { count: 1, id: "kubejs:bait_maker" }
+					type: "item"
+				}
+				{
+					id: "77C4591E623D4D6B"
+					stage: "cv_m_bait_maker"
+					type: "gamestage"
+				}
+			]
+			x: 6.0d
+			y: 2.6d
+		}
+		{
+			dependencies: ["3A384E19D01E830C"]
+			id: "5B3D53108BACC7AB"
+			rewards: [{
+				count: 2
+				id: "6121F9D3CBDF96C0"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "557CBB402BDDAC31"
+					item: { count: 1, id: "kubejs:crystalarium" }
+					type: "item"
+				}
+				{
+					id: "04FF0E1157DC751B"
+					stage: "cv_m_crystalarium"
+					type: "gamestage"
+				}
+			]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["30A51CD8720B955B"]
+			icon: {
+				id: "kubejs:stone_hand"
+			}
+			id: "0C01C283F4E7E919"
+			rewards: [{
+				id: "24FC7705BFA00C1A"
+				table_id: 81779189394383980L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3D8938D5CE23F720"
+				stage: "cv_m_up"
+				type: "gamestage"
+			}]
+			x: 8.0d
+			y: 2.6d
+		}
+		{
+			dependencies: ["30A51CD8720B955B"]
+			icon: {
+				id: "kubejs:valley_medal"
+			}
+			id: "5F5ABE3AD7DDB401"
+			rewards: [{
+				id: "70D05E4E00B1BFCE"
+				item: {
+					count: 1
+					id: "kubejs:artisan_hopper"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1EBE7BEE55A4A754"
+				stage: "cv_m12"
+				type: "gamestage"
+			}]
+			x: 8.0d
+			y: 1.4d
+		}
+		{
+			dependencies: ["212571B24D458625"]
+			icon: {
+				id: "kubejs:skull_teleporter"
+			}
+			id: "30A51CD8720B955B"
+			rewards: [{
+				id: "2F0EE2C4BA379CA0"
+				item: {
+					count: 1
+					id: "kubejs:skull_teleporter"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "07F2E3FB43D9F31B"
+				stage: "cv_m5"
+				type: "gamestage"
+			}]
+			x: 6.0d
+			y: 1.4d
+		}
+	]
+}

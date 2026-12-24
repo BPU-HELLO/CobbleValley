@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "kubejs:block/skull_teleporter_top",
+  "side": "kubejs:block/skull_teleporter_side",
+  "bottom": "minecraft:block/polished_deepslate"
+ }
+}

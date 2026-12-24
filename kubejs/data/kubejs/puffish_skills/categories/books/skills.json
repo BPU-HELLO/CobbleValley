@@ -1,0 +1,62 @@
+{
+ "bo_field": {
+  "definition": "bo_field",
+  "x": -96,
+  "y": -32,
+  "root": true
+ },
+ "bo_wood": {
+  "definition": "bo_wood",
+  "x": -32,
+  "y": -32,
+  "root": true
+ },
+ "bo_ore": {
+  "definition": "bo_ore",
+  "x": 32,
+  "y": -32,
+  "root": true
+ },
+ "bo_fish": {
+  "definition": "bo_fish",
+  "x": 96,
+  "y": -32,
+  "root": true
+ },
+ "bo_animal": {
+  "definition": "bo_animal",
+  "x": -96,
+  "y": 32,
+  "root": true
+ },
+ "bo_melee": {
+  "definition": "bo_melee",
+  "x": -32,
+  "y": 32,
+  "root": true
+ },
+ "bo_loot": {
+  "definition": "bo_loot",
+  "x": 32,
+  "y": 32,
+  "root": true
+ },
+ "bo_pokemon": {
+  "definition": "bo_pokemon",
+  "x": 96,
+  "y": 32,
+  "root": true
+ },
+ "bo_pond": {
+  "definition": "bo_pond",
+  "x": -96,
+  "y": 96,
+  "root": true
+ },
+ "bo_bull": {
+  "definition": "bo_bull",
+  "x": -32,
+  "y": 96,
+  "root": true
+ }
+}

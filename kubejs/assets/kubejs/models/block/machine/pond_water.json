@@ -1,0 +1,1 @@
+{"ambientocclusion":false,"textures":{"particle":"kubejs:block/machine/moss","t":"kubejs:block/machine/skin/fish_pond"},"elements":[{"from":[3,1,3],"to":[13,6.4,13],"faces":{"up":{"uv":[13.5,0.0,16.0,2.5],"texture":"#t"}}}]}

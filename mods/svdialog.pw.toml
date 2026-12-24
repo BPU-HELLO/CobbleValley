@@ -1,0 +1,13 @@
+name = "SVDialog"
+filename = "SVDialog-1.6-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5obrmvru/versions/E2awQjsH/SVDialog-1.6-1.21.1.jar"
+hash-format = "sha512"
+hash = "3302ee1547a5775d90a375f86562c22faf4baebf2eed7aa8c248b19c9f874ba4ad90555dfdd89cc76de5bf750e6ba5316a89b7c56b29162cb25ffe3cd986df0b"
+
+[update]
+[update.modrinth]
+mod-id = "5obrmvru"
+version = "E2awQjsH"

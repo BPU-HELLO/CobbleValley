@@ -1,0 +1,12 @@
+{
+ "block.society_trading.auto_trader": "자동 거래기",
+ "gui.society_trading.price": "%s 스퍼",
+ "gui.society_trading.hover_price_one": "가격: %s 스퍼",
+ "gui.society_trading.hover_price_two": "은행 계좌에서 나가요",
+ "gui.society_trading.balance": "§0계좌 %s",
+ "gui.society_trading.search_trades": "거래 검색",
+ "gui.society_trading.back_button": "뒤로",
+ "jei.society_trading.category.trades": "상인 거래",
+ "jei.society_trading.category.shops": "상인",
+ "jei.society_trading.price": "%s 스퍼"
+}

@@ -1,0 +1,153 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: ""
+	icon: {
+		id: "create:cogwheel"
+	}
+	id: "132DDCE7377C61BE"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "6CAD89E941EFCB5E"
+			rewards: [{
+				count: 5
+				id: "1EBEE565474186C5"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "6D97EB3F0AC71F84"
+				item: { count: 1, id: "create:cogwheel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6CAD89E941EFCB5E"]
+			id: "1676B43880E06BFA"
+			rewards: [{
+				count: 5
+				id: "1DB458A48822DE13"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7C26F6A47A32FDBB"
+				item: { count: 1, id: "create:water_wheel" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1676B43880E06BFA"]
+			id: "7FE944F4DDEBCFA9"
+			rewards: [{
+				count: 10
+				id: "689C68112EC801F2"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0B0767FA28507C17"
+				item: { count: 1, id: "create:millstone" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7FE944F4DDEBCFA9"]
+			id: "0E6FF00749BACB61"
+			rewards: [{
+				count: 10
+				id: "2DCC218C2218350B"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "2036B7A9BA88657D"
+				item: { count: 1, id: "create:belt_connector" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E6FF00749BACB61"]
+			id: "2D45D82805CAEB9F"
+			rewards: [{
+				count: 10
+				id: "726C6E3D63EB7E62"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "32FE9AD87FA02703"
+				item: { count: 1, id: "create:mechanical_harvester" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2D45D82805CAEB9F"]
+			id: "186424105257AE7F"
+			rewards: [{
+				count: 5
+				id: "167D051E1BA401A0"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "25718FA9F49EEE49"
+				item: { count: 1, id: "create:mechanical_plough" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["186424105257AE7F"]
+			id: "1A6FD9E72B07DD56"
+			rewards: [{
+				id: "052445E44BC714F0"
+				table_id: 81779189394383980L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4C5C26C276413F32"
+				item: { count: 1, id: "create:windmill_bearing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+	]
+}

@@ -1,0 +1,7 @@
+{
+ "block.create_mechanical_extruder.mechanical_brass_extruder": "황동 압출기",
+ "create_mechanical_extruder.itemGroup:main": "Create 압출기",
+ "create_mechanical_extruder.ui.recipe.extruding.consumes_block": "블록을 써서 없애요",
+ "mechanicals.ui.recipe_requirement.advanced_extruder.tooltip.title": "황동 압출기 필요",
+ "mechanicals.ui.recipe_requirement.bonks.tooltip.title": "두드리는 횟수:"
+}

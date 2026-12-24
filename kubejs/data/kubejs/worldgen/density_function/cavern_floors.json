@@ -1,0 +1,563 @@
+{
+ "type": "minecraft:spline",
+ "spline": {
+  "coordinate": "minecraft:y",
+  "points": [
+   {
+    "location": 3,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 5,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 8,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 13,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 21,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 26,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 29,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 35,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 37,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 40,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 45,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 53,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 58,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 61,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 67,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 69,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 72,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 77,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 85,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 90,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 93,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 99,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 101,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 104,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 109,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 117,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 122,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 125,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 131,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 133,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 136,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 141,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 149,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 154,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 157,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 163,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 165,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 168,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 173,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 181,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 186,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 189,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 195,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 197,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 200,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 205,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 213,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 218,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 221,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 227,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 229,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 232,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 237,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 245,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 250,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 253,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 259,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 261,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 264,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 269,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 277,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 282,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 285,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 291,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 293,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 296,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 301,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 309,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 314,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 317,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 323,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 325,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 328,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 333,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 341,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 346,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 349,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 355,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 357,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 360,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 365,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 373,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 378,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 381,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 387,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 389,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 392,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 397,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 405,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 410,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 413,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 419,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 421,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 424,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 429,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 437,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 442,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 445,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 451,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 453,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 456,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 461,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 469,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 474,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 477,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 483,
+    "value": 2,
+    "derivative": 0
+   },
+   {
+    "location": 485,
+    "value": 0,
+    "derivative": 0
+   },
+   {
+    "location": 488,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 493,
+    "value": -0.3,
+    "derivative": 0
+   },
+   {
+    "location": 496,
+    "value": -0.6,
+    "derivative": 0
+   },
+   {
+    "location": 502,
+    "value": -3,
+    "derivative": 0
+   }
+  ]
+ }
+}

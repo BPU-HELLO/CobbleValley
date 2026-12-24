@@ -1,107 +1,317 @@
 {
-	chapter.04419A67BF95302F.title: "1장. 시작하기"
-	chapter.12FD162559F0C729.title: "5장. 돈과 출하"
-	chapter.1C79C6D6E5BFB356.title: "3장. 요리와 가공"
-	chapter.3881DCBBD3B16E97.title: "4장. 포켓몬"
-	chapter.72CB4F5CBDBEB00A.title: "2장. 농사와 계절"
-	quest.00433D61353DD3CD.title: "포켓몬 15마리 잡기"
-	quest.055943D1138CED54.title: "당근 수확하기"
-	quest.06F1E550FE4F14B8.title: "야생 포켓몬 20마리 쓰러뜨리기"
-	quest.08E28C5366423BD9.title: "딸기 수확하기"
-	quest.0968CDC960B386D8.quest_desc: ["포켓몬을 레벨 40까지 키워 보세요."]
-	quest.0968CDC960B386D8.title: "레벨 40"
-	quest.0E81E1B65B66F07D.quest_desc: ["베벨 1개는 스퍼 8개예요."]
-	quest.0E81E1B65B66F07D.title: "베벨 갖기"
-	quest.0ECEB9C53A6464FB.title: "물 타입 잡기"
-	quest.0FD2DCF206EFE788.title: "스퍼 32개 모으기"
-	quest.11B12D840C4E0775.title: "토마토 수확하기"
-	quest.15C0F923EC4FE46F.quest_desc: ["밀을 16개 거둬 보세요."]
-	quest.15C0F923EC4FE46F.title: "밀 수확하기"
-	quest.162105F1319726EC.quest_desc: ["함께할 첫 포켓몬을 골라 보세요."]
-	quest.162105F1319726EC.title: "첫 포켓몬 받기"
-	quest.16CD69662F0DF05C.quest_desc: ["스프로킷 1개는 스퍼 16개예요."]
-	quest.16CD69662F0DF05C.title: "스프로킷 갖기"
-	quest.181F20DAAB049A46.quest_desc: ["포도를 눌러 즙을 짜요."]
-	quest.181F20DAAB049A46.title: "사과 압착기 만들기"
-	quest.1951E8FEB1EFCC50.quest_desc: ["포켓몬을 레벨 20까지 키워 보세요."]
-	quest.1951E8FEB1EFCC50.title: "레벨 20"
-	quest.1B027DB3B0E943E4.title: "감자 수확하기"
-	quest.1B9B892AF0257728.quest_desc: ["출하함으로 스퍼 동전을 벌어 보세요."]
-	quest.1B9B892AF0257728.title: "첫 돈 벌기"
-	quest.1FDAFBC72C29727B.quest_desc: [
-		"달력으로 지금 계절을 볼 수 있어요."
-		"작물마다 잘 자라는 계절이 있어요."
-	]
-	quest.1FDAFBC72C29727B.title: "달력 만들기"
-	quest.21D0F0A6A1675C94.quest_desc: ["밀을 64개 모아 보세요."]
-	quest.21D0F0A6A1675C94.title: "밀 한 상자"
-	quest.25B9F1FC6DED0FE4.title: "상추 수확하기"
-	quest.25FEF8A4B1090E80.title: "도마 만들기"
-	quest.2735BF22BF2E2D9D.quest_desc: ["치즈는 비싸게 팔려요."]
-	quest.2735BF22BF2E2D9D.title: "치즈 덩어리 만들기"
-	quest.2AFE46585BD9FB31.title: "풀 타입 잡기"
-	quest.2BA3BC440E179E82.quest_desc: ["빨간 에이콘 열매로 몬스터볼을 만들 수 있어요."]
-	quest.2BA3BC440E179E82.title: "에이콘 열매 모으기"
-	quest.2D2C7177C3292E2E.quest_desc: ["와인은 출하하면 가장 비싸게 팔려요."]
-	quest.2D2C7177C3292E2E.title: "와인 세 병"
-	quest.2D74C7B780BA59E9.quest_desc: ["크라운 1개는 스퍼 512개예요."]
-	quest.2D74C7B780BA59E9.title: "크라운 갖기"
-	quest.2F249F8CBE888B87.quest_desc: ["물건을 넣어 둘 상자가 필요해요."]
-	quest.2F249F8CBE888B87.title: "상자 만들기"
-	quest.33BBA9A9293D88E8.quest_desc: ["포켓몬을 한 번 진화시켜 보세요."]
-	quest.33BBA9A9293D88E8.title: "진화시키기"
-	quest.3640EB97C79E3A94.quest_desc: ["밭을 갈 괭이를 만들어요."]
-	quest.3640EB97C79E3A94.title: "나무 괭이 만들기"
-	quest.394B7F96E41F014C.quest_desc: ["포도를 거두면 씨앗 상인이 찾아와요."]
-	quest.394B7F96E41F014C.title: "포도 수확하기"
-	quest.3BD3B8C4996A1888.title: "치즈 압착기 만들기"
-	quest.3C778039E4C6C90C.quest_desc: [
-		"침대를 만들어 하룻밤 자 보세요."
-		"이걸 끝내면 다른 장이 모두 열려요."
-	]
-	quest.3C778039E4C6C90C.title: "침대에서 자기"
-	quest.3D393007B0AA0377.title: "불 타입 잡기"
-	quest.407A71F4622EDDBE.title: "부싯돌 식칼 만들기"
-	quest.41FF53FCD2131909.quest_desc: ["레드 와인을 만들어 보세요."]
-	quest.41FF53FCD2131909.title: "첫 와인"
-	quest.454B9031D2C9DA13.title: "양배추 수확하기"
-	quest.4889D514FFDA1414.title: "조리용 냄비 만들기"
-	quest.4AD1584BCD4DDA3F.quest_desc: ["나무를 베어서 작업대를 만들어 보세요."]
-	quest.4AD1584BCD4DDA3F.title: "작업대 만들기"
-	quest.4D3BECDF3EDF2FFA.title: "포켓몬 30마리 잡기"
-	quest.55048F7E0450DF30.title: "호박과 수박 수확하기"
-	quest.583B341FA970941D.quest_desc: ["코그 1개는 스퍼 64개예요."]
-	quest.583B341FA970941D.title: "코그 갖기"
-	quest.591E536F97408D89.quest_desc: ["냄비를 난로 위에 올리면 요리할 수 있어요."]
-	quest.591E536F97408D89.title: "난로 만들기"
-	quest.59720BA117D7B895.quest_desc: ["포켓몬을 잡으면 포켓몬 상인이 찾아와요."]
-	quest.59720BA117D7B895.title: "포켓몬 5마리 잡기"
-	quest.5B23633BA622534D.title: "계란 프라이"
-	quest.5E1FF827CA0F3D97.quest_desc: [
-		"냄비로 야채 수프를 끓여 보세요."
-		"요리를 하면 잡화 상인이 찾아와요."
-	]
-	quest.5E1FF827CA0F3D97.title: "첫 요리: 야채 수프"
-	quest.5E903400A584018E.quest_desc: [
-		"판자, 반 블록, 상자로 출하함을 만들어요."
-		"물건을 넣어 두면 다음 날 아침 6시에 팔려요."
-	]
-	quest.5E903400A584018E.title: "출하함 만들기"
-	quest.5F75692F073111B8.quest_desc: ["즙을 오래 두면 와인이 돼요."]
-	quest.5F75692F073111B8.title: "에이징 배럴 만들기"
-	quest.61E2DF666449EE9C.title: "귀리 수확하기"
-	quest.6271EFED4FA56A5A.title: "치즈케이크"
-	quest.68DE43B58EC75A6C.title: "몬스터볼 직접 만들기"
-	quest.6F3CDB099A4B8DDC.title: "보리 수확하기"
-	task.2AEF69F41C149DA3.title: "Unknown type: cobblemon_quests:cobblemon_task"
-	task.45279D46A398B431.title: "Unknown type: cobblemon_quests:cobblemon_task"
-	task.49A148BCFA119F3D.title: "Unknown type: cobblemon_quests:cobblemon_task"
-	task.4EABD3B02CDE87F6.title: "Unknown type: cobblemon_quests:cobblemon_task"
-	task.54AB6E93A5CD4C73.title: "Unknown type: cobblemon_quests:cobblemon_task"
-	task.56A5D37B58DBD960.title: "Unknown type: cobblemon_quests:cobblemon_task"
-	task.58A5C1A53A542BBA.title: "Unknown type: cobblemon_quests:cobblemon_task"
-	task.5C63F742982D8404.title: "Unknown type: cobblemon_quests:cobblemon_task"
-	task.5DCD372EF2EAFD81.title: "Unknown type: cobblemon_quests:cobblemon_task"
-	task.6C9625A3B7773AC8.title: "Unknown type: cobblemon_quests:cobblemon_task"
-	task.7B17366ADDA49F16.title: "Unknown type: cobblemon_quests:cobblemon_task"
+	"chapter_group.7ED9464765305D68.title": "마을 회관"
+	"chapter.04419A67BF95302F.title": "1장. 시작하기"
+	"quest.4AD1584BCD4DDA3F.title": "작업대 만들기"
+	"quest.4AD1584BCD4DDA3F.quest_desc": ["나무를 베어서 작업대를 만들어 보세요."]
+	"quest.2F249F8CBE888B87.title": "상자 만들기"
+	"quest.2F249F8CBE888B87.quest_desc": ["물건을 넣어 둘 상자가 필요해요."]
+	"quest.162105F1319726EC.title": "첫 포켓몬 받기"
+	"quest.162105F1319726EC.quest_desc": ["함께할 첫 포켓몬을 골라 보세요."]
+	"quest.3640EB97C79E3A94.title": "나무 괭이 만들기"
+	"quest.3640EB97C79E3A94.quest_desc": ["밭을 갈 괭이를 만들어요."]
+	"quest.15C0F923EC4FE46F.title": "밀 수확하기"
+	"quest.15C0F923EC4FE46F.quest_desc": ["밀을 16개 거둬 보세요."]
+	"quest.5E903400A584018E.title": "출하함 만들기"
+	"quest.5E903400A584018E.quest_desc": ["판자, 반 블록, 상자로 출하함을 만들어요.", "물건을 넣어 두면 다음 날 아침 6시에 팔려요."]
+	"quest.1B9B892AF0257728.title": "첫 돈 벌기"
+	"quest.1B9B892AF0257728.quest_desc": ["출하함으로 스퍼 동전을 벌어 보세요."]
+	"quest.3C778039E4C6C90C.title": "침대에서 자기"
+	"quest.3C778039E4C6C90C.quest_desc": ["침대를 만들어 하룻밤 자 보세요.", "이걸 끝내면 다른 장이 모두 열려요."]
+	"chapter.72CB4F5CBDBEB00A.title": "2장. 농사와 계절"
+	"quest.1FDAFBC72C29727B.title": "달력 만들기"
+	"quest.1FDAFBC72C29727B.quest_desc": ["달력으로 지금 계절을 볼 수 있어요.", "작물마다 잘 자라는 계절이 있어요."]
+	"quest.454B9031D2C9DA13.title": "양배추 수확하기"
+	"quest.11B12D840C4E0775.title": "토마토 수확하기"
+	"quest.055943D1138CED54.title": "당근 수확하기"
+	"quest.1B027DB3B0E943E4.title": "감자 수확하기"
+	"quest.6F3CDB099A4B8DDC.title": "보리 수확하기"
+	"quest.61E2DF666449EE9C.title": "귀리 수확하기"
+	"quest.25B9F1FC6DED0FE4.title": "상추 수확하기"
+	"quest.08E28C5366423BD9.title": "딸기 수확하기"
+	"quest.55048F7E0450DF30.title": "호박과 수박 수확하기"
+	"quest.394B7F96E41F014C.title": "포도 수확하기"
+	"quest.394B7F96E41F014C.quest_desc": ["포도를 거두면 씨앗 상인이 찾아와요."]
+	"quest.21D0F0A6A1675C94.title": "밀 한 상자"
+	"quest.21D0F0A6A1675C94.quest_desc": ["밀을 64개 모아 보세요."]
+	"quest.5730F486F5480279.title": "계절 감지기"
+	"quest.5730F486F5480279.quest_desc": ["계절이 바뀌면 레드스톤 신호를 내요.", "온실 자동화에 써요."]
+	"quest.7DD5C6648F8FA596.title": "옥수수 수확하기"
+	"quest.7DD5C6648F8FA596.quest_desc": ["옥수수는 여름 작물이에요."]
+	"quest.40785C54688586FC.title": "양파 수확하기"
+	"quest.40785C54688586FC.quest_desc": ["양파는 봄과 가을에 잘 자라요."]
+	"quest.3EE3F09C9CA7FBB9.title": "비료 만들기"
+	"quest.3EE3F09C9CA7FBB9.quest_desc": ["비료를 뿌리면 작물이 빨리 자라요."]
+	"quest.04427B32276B2C99.title": "스프링클러"
+	"quest.04427B32276B2C99.quest_desc": ["주변 밭에 물을 줘요."]
+	"chapter.1C79C6D6E5BFB356.title": "3장. 요리와 가공"
+	"quest.25FEF8A4B1090E80.title": "도마 만들기"
+	"quest.407A71F4622EDDBE.title": "부싯돌 식칼 만들기"
+	"quest.4889D514FFDA1414.title": "조리용 냄비 만들기"
+	"quest.591E536F97408D89.title": "난로 만들기"
+	"quest.591E536F97408D89.quest_desc": ["냄비를 난로 위에 올리면 요리할 수 있어요."]
+	"quest.5E1FF827CA0F3D97.title": "첫 요리: 야채 수프"
+	"quest.5E1FF827CA0F3D97.quest_desc": ["냄비로 야채 수프를 끓여 보세요.", "요리를 하면 잡화 상인이 찾아와요."]
+	"quest.5B23633BA622534D.title": "계란 프라이"
+	"quest.3BD3B8C4996A1888.title": "치즈 압착기 만들기"
+	"quest.2735BF22BF2E2D9D.title": "치즈 덩어리 만들기"
+	"quest.2735BF22BF2E2D9D.quest_desc": ["치즈는 비싸게 팔려요."]
+	"quest.181F20DAAB049A46.title": "사과 압착기 만들기"
+	"quest.181F20DAAB049A46.quest_desc": ["포도를 눌러 즙을 짜요."]
+	"quest.5F75692F073111B8.title": "에이징 배럴 만들기"
+	"quest.5F75692F073111B8.quest_desc": ["즙을 오래 두면 와인이 돼요."]
+	"quest.41FF53FCD2131909.title": "첫 와인"
+	"quest.41FF53FCD2131909.quest_desc": ["레드 와인을 만들어 보세요."]
+	"quest.6271EFED4FA56A5A.title": "치즈케이크"
+	"chapter.3881DCBBD3B16E97.title": "4장. 포켓몬"
+	"quest.59720BA117D7B895.title": "포켓몬 5마리 잡기"
+	"quest.59720BA117D7B895.quest_desc": ["포켓몬을 잡으면 포켓몬 상인이 찾아와요."]
+	"quest.00433D61353DD3CD.title": "포켓몬 15마리 잡기"
+	"quest.4D3BECDF3EDF2FFA.title": "포켓몬 30마리 잡기"
+	"quest.2AFE46585BD9FB31.title": "풀 타입 잡기"
+	"quest.0ECEB9C53A6464FB.title": "물 타입 잡기"
+	"quest.3D393007B0AA0377.title": "불 타입 잡기"
+	"quest.33BBA9A9293D88E8.title": "진화시키기"
+	"quest.33BBA9A9293D88E8.quest_desc": ["포켓몬을 한 번 진화시켜 보세요."]
+	"quest.1951E8FEB1EFCC50.title": "레벨 20"
+	"quest.1951E8FEB1EFCC50.quest_desc": ["포켓몬을 레벨 20까지 키워 보세요."]
+	"quest.0968CDC960B386D8.title": "레벨 40"
+	"quest.0968CDC960B386D8.quest_desc": ["포켓몬을 레벨 40까지 키워 보세요."]
+	"quest.2BA3BC440E179E82.title": "에이콘 열매 모으기"
+	"quest.2BA3BC440E179E82.quest_desc": ["빨간 에이콘 열매로 몬스터볼을 만들 수 있어요."]
+	"quest.68DE43B58EC75A6C.title": "몬스터볼 직접 만들기"
+	"quest.06F1E550FE4F14B8.title": "야생 포켓몬 20마리 쓰러뜨리기"
+	"quest.0B18B0B6FF8785C5.title": "포켓몬 50마리 잡기"
+	"quest.59A8C280F40DF703.title": "진화 5번"
+	"quest.59A8C280F40DF703.quest_desc": ["포켓몬을 5번 진화시켜 보세요."]
+	"quest.3DEC8A2EF04BE82B.title": "전기 타입 잡기"
+	"quest.555E31C8447E6E37.title": "드래곤 타입 잡기"
+	"quest.555E31C8447E6E37.quest_desc": ["드래곤 타입은 찾기 어려워요."]
+	"quest.27D1DB0857E4555C.title": "레벨 60"
+	"quest.27D1DB0857E4555C.quest_desc": ["포켓몬을 레벨 60까지 키워 보세요."]
+	"chapter.12FD162559F0C729.title": "5장. 돈과 출하"
+	"quest.0FD2DCF206EFE788.title": "스퍼 32개 모으기"
+	"quest.0E81E1B65B66F07D.title": "베벨 갖기"
+	"quest.0E81E1B65B66F07D.quest_desc": ["베벨 1개는 스퍼 8개예요."]
+	"quest.16CD69662F0DF05C.title": "스프로킷 갖기"
+	"quest.16CD69662F0DF05C.quest_desc": ["스프로킷 1개는 스퍼 16개예요."]
+	"quest.583B341FA970941D.title": "코그 갖기"
+	"quest.583B341FA970941D.quest_desc": ["코그 1개는 스퍼 64개예요."]
+	"quest.2D74C7B780BA59E9.title": "크라운 갖기"
+	"quest.2D74C7B780BA59E9.quest_desc": ["크라운 1개는 스퍼 512개예요."]
+	"quest.2D2C7177C3292E2E.title": "와인 세 병"
+	"quest.2D2C7177C3292E2E.quest_desc": ["와인은 출하하면 가장 비싸게 팔려요."]
+	"quest.27460D17BACCF267.title": "출하함 3개"
+	"quest.27460D17BACCF267.quest_desc": ["출하함을 여러 개 두면 더 많이 팔 수 있어요."]
+	"quest.752B84FA2944CAE4.title": "제철 보너스 받기"
+	"quest.752B84FA2944CAE4.quest_desc": ["제철 작물을 출하하면 값을 50% 더 받아요.", "출하함이 팔 때 근처에 있으면 완료돼요."]
+	"quest.5F5CB5D5D1B7AF2A.title": "한 번에 5000 스퍼"
+	"quest.5F5CB5D5D1B7AF2A.quest_desc": ["출하함 하나가 한 번에 5000 스퍼 이상을 벌면 완료돼요.", "보상으로 스마트 출하함을 받아요. 약 3분마다 팔려요."]
+	"quest.70D440F5521792F4.title": "크라운 30개"
+	"chapter.0E4CDAF604D267F3.title": "6장. 목장"
+	"quest.7C54E68D09BAA6D4.title": "닭장 만들기"
+	"quest.7C54E68D09BAA6D4.quest_desc": ["닭이 알을 낳아 둬요."]
+	"quest.160CA5C5C1B3EE8F.title": "여물통 만들기"
+	"quest.160CA5C5C1B3EE8F.quest_desc": ["여물통에 먹이를 넣어 두면 동물이 알아서 먹어요."]
+	"quest.48CCC225467E5EA2.title": "버터 만들기"
+	"quest.0FE6E552E4AF8B50.title": "염소 치즈"
+	"quest.0FE6E552E4AF8B50.quest_desc": ["염소젖으로 만든 치즈예요."]
+	"quest.1E090E076EBB6273.title": "양 치즈"
+	"quest.1E090E076EBB6273.quest_desc": ["양젖으로 만든 치즈예요."]
+	"quest.2A8736CF68A3230C.title": "펠트 바늘"
+	"quest.2A8736CF68A3230C.quest_desc": ["양털로 예쁜 천을 만들어요."]
+	"chapter.1DBCFD4296131D70.title": "7장. 와인 양조"
+	"quest.28A974D1A7A0D297.title": "포도 주스"
+	"quest.28A974D1A7A0D297.quest_desc": ["사과 압착기에 포도를 넣어 즙을 짜요."]
+	"quest.18BE0426DD3C6FCB.title": "청포도 주스"
+	"quest.468A20450E7968D4.title": "사과주"
+	"quest.3F982E778642D82E.title": "사과 와인"
+	"quest.0B23F25357F74B87.title": "벌꿀주"
+	"quest.6B650E8B9B381F6E.title": "와인 선반"
+	"quest.6B650E8B9B381F6E.quest_desc": ["와인을 멋지게 보관해요."]
+	"chapter.132DDCE7377C61BE.title": "8장. Create 기초"
+	"quest.6CAD89E941EFCB5E.title": "톱니바퀴"
+	"quest.6CAD89E941EFCB5E.quest_desc": ["Create의 시작이에요. 회전하는 힘을 옮겨요."]
+	"quest.1676B43880E06BFA.title": "수차"
+	"quest.1676B43880E06BFA.quest_desc": ["흐르는 물로 회전하는 힘을 만들어요."]
+	"quest.7FE944F4DDEBCFA9.title": "맷돌"
+	"quest.7FE944F4DDEBCFA9.quest_desc": ["밀을 밀가루로 갈아 줘요."]
+	"quest.0E6FF00749BACB61.title": "벨트"
+	"quest.0E6FF00749BACB61.quest_desc": ["물건을 실어 날라요."]
+	"quest.2D45D82805CAEB9F.title": "기계 수확기"
+	"quest.2D45D82805CAEB9F.quest_desc": ["움직이는 장치에 달면 다 자란 작물을 거둬요."]
+	"quest.186424105257AE7F.title": "기계 쟁기"
+	"quest.1A6FD9E72B07DD56.title": "풍차"
+	"quest.1A6FD9E72B07DD56.quest_desc": ["돛을 달아 바람으로 돌려요."]
+	"chapter.2B33C9D01AB47084.title": "9장. 장인 기계"
+	"quest.1D70A07FB04B68E9.title": "수액 채취기"
+	"quest.1D70A07FB04B68E9.quest_desc": ["큰 나무 옆면에 달아 두면 수액이나 시럽이 모여요.", "위에 느낌표가 뜨면 우클릭해서 꺼내세요."]
+	"task.159AD5C4EF61FDA8.title": "첫 완성품 꺼내기"
+	"quest.212571B24D458625.title": "소나무 타르 4개"
+	"quest.212571B24D458625.quest_desc": ["가문비나무나 소나무에 채취기를 달면 나와요.", "여러 기계의 재료예요."]
+	"quest.50D389DEF66EAD8E.title": "절임통"
+	"quest.50D389DEF66EAD8E.quest_desc": ["과일이나 채소를 5개 넣으면 3일 뒤 절임이 돼요."]
+	"task.07AB6005AB3B719F.title": "첫 완성품 꺼내기"
+	"quest.7987347712C814D6.title": "마요네즈 기계"
+	"quest.7987347712C814D6.quest_desc": ["알을 1개 넣으면 다음 날 마요네즈가 돼요."]
+	"task.54DF354B52A19287.title": "첫 완성품 꺼내기"
+	"quest.737F167357E67687.title": "건조기"
+	"quest.737F167357E67687.quest_desc": ["과일이나 버섯을 8개 넣어 말려요."]
+	"task.29FBC751B55E2269.title": "첫 완성품 꺼내기"
+	"quest.15D1B3B610118580.title": "베틀"
+	"quest.15D1B3B610118580.quest_desc": ["양털이나 목화를 5개 넣으면 천이 돼요."]
+	"task.47B6273E99B36734.title": "첫 완성품 꺼내기"
+	"quest.4C8F507020BEF1ED.title": "씨앗 제조기"
+	"quest.4C8F507020BEF1ED.quest_desc": ["작물 3개를 넣으면 씨앗 6개가 나와요."]
+	"task.47F5D88F8F38C21B.title": "첫 완성품 꺼내기"
+	"quest.13FD7F93EBCA2D1A.title": "숙성통"
+	"quest.13FD7F93EBCA2D1A.quest_desc": ["치즈나 술을 오래 두면 훨씬 비싸져요."]
+	"task.4AC475FBCF586104.title": "첫 완성품 꺼내기"
+	"quest.293E7756D90F22DD.title": "착유기"
+	"quest.293E7756D90F22DD.quest_desc": ["옥수수나 트러플로 기름을 짜요."]
+	"task.14338111F7FF69F8.title": "첫 완성품 꺼내기"
+	"quest.3A384E19D01E830C.title": "재활용 기계"
+	"quest.3A384E19D01E830C.quest_desc": ["낚시로 건진 쓰레기를 쓸모 있게 바꿔요."]
+	"task.787545D4E888BC82.title": "첫 완성품 꺼내기"
+	"quest.413570B3C051DFAD.title": "훈제기"
+	"quest.413570B3C051DFAD.quest_desc": ["생선 1마리를 넣으면 2일 뒤 훈제 생선이 돼요."]
+	"task.7FE36B37D9CF90F6.title": "첫 완성품 꺼내기"
+	"quest.651CEE9672001E43.title": "미끼 제조기"
+	"quest.651CEE9672001E43.quest_desc": ["생선 1마리로 통발 미끼 3개를 만들어요."]
+	"task.77C4591E623D4D6B.title": "첫 완성품 꺼내기"
+	"quest.5B3D53108BACC7AB.title": "보석 복제기"
+	"quest.5B3D53108BACC7AB.quest_desc": ["보석 1개를 넣으면 2개로 늘어나요."]
+	"task.04FF0E1157DC751B.title": "첫 완성품 꺼내기"
+	"quest.0C01C283F4E7E919.title": "첫 기계 강화"
+	"quest.0C01C283F4E7E919.quest_desc": ["행크가 파는 강화 아이템을 쉬고 있는 기계에 우클릭해 보세요.", "강화는 기계마다 한 번 할 수 있어요."]
+	"task.3D8938D5CE23F720.title": "기계 강화하기"
+	"quest.5F5ABE3AD7DDB401.title": "진짜 장인"
+	"quest.5F5ABE3AD7DDB401.quest_desc": ["장인 기계 12개를 모두 써 봤어요!", "선물로 재료를 알아서 넣어 주는 장인 호퍼를 받아요."]
+	"task.1EBE7BEE55A4A754.title": "장인 기계 12가지 써 보기"
+	"quest.30A51CD8720B955B.title": "장인의 길"
+	"quest.30A51CD8720B955B.quest_desc": ["장인 기계를 5가지 써 보면 완료돼요.", "선물로 해골 광산 입구를 받아요. 땅에 놓고 우클릭하면 들어가요."]
+	"task.07F2E3FB43D9F31B.title": "장인 기계 5가지 써 보기"
+	"chapter.2C17924131427EF7.title": "10장. 물고기 연못"
+	"quest.034098075B7FA994.title": "물고기 연못 만들기"
+	"quest.034098075B7FA994.quest_desc": ["연못 뒤에 물이 3×4칸 있어야 해요."]
+	"quest.6497C74E38DB6FB2.title": "첫 물고기 넣기"
+	"quest.6497C74E38DB6FB2.quest_desc": ["물고기를 들고 연못을 우클릭하세요.", "아침마다 1마리씩 늘어나요."]
+	"task.2473D5AB39C9D976.title": "연못에 물고기 넣기"
+	"quest.3432C97CE05B9D9D.title": "첫 생선알"
+	"quest.3432C97CE05B9D9D.quest_desc": ["연못에 느낌표가 뜨면 우클릭해서 꺼내세요."]
+	"task.3ACB95E64426F8E2.title": "연못에서 생선알 꺼내기"
+	"quest.6D8C57FF4E74F8D9.title": "부탁 들어주기"
+	"quest.6D8C57FF4E74F8D9.quest_desc": ["물고기가 갖고 싶어 하는 것을 주면 더 많이 살 수 있어요."]
+	"task.7D5A0062F17259FC.title": "물고기의 부탁 들어주기"
+	"quest.552E1D75A508B96A.title": "숙성 생선알"
+	"quest.552E1D75A508B96A.quest_desc": ["생선알 5개를 절임통에 넣어 보세요. 더 비싸게 팔려요."]
+	"task.0C7E15255AE1E101.title": "절임통에서 숙성 생선알 꺼내기"
+	"quest.6B7F53D74CFF2AEC.title": "북적북적 연못"
+	"quest.6B7F53D74CFF2AEC.quest_desc": ["물고기를 10마리까지 채운 다음 연못을 우클릭하세요."]
+	"task.0F5F7B319BB9429D.title": "한 연못에 10마리 채우기"
+	"chapter.17367554DE40C5E1.title": "11장. 동물 친구"
+	"quest.1B4D1FCBA6C3F999.title": "동물 사료 8개"
+	"quest.1B4D1FCBA6C3F999.quest_desc": ["밀, 귀리, 보리로 만들어요.", "동물에게 매일 하나씩 주세요."]
+	"quest.26A8C4E80DFD47C2.title": "첫 쓰다듬기"
+	"quest.26A8C4E80DFD47C2.quest_desc": ["동물을 우클릭하면 쓰다듬어요. 하루에 한 번 할 수 있어요."]
+	"task.3F33570491D93D55.title": "동물 쓰다듬기"
+	"quest.45D21C7911767DF2.title": "우유통"
+	"quest.45D21C7911767DF2.quest_desc": ["우유통은 행크가 팔아요.", "소, 양, 염소에게서 우유를 짜 보세요."]
+	"task.694FE9B3F49516A5.title": "우유통으로 우유 짜기"
+	"quest.405A1CF16F53F589.title": "하트 5칸"
+	"quest.405A1CF16F53F589.quest_desc": ["밥을 주고 매일 쓰다듬으면 하트가 차요.", "친해지면 크고 좋은 상품이 나와요."]
+	"task.0F9362D2205F4913.title": "동물 한 마리와 하트 5칸"
+	"quest.09252201BABC79D7.title": "트러플 찾기"
+	"quest.09252201BABC79D7.quest_desc": ["친한 돼지가 가끔 찾아와요. 하트 4칸부터예요."]
+	"quest.01D106417B870AA9.title": "마법 가위"
+	"quest.01D106417B870AA9.quest_desc": ["행크가 팔아요. 동물을 해치지 않고 고기와 가죽을 얻어요."]
+	"quest.05712A007ED97816.title": "평생 친구"
+	"quest.05712A007ED97816.quest_desc": ["동물 한 마리의 하트를 10칸까지 채워 보세요."]
+	"task.14CF60DC81C7F8AA.title": "동물 한 마리와 하트 10칸"
+	"chapter.4569302862940D6D.title": "12장. 해골 광산"
+	"quest.06BA245FA7D17EC6.title": "해골 광산 들어가기"
+	"quest.06BA245FA7D17EC6.quest_desc": ["광산 입구를 땅에 놓고 우클릭하세요.", "입구는 \"장인의 길\" 퀘스트나 금고 꾸러미에서 받아요."]
+	"task.15DA274B57461AB5.title": "해골 광산에 들어가기"
+	"quest.6AC0541E705AF420.title": "무사히 돌아오기"
+	"quest.6AC0541E705AF420.quest_desc": ["아침 6시 전에 나와야 해요.", "탈출 밧줄을 쓰거나 입구를 다시 우클릭하세요."]
+	"task.12042365B4427129.title": "제때 집으로 돌아오기"
+	"quest.2DFF06D8F28DECA1.title": "이리듐 원석 8개"
+	"quest.2DFF06D8F28DECA1.quest_desc": ["깊은 곳의 바위와 광석에서 나와요."]
+	"quest.0535E5874F32FFBC.title": "이리듐 주괴"
+	"quest.0535E5874F32FFBC.quest_desc": ["이리듐 원석을 화로에 녹여요."]
+	"quest.0EF03AB3F11D9C71.title": "가장 깊은 곳"
+	"quest.0EF03AB3F11D9C71.quest_desc": ["숨은 밧줄을 타고 맨 아래 단계까지 내려가 보세요.", "몬스터가 아주 세요."]
+	"task.031684835205A28D.title": "맨 아래 단계에 도착하기"
+	"quest.1A54E58C5638DB2D.title": "고대 동전"
+	"quest.1A54E58C5638DB2D.quest_desc": ["자동 기계를 만들 때 꼭 필요해요."]
+	"chapter.6616268AE2934F0C.title": "13장. 자동 기계"
+	"quest.1E0E3509775E7911.title": "먹이통"
+	"quest.1E0E3509775E7911.quest_desc": ["행크가 팔아요. 동물 사료를 넣어 두면 매일 먹여 줘요."]
+	"quest.22EE9F5CC16B150D.title": "장인 호퍼"
+	"quest.22EE9F5CC16B150D.quest_desc": ["위 상자의 재료를 기계에 넣고, 완성품은 아래 상자에 모아요."]
+	"quest.1013681C99C0D5DE.title": "자동 채집기"
+	"quest.1013681C99C0D5DE.quest_desc": ["우유와 특산물을 거둬 아래 상자에 넣어요."]
+	"quest.59095B556B4865B1.title": "물고기 연못 바구니"
+	"quest.59095B556B4865B1.quest_desc": ["다 된 생선알을 거둬 아래 상자에 넣어요."]
+	"quest.1A08B38FF06040EA.title": "자동 쓰다듬기 기계"
+	"quest.1A08B38FF06040EA.quest_desc": ["행크가 팔아요. 아침 7시에 주변 동물을 쓰다듬어요."]
+	"quest.286C0D5C46E5E0D8.title": "넓은 괭이"
+	"quest.286C0D5C46E5E0D8.quest_desc": ["행크에게 강화서를 사서 괭이와 함께 제작대에 넣고, 그 괭이로 땅을 갈아 보세요."]
+	"task.79CAB6AFCDD2395A.title": "넓은 괭이로 땅 갈기"
+	"quest.7EFABEF23198EF95.title": "손 안 대는 목장"
+	"quest.7EFABEF23198EF95.quest_desc": ["이제 목장이 알아서 돌아가요!"]
+	"chapter.137EB00F4C8CD0C8.title": "식료품 저장실"
+	"quest.028642395C392723.title": "봄 작물 꾸러미"
+	"quest.167DFD25E2EA6D8D.title": "여름 작물 꾸러미"
+	"quest.128914711B9DF235.title": "가을 작물 꾸러미"
+	"quest.1BA599A26BD6568F.title": "겨울 작물 꾸러미"
+	"quest.5DB923FB69FB4F3F.title": "식료품 저장실 완성!"
+	"quest.5DB923FB69FB4F3F.quest_desc": ["이 방의 꾸러미를 모두 채웠어요."]
+	"chapter.1D3467B4CD24621E.title": "부엌"
+	"quest.40349821FEF9DE3C.title": "아침 식사 꾸러미"
+	"quest.08826BA5874CEA3A.title": "수프 꾸러미"
+	"quest.270A8F6D2A3F30E2.title": "든든한 한 끼 꾸러미"
+	"quest.4E41AF79CBD58F88.title": "디저트 꾸러미"
+	"quest.436450C89E09640D.title": "부엌 완성!"
+	"quest.436450C89E09640D.quest_desc": ["이 방의 꾸러미를 모두 채웠어요."]
+	"chapter.095D16AA440BCEE4.title": "와인 저장고"
+	"quest.1FFE21FD75DAD4FB.title": "포도 꾸러미"
+	"quest.68EA6FA618C8A16A.title": "주스 꾸러미"
+	"quest.6B6256E067A2D215.title": "와인 꾸러미"
+	"quest.7B0D8C7C30D8755B.title": "와인 저장고 완성!"
+	"quest.7B0D8C7C30D8755B.quest_desc": ["이 방의 꾸러미를 모두 채웠어요."]
+	"chapter.48B55C138C9202DE.title": "목장"
+	"quest.435952F57F714D3B.title": "동물 꾸러미"
+	"quest.6FAE37DE814453AD.title": "치즈 꾸러미"
+	"quest.7D80F3CA8D43AFEA.title": "고기 꾸러미"
+	"quest.032D73B4A4013165.title": "목장 완성!"
+	"quest.032D73B4A4013165.quest_desc": ["이 방의 꾸러미를 모두 채웠어요."]
+	"chapter.69599ABBAEE46280.title": "포켓몬 연구실"
+	"quest.723915058B02B409.title": "나무열매 꾸러미"
+	"quest.2FE1011AEBDE483F.title": "에이콘 꾸러미"
+	"quest.062D1D76A289AA8E.title": "볼 꾸러미"
+	"quest.4FCBE8FA3576BCDB.title": "진화 돌 꾸러미"
+	"quest.0CA99335A88EB4AC.title": "포켓몬 연구실 완성!"
+	"quest.0CA99335A88EB4AC.quest_desc": ["이 방의 꾸러미를 모두 채웠어요."]
+	"chapter.7D956271FC998317.title": "장인의 방"
+	"quest.08F4FB7741B13CA3.title": "절임 꾸러미"
+	"quest.50252321BC7BA55C.title": "목장 꾸러미"
+	"quest.52465A1EC72DB8D1.title": "연못 꾸러미"
+	"quest.264FD4BD7C215F99.title": "귀한 맛 꾸러미"
+	"quest.0302C5C2B4D7A59F.title": "장인의 방 완성!"
+	"quest.0302C5C2B4D7A59F.quest_desc": ["이 방의 꾸러미를 모두 채웠어요."]
+	"chapter.4577BB4E1C0D591F.title": "금고"
+	"quest.50A59B917A021557.title": "코그 40개 꾸러미"
+	"quest.08753B94983E5DF8.title": "크라운 10개 꾸러미"
+	"quest.28966B7191D41AAD.title": "크라운 40개 꾸러미"
+	"quest.764221CE2D80B971.title": "크라운 100개 꾸러미"
+	"quest.5EDF7BB2BE775B81.title": "금고 완성!"
+	"quest.5EDF7BB2BE775B81.quest_desc": ["이 방의 꾸러미를 모두 채웠어요."]
+	"chapter.3DA86C8BCFEB4860.title": "완벽"
+	"quest.3BB82EB711CDD0BC.title": "완벽"
+	"quest.3BB82EB711CDD0BC.quest_desc": ["마을 회관의 모든 방을 채웠어요!", "코블 밸리의 진짜 주인이에요."]
+	"reward_table.44D1CFE40576F0E7.title": "씨앗 꾸러미"
+	"reward_table.063A9B7ABEB7C336.title": "농사 도구"
+	"reward_table.70376917250E09D2.title": "요리 재료"
+	"reward_table.23AEA02236526390.title": "포켓몬 용품"
+	"reward_table.012289BD4DDF246C.title": "행운 상자"
 }

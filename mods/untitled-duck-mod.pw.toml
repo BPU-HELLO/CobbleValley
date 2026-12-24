@@ -1,0 +1,13 @@
+name = "Untitled Duck Mod"
+filename = "untitledduckmod-2.0.0-neoforge+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ojFjz7JF/versions/SEZMbeVS/untitledduckmod-2.0.0-neoforge%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "10058fa10e5af3eebe7b85f8e60245f98d1a59b61bf4dafc09288b2d5a5d4741038c4cee28b575afc74a214d10c70ad1bb2fa5991a7e99c99a447d73e8c2b32f"
+
+[update]
+[update.modrinth]
+mod-id = "ojFjz7JF"
+version = "SEZMbeVS"

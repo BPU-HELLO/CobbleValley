@@ -1,0 +1,13 @@
+name = "Catch Indicator [Cobblemon Addon]"
+filename = "catchindicator-neoforge-3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tpTcu2PM/versions/H1WS0eLT/catchindicator-neoforge-3.2.jar"
+hash-format = "sha512"
+hash = "ed527d97bfa15ba4a6ae6d1ca3abb22d64650399652a289646711062d14764a459f25c408b66cb854904f96bde9bda4818fe5e722b338b888674db84af4db427"
+
+[update]
+[update.modrinth]
+mod-id = "tpTcu2PM"
+version = "H1WS0eLT"

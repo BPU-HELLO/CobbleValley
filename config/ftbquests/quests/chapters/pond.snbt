@@ -1,0 +1,143 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pond"
+	group: ""
+	icon: {
+		id: "kubejs:fish_pond"
+	}
+	id: "2C17924131427EF7"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "034098075B7FA994"
+			rewards: [{
+				id: "652939FB889C0B15"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "43828FC5D153AF7E"
+				item: { count: 1, id: "kubejs:fish_pond" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["034098075B7FA994"]
+			icon: {
+				id: "minecraft:cod"
+			}
+			id: "6497C74E38DB6FB2"
+			rewards: [{
+				count: 5
+				id: "68D081B39FB3299D"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2473D5AB39C9D976"
+				stage: "cv_p_fish"
+				type: "gamestage"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6497C74E38DB6FB2"]
+			icon: {
+				id: "kubejs:cod_roe"
+			}
+			id: "3432C97CE05B9D9D"
+			rewards: [{
+				count: 5
+				id: "7F2D40EAA6272A72"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3ACB95E64426F8E2"
+				stage: "cv_p_roe"
+				type: "gamestage"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3432C97CE05B9D9D"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6D8C57FF4E74F8D9"
+			rewards: [{
+				id: "76591A591906ADDC"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7D5A0062F17259FC"
+				stage: "cv_p_quest"
+				type: "gamestage"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D8C57FF4E74F8D9"]
+			icon: {
+				id: "kubejs:aged_cod_roe"
+			}
+			id: "552E1D75A508B96A"
+			rewards: [{
+				id: "7CF0DA44B9D3033D"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0C7E15255AE1E101"
+				stage: "cv_p_aged"
+				type: "gamestage"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["552E1D75A508B96A"]
+			icon: {
+				id: "minecraft:tropical_fish"
+			}
+			id: "6B7F53D74CFF2AEC"
+			rewards: [{
+				id: "580DAD41FC1F47FE"
+				table_id: 81779189394383980L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0F5F7B319BB9429D"
+				stage: "cv_p_full"
+				type: "gamestage"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

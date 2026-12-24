@@ -1,0 +1,23 @@
+{
+ "itemGroup.createrailwaysnavigator.tab": "Create 철도 길찾기",
+ "block.createrailwaysnavigator.advanced_display.ber.arrival": "도착",
+ "block.createrailwaysnavigator.advanced_display.ber.cancelled": "운행 취소",
+ "block.createrailwaysnavigator.advanced_display.ber.delay_abs_suffix": "분",
+ "block.createrailwaysnavigator.advanced_display.ber.delayed": "약 %s 늦어요",
+ "block.createrailwaysnavigator.advanced_display.ber.information_about_train": "%s 안내",
+ "block.createrailwaysnavigator.advanced_display.ber.cancelled2": "오늘 운행하지 않아요. 불편을 드려 죄송해요.",
+ "block.createrailwaysnavigator.advanced_display.ber.delayed2": "오늘 약 %s%s 늦어요.",
+ "block.createrailwaysnavigator.advanced_display.ber.reason": "이유: ",
+ "block.createrailwaysnavigator.advanced_display.ber.platform_changed": "오늘은 %s번 승강장",
+ "block.createrailwaysnavigator.advanced_display.ber.platform_and_station_changed": "오늘은 %s역 %s번 승강장",
+ "block.createrailwaysnavigator.penalty_anchor": "우회 표지",
+ "block.createrailwaysnavigator.penalty_anchor.filter": "적용할 기차",
+ "block.createrailwaysnavigator.penalty_anchor.penalty": "길찾기 감점",
+ "block.createrailwaysnavigator.penalty_anchor.tooltip.summary": "선로에 놓는 _장애물 표시_예요. 기차는 _감점이 가장 적은 길_로 가려고 해요. _감점_을 높이면 그 길을 덜 지나가요.",
+ "block.createrailwaysnavigator.penalty_anchor.tooltip.condition1": "렌치로 우클릭하면",
+ "block.createrailwaysnavigator.penalty_anchor.tooltip.behaviour1": "블록 _옆면_에서 _감점_을 바꿔요.",
+ "block.createrailwaysnavigator.penalty_anchor.tooltip.condition2": "위나 아래에서 신호를 받으면",
+ "block.createrailwaysnavigator.penalty_anchor.tooltip.behaviour2": "신호가 셀수록 _감점이 줄고_, _가장 세면 꺼져요_. _비교기_로 남은 감점을 읽을 수 있어요.",
+ "block.createrailwaysnavigator.penalty_anchor.tooltip.condition3": "기차가 지나가면",
+ "block.createrailwaysnavigator.penalty_anchor.tooltip.behaviour3": "_옆면 네 곳_에서 _레드스톤 신호_를 내보내요."
+}

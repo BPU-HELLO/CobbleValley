@@ -1,0 +1,13 @@
+{
+ "id": [
+  "minecraft:witch"
+ ],
+ "entityTypeTag": [],
+ "attachedElementalType": [
+  "Dark"
+ ],
+ "weakness": [],
+ "resistance": [],
+ "immune": [],
+ "ignoredByMoldBreaker": false
+}

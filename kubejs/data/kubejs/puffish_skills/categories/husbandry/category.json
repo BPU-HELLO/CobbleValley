@@ -1,0 +1,12 @@
+{
+ "unlocked_by_default": true,
+ "title": "목축",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:lead"
+  }
+ },
+ "background": "minecraft:textures/block/oak_planks.png",
+ "spent_points_limit": 12
+}

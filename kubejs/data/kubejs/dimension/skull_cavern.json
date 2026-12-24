@@ -1,0 +1,138 @@
+{
+ "type": "kubejs:skull_cavern",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "kubejs:skull_cavern",
+  "biome_source": {
+   "type": "minecraft:multi_noise",
+   "biomes": [
+    {
+     "biome": "kubejs:mine_umbra",
+     "parameters": {
+      "temperature": [
+       0.15,
+       1
+      ],
+      "humidity": [
+       -1,
+       1
+      ],
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "depth": [
+       0,
+       0.5
+      ],
+      "offset": 0
+     }
+    },
+    {
+     "biome": "kubejs:mine_blackstone",
+     "parameters": {
+      "temperature": [
+       -1,
+       0.15
+      ],
+      "humidity": [
+       -1,
+       1
+      ],
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "depth": [
+       0,
+       0.5
+      ],
+      "offset": 0
+     }
+    },
+    {
+     "biome": "kubejs:mine_desert",
+     "parameters": {
+      "temperature": [
+       -1,
+       1
+      ],
+      "humidity": [
+       -1,
+       1
+      ],
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "depth": [
+       0.5,
+       1
+      ],
+      "offset": 0
+     }
+    },
+    {
+     "biome": "kubejs:mine_frozen",
+     "parameters": {
+      "temperature": [
+       -1,
+       1
+      ],
+      "humidity": [
+       -1,
+       1
+      ],
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "depth": [
+       1,
+       1.5
+      ],
+      "offset": 0
+     }
+    },
+    {
+     "biome": "kubejs:mine_stone",
+     "parameters": {
+      "temperature": [
+       -1,
+       0.15
+      ],
+      "humidity": [
+       -1,
+       1
+      ],
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "depth": [
+       1.5,
+       2
+      ],
+      "offset": 0
+     }
+    },
+    {
+     "biome": "kubejs:mine_lush",
+     "parameters": {
+      "temperature": [
+       0.15,
+       1
+      ],
+      "humidity": [
+       -1,
+       1
+      ],
+      "continentalness": 0,
+      "erosion": 0,
+      "weirdness": 0,
+      "depth": [
+       1.5,
+       2
+      ],
+      "offset": 0
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "bountiful.advancement.fetch_quest.desc": "현상금 목표인 몹을 애완동물이 처치하게 하세요",
+ "bountiful.advancement.fetch_quest.title": "그냥 '물어와' 퀘스트",
+ "bountiful.advancement.ninety_five_theses.desc": "한 현상금 게시판에 모든 종류의 칙령을 넣으세요",
+ "bountiful.advancement.ninety_five_theses.title": "95개조 반박문",
+ "bountiful.advancement.printing_press.desc": "모루에서 칙령 두 개를 합치세요",
+ "bountiful.advancement.printing_press.title": "인쇄기",
+ "bountiful.bounty.expired": "기한이 지난 의뢰예요.",
+ "bountiful.decree.inventor.name": "발명",
+ "bountiful.decree.mason.name": "석공",
+ "bountiful.decree.tinker.name": "땜질",
+ "bountiful.entry.cleric_objs.brew_swiftness": "기본 신속의 물약 양조하기",
+ "bountiful.entry.cleric_objs.cure_zombie_villager": "좀비 주민 치료하기",
+ "bountiful.entry.fisherman_obj_catch_ench_book": "마법이 부여된 책 낚기",
+ "bountiful.mod.name": "현상금",
+ "itemGroup.bountiful": "현상금",
+ "stat.bountiful.bounty_completion_time": "현상금 완료 시간 (합계)"
+}

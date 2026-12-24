@@ -1,0 +1,132 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ranch"
+	group: ""
+	icon: {
+		id: "farm_and_charm:feeding_trough"
+	}
+	id: "0E4CDAF604D267F3"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "7C54E68D09BAA6D4"
+			rewards: [{
+				count: 5
+				id: "73B4E0D9A966B633"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "672A47BD080E931A"
+				item: { count: 1, id: "farm_and_charm:chicken_coop" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C54E68D09BAA6D4"]
+			id: "160CA5C5C1B3EE8F"
+			rewards: [{
+				count: 5
+				id: "2ECD6D64209188EC"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6B663CC0CA3B8873"
+				item: { count: 1, id: "farm_and_charm:feeding_trough" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["160CA5C5C1B3EE8F"]
+			id: "48CCC225467E5EA2"
+			rewards: [{
+				count: 5
+				id: "218DBE1FC2194440"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 2L
+				id: "722F2C705E7FDE2E"
+				item: { count: 1, id: "farm_and_charm:butter" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["48CCC225467E5EA2"]
+			id: "0FE6E552E4AF8B50"
+			rewards: [{
+				count: 10
+				id: "1DFFD3EF845E728A"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "17049DB7FD6B4AA3"
+				item: { count: 1, id: "meadow:goat_cheese_wheel" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0FE6E552E4AF8B50"]
+			id: "1E090E076EBB6273"
+			rewards: [{
+				count: 10
+				id: "27A3C107F973044F"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "71FB85A63342C299"
+				item: { count: 1, id: "meadow:sheep_cheese_wheel" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E090E076EBB6273"]
+			id: "2A8736CF68A3230C"
+			rewards: [{
+				id: "7E193DB97F03F854"
+				table_id: 448842064364815158L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "504762C621CDA553"
+				item: { count: 1, id: "meadow:felting_needle" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,131 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "wine"
+	group: ""
+	icon: {
+		id: "vinery:fermentation_barrel"
+	}
+	id: "1DBCFD4296131D70"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "28A974D1A7A0D297"
+			rewards: [{
+				count: 5
+				id: "03FB12691CF5F084"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2A31F5BC7F8A7E91"
+				item: { count: 1, id: "vinery:red_grapejuice" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["28A974D1A7A0D297"]
+			id: "18BE0426DD3C6FCB"
+			rewards: [{
+				count: 5
+				id: "27DA69BDC925ECB7"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4F3B55FCFEA1904B"
+				item: { count: 1, id: "vinery:white_grapejuice" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18BE0426DD3C6FCB"]
+			id: "468A20450E7968D4"
+			rewards: [{
+				count: 10
+				id: "5FFCC7D758431345"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1D7307B1403D1971"
+				item: { count: 1, id: "vinery:apple_cider" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["468A20450E7968D4"]
+			id: "3F982E778642D82E"
+			rewards: [{
+				count: 10
+				id: "25502672B4D74F67"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "12B9B11DE13DC449"
+				item: { count: 1, id: "vinery:apple_wine" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F982E778642D82E"]
+			id: "0B23F25357F74B87"
+			rewards: [{
+				count: 10
+				id: "0ACA2F2CE8688F4E"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4E46FD43FEE51DBE"
+				item: { count: 1, id: "vinery:mead" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0B23F25357F74B87"]
+			id: "6B650E8B9B381F6E"
+			rewards: [{
+				id: "1488F85AEEE72BDB"
+				table_id: 81779189394383980L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5367589B4088C432"
+				item: { count: 1, id: "vinery:oak_wine_rack_small" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

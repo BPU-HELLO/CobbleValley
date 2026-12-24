@@ -1,0 +1,253 @@
+{
+ "bo_field": {
+  "title": "풍요로운 밭",
+  "description": "작물을 직접 수확하면 하나 더 나와요.\n책 상인: 20썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_field"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_field",
+     "lock_command": "kubejs stages remove @s cv_sk_book_field"
+    }
+   }
+  ]
+ },
+ "bo_wood": {
+  "title": "나무꾼의 하루",
+  "description": "나무를 베면 15% 확률로 원목이 하나 더 나와요.\n책 상인: 4썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_wood"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_wood",
+     "lock_command": "kubejs stages remove @s cv_sk_book_wood"
+    }
+   }
+  ]
+ },
+ "bo_ore": {
+  "title": "반짝이는 광석",
+  "description": "광석을 캐면 레드스톤이 하나 더 나와요.\n책 상인: 20썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_ore"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_ore",
+     "lock_command": "kubejs stages remove @s cv_sk_book_ore"
+    }
+   }
+  ]
+ },
+ "bo_fish": {
+  "title": "물고기 백과",
+  "description": "물고기·해산물 출하 가격 +25%\n(낚시 스킬과 함께 적용돼요)\n책 상인: 12썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_fish"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_fish",
+     "lock_command": "kubejs stages remove @s cv_sk_book_fish"
+    }
+   }
+  ]
+ },
+ "bo_animal": {
+  "title": "동물과 친해지기",
+  "description": "동물을 번식시킬 때 목축 경험치를 두 배로 받아요.\n책 상인: 4썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_animal"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_animal",
+     "lock_command": "kubejs stages remove @s cv_sk_book_animal"
+    }
+   }
+  ]
+ },
+ "bo_melee": {
+  "title": "강하게 때리는 법",
+  "description": "근접 피해 +4\n책 상인: 4썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_melee"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:melee_damage",
+     "value": 4,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "bo_loot": {
+  "title": "보물 보는 눈",
+  "description": "탐험 전리품 출하 가격 +25%\n(탐험 스킬과 함께 적용돼요)\n책 상인: 8썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_loot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_loot",
+     "lock_command": "kubejs stages remove @s cv_sk_book_loot"
+    }
+   }
+  ]
+ },
+ "bo_pokemon": {
+  "title": "포켓몬 연구 노트",
+  "description": "내 포켓몬이 받는 경험치 +10%\n(훈련 스킬과 함께 적용돼요)\n책 상인: 8썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_pokemon"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_pokemon",
+     "lock_command": "kubejs stages remove @s cv_sk_book_pokemon"
+    }
+   }
+  ]
+ },
+ "bo_pond": {
+  "title": "제5연못",
+  "description": "물고기 연못이 부탁하는 아이템 개수가 절반이 돼요.\n책 상인: 8썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_pond"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_pond",
+     "lock_command": "kubejs stages remove @s cv_sk_book_pond"
+    }
+   }
+  ]
+ },
+ "bo_bull": {
+  "title": "황소물고기 수첩",
+  "description": "연못에서 꺼내는 물고기에 품질 별이 붙어요.\n(연못에 물고기가 많을수록 좋은 별)\n책 상인: 8썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_bull"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_bull",
+     "lock_command": "kubejs stages remove @s cv_sk_book_bull"
+    }
+   }
+  ]
+ }
+}

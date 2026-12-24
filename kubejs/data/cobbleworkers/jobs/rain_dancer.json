@@ -1,0 +1,17 @@
+{
+ "id": "cobbleworkers:rain_dancer",
+ "cooldown": 600,
+ "cooldown_scope": "PER_PLAYER",
+ "requirements": {
+  "species": [
+   "slowpoke"
+  ]
+ },
+ "components": [
+  {
+   "type": "cobbleworkers:mutate_weather",
+   "weather": "RAIN"
+  }
+ ],
+ "enabled": false
+}

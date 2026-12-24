@@ -1,0 +1,690 @@
+{
+ "fi_t0": {
+  "title": "행운 +0.25",
+  "description": "운이 조금 좋아져요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.25,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_t1": {
+  "title": "호흡",
+  "description": "물속에서 숨을 더 오래 쉬어요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:turtle_helmet"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "additional_attributes:respiration",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_t2": {
+  "title": "입질 빠르게",
+  "description": "물고기가 더 빨리 물어요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:string"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "additional_attributes:fishing_lure",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_t3": {
+  "title": "낚시 행운",
+  "description": "보물이 더 잘 낚여요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "additional_attributes:fishing_luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_a0": {
+  "title": "낚시꾼",
+  "description": "물고기를 낚으면 1마리 더 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cod_bucket"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_fisher",
+     "lock_command": "kubejs stages remove @s cv_sk_fisher"
+    }
+   }
+  ]
+ },
+ "fi_as0": {
+  "title": "낚시 행운",
+  "description": "보물이 더 잘 낚여요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "additional_attributes:fishing_luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_a1": {
+  "title": "신비한 바다",
+  "description": "비 오는 날 낚시하면 20% 확률로 귀한 물고기가 같이 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "aquaculture:goldfish"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_mystic",
+     "lock_command": "kubejs stages remove @s cv_sk_mystic"
+    }
+   }
+  ]
+ },
+ "fi_a2": {
+  "title": "얼어붙은 보물",
+  "description": "겨울에 낚시하면 15% 확률로 보물 상자가 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "aquaculture:treasure_chest"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_frozen",
+     "lock_command": "kubejs stages remove @s cv_sk_frozen"
+    }
+   }
+  ]
+ },
+ "fi_a3": {
+  "title": "떠다니는 목재",
+  "description": "낚시하면 20% 확률로 나무 원목 4개가 같이 올라와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "aquaculture:driftwood"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_wood",
+     "lock_command": "kubejs stages remove @s cv_sk_wood"
+    }
+   }
+  ]
+ },
+ "fi_as1": {
+  "title": "호흡",
+  "description": "물속에서 숨을 더 오래 쉬어요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:turtle_helmet"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "additional_attributes:respiration",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_as2": {
+  "title": "입질 빠르게",
+  "description": "물고기가 더 빨리 물어요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:string"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "additional_attributes:fishing_lure",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_as3": {
+  "title": "행운 +0.25",
+  "description": "운이 조금 좋아져요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.25,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_a4": {
+  "title": "무지갯빛 보상",
+  "description": "낚시하면 1% 확률로 바다의 심장이 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:heart_of_the_sea"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_bounty_sea",
+     "lock_command": "kubejs stages remove @s cv_sk_bounty_sea"
+    }
+   }
+  ]
+ },
+ "fi_a5": {
+  "title": "낚시의 대가",
+  "description": "물고기를 낚으면 3마리 더 나와요.\n(낚시꾼과 더해지지 않아요)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:tropical_fish_bucket"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_school",
+     "lock_command": "kubejs stages remove @s cv_sk_school"
+    }
+   }
+  ]
+ },
+ "fi_b0": {
+  "title": "생선 장수",
+  "description": "물고기·해산물 출하 가격 +25%",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:salmon"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_fish_seller",
+     "lock_command": "kubejs stages remove @s cv_sk_fish_seller"
+    }
+   }
+  ]
+ },
+ "fi_bs0": {
+  "title": "낚시 행운",
+  "description": "보물이 더 잘 낚여요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "additional_attributes:fishing_luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_b1": {
+  "title": "물때",
+  "description": "아침과 저녁에는 물고기가 훨씬 빨리 물어요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:clock"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_tide",
+     "lock_command": "kubejs stages remove @s cv_sk_tide"
+    }
+   }
+  ]
+ },
+ "fi_b2": {
+  "title": "뜨거운 손",
+  "description": "물고기를 낚으면 25% 확률로 구운 생선도 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cooked_cod"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_hot",
+     "lock_command": "kubejs stages remove @s cv_sk_hot"
+    }
+   }
+  ]
+ },
+ "fi_b3": {
+  "title": "잠수부",
+  "description": "물속에서 훨씬 빨리 움직여요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.water_movement_efficiency",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_bs1": {
+  "title": "호흡",
+  "description": "물속에서 숨을 더 오래 쉬어요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:turtle_helmet"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "additional_attributes:respiration",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_bs2": {
+  "title": "입질 빠르게",
+  "description": "물고기가 더 빨리 물어요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:string"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "additional_attributes:fishing_lure",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_bs3": {
+  "title": "행운 +0.25",
+  "description": "운이 조금 좋아져요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 0.25,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fi_b4": {
+  "title": "세포분열",
+  "description": "물고기를 낚을 때 낚시 경험치를 두 배로 받아요.\n연못에서 물고기를 꺼내면 2마리가 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:slime_ball"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_mitosis",
+     "lock_command": "kubejs stages remove @s cv_sk_mitosis"
+    }
+   }
+  ]
+ },
+ "fi_b5": {
+  "title": "생선 타이쿤",
+  "description": "물고기·해산물 출하 가격 +50%\n(앞 스킬과 더해지지 않고 큰 쪽만 적용돼요)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nautilus_shell"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_fish_tycoon",
+     "lock_command": "kubejs stages remove @s cv_sk_fish_tycoon"
+    }
+   }
+  ]
+ },
+ "fi_m0": {
+  "title": "캐비어 수확",
+  "description": "물고기 연못에서 어란이 최대 2개 더 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:salmon_roe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_caviar",
+     "lock_command": "kubejs stages remove @s cv_sk_caviar"
+    }
+   }
+  ]
+ },
+ "fi_m1": {
+  "title": "쓰레기 수집가",
+  "description": "물고기 연못에서 덤이 나올 확률이 두 배예요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "aquaculture:tin_can"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_scum",
+     "lock_command": "kubejs stages remove @s cv_sk_scum"
+    }
+   }
+  ]
+ },
+ "fi_m2": {
+  "title": "남획",
+  "description": "물고기 연못에서 어란이 최대 3개 더 나와요.\n(캐비어 수확과 더해져요)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:aged_salmon_roe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_overfish",
+     "lock_command": "kubejs stages remove @s cv_sk_overfish"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+﻿코블 밸리 한국어 글자 - 출처와 사용 조건
+
+1. assets/sunlit_ko/lang/ko_kr.json
+   - 출처: Society: Sunlit Valley 4.1.5A 의 한국어 번역 (kubejs/assets/*/lang/ko_kr.json)
+   - 만든 사람: Chakyl 과 Society: Sunlit Valley 번역에 참여한 분들
+   - 원본: https://github.com/Chakyl/society-sunlit-valley
+   - 사용 조건: GNU General Public License v3.0 (같은 폴더의 korean_LICENSE_GPL3.txt)
+   - 바꾼 것 (2026-12-25): 여러 파일을 하나로 합침. 코블 밸리에 있는 글자 중 한국어가 없던 것만 남김.
+     코블 밸리와 이름이 다른 것은 고치거나 뺌.
+   - 이 파일은 바꾼 부분까지 GPL v3.0 을 그대로 따릅니다. 보증은 없습니다.
+
+2. assets 의 나머지 lang/ko_kr.json (cvko 등)
+   - 코블 밸리에서 따로 번역한 글자입니다. 위 번역을 가져온 것이 아닙니다.
+
+Korean strings in sunlit_ko/lang/ko_kr.json are taken from Society: Sunlit Valley (Chakyl and contributors),
+merged and modified on 2026-12-25, and are licensed under GPL-3.0. See korean_LICENSE_GPL3.txt.

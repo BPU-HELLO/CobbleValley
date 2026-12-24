@@ -1,0 +1,25 @@
+{
+	id: "063A9B7ABEB7C336"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 16
+			id: "0F8AD68E76BB3C81"
+			item: {
+				count: 1
+				id: "farm_and_charm:fertilizer"
+			}
+		}
+		{ id: "626BCF86FD80A245", item: { count: 1, id: "farm_and_charm:water_sprinkler" } }
+		{ id: "3B6B08956C3347AD", item: { count: 1, id: "meadow:watering_can" } }
+		{
+			count: 32
+			id: "0ECFC112D54CE853"
+			item: {
+				count: 1
+				id: "minecraft:bone_meal"
+			}
+		}
+	]
+}

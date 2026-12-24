@@ -1,0 +1,443 @@
+{
+ "shop_id": "general",
+ "name": "행크",
+ "appearance": {
+  "texture": "dialog:textures/portraits/cv_general"
+ },
+ "hidden_from_selector": true,
+ "hidden_from_auto_trader": true,
+ "trades": [
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 3
+   },
+   "offer": {
+    "id": "minecraft:iron_hoe",
+    "count": 1
+   },
+   "numismatics_cost": 240,
+   "trade_id": "cv_general_iron_hoe",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 3
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 3
+   },
+   "offer": {
+    "id": "minecraft:bucket",
+    "count": 1
+   },
+   "numismatics_cost": 240,
+   "trade_id": "cv_general_bucket",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 3
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 2
+   },
+   "offer": {
+    "id": "minecraft:shears",
+    "count": 1
+   },
+   "numismatics_cost": 160,
+   "trade_id": "cv_general_shears",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 2
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 4
+   },
+   "offer": {
+    "id": "kubejs:milk_pail",
+    "count": 1
+   },
+   "numismatics_cost": 256,
+   "trade_id": "cv_general_milk_pail"
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   },
+   "offer": {
+    "id": "kubejs:animal_feed",
+    "count": 1
+   },
+   "numismatics_cost": 16,
+   "trade_id": "cv_general_animal_feed"
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "minecraft:bone_meal",
+    "count": 8
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_general_bone_meal",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 2
+   },
+   "offer": {
+    "id": "minecraft:glass_bottle",
+    "count": 4
+   },
+   "numismatics_cost": 40,
+   "trade_id": "cv_general_glass_bottle",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 2
+   },
+   "offer": {
+    "id": "minecraft:sugar",
+    "count": 4
+   },
+   "numismatics_cost": 40,
+   "trade_id": "cv_general_sugar",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "minecraft:cocoa_beans",
+    "count": 4
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_general_cocoa_beans",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "minecraft:honey_bottle",
+    "count": 1
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_general_honey_bottle",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 2
+   },
+   "offer": {
+    "id": "minecraft:torch",
+    "count": 16
+   },
+   "numismatics_cost": 40,
+   "trade_id": "cv_general_torch",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 1
+   },
+   "offer": {
+    "id": "kubejs:regret_farming",
+    "count": 1
+   },
+   "numismatics_cost": 4096,
+   "trade_id": "cv_general_regret_farming"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 1
+   },
+   "offer": {
+    "id": "kubejs:regret_mining",
+    "count": 1
+   },
+   "numismatics_cost": 4096,
+   "trade_id": "cv_general_regret_mining"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 1
+   },
+   "offer": {
+    "id": "kubejs:regret_fishing",
+    "count": 1
+   },
+   "numismatics_cost": 4096,
+   "trade_id": "cv_general_regret_fishing"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 1
+   },
+   "offer": {
+    "id": "kubejs:regret_husbandry",
+    "count": 1
+   },
+   "numismatics_cost": 4096,
+   "trade_id": "cv_general_regret_husbandry"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 1
+   },
+   "offer": {
+    "id": "kubejs:regret_adventuring",
+    "count": 1
+   },
+   "numismatics_cost": 4096,
+   "trade_id": "cv_general_regret_adventuring"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 1
+   },
+   "offer": {
+    "id": "kubejs:regret_pokemon",
+    "count": 1
+   },
+   "numismatics_cost": 4096,
+   "trade_id": "cv_general_regret_pokemon"
+  },
+  {
+   "request": {
+    "id": "numismatics:crown",
+    "count": 1
+   },
+   "offer": {
+    "id": "kubejs:merchant_ticket_book",
+    "count": 1
+   },
+   "numismatics_cost": 512,
+   "trade_id": "cv_general_merchant_ticket_book"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 1
+   },
+   "offer": {
+    "id": "kubejs:feeding_trough",
+    "count": 1
+   },
+   "numismatics_cost": 4096,
+   "trade_id": "cv_general_feeding_trough"
+  },
+  {
+   "request": {
+    "id": "numismatics:crown",
+    "count": 6
+   },
+   "offer": {
+    "id": "kubejs:magic_shears",
+    "count": 1
+   },
+   "numismatics_cost": 3072,
+   "trade_id": "cv_general_magic_shears"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 48
+   },
+   "offer": {
+    "id": "kubejs:auto_petter",
+    "count": 1
+   },
+   "numismatics_cost": 196608,
+   "trade_id": "cv_general_auto_petter"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 48
+   },
+   "offer": {
+    "id": "kubejs:friendship_necklace",
+    "count": 1
+   },
+   "numismatics_cost": 196608,
+   "trade_id": "cv_general_friendship_necklace"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 4
+   },
+   "offer": {
+    "id": "kubejs:wide_hoe_1",
+    "count": 1
+   },
+   "numismatics_cost": 16384,
+   "trade_id": "cv_general_wide_hoe_1"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 32
+   },
+   "offer": {
+    "id": "kubejs:wide_hoe_2",
+    "count": 1
+   },
+   "numismatics_cost": 131072,
+   "trade_id": "cv_general_wide_hoe_2"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 8
+   },
+   "offer": {
+    "id": "kubejs:stone_hand",
+    "count": 1
+   },
+   "numismatics_cost": 32768,
+   "trade_id": "cv_general_stone_hand"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 8
+   },
+   "offer": {
+    "id": "kubejs:cordyceps",
+    "count": 1
+   },
+   "numismatics_cost": 32768,
+   "trade_id": "cv_general_cordyceps"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 8
+   },
+   "offer": {
+    "id": "kubejs:enkephalin",
+    "count": 1
+   },
+   "numismatics_cost": 32768,
+   "trade_id": "cv_general_enkephalin"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 8
+   },
+   "offer": {
+    "id": "kubejs:ancient_cog",
+    "count": 1
+   },
+   "numismatics_cost": 32768,
+   "trade_id": "cv_general_ancient_cog"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 8
+   },
+   "offer": {
+    "id": "kubejs:tiny_gnome",
+    "count": 1
+   },
+   "numismatics_cost": 32768,
+   "trade_id": "cv_general_tiny_gnome"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 16
+   },
+   "offer": {
+    "id": "kubejs:black_opal",
+    "count": 1
+   },
+   "numismatics_cost": 65536,
+   "trade_id": "cv_general_black_opal"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 24
+   },
+   "offer": {
+    "id": "kubejs:ancient_roe",
+    "count": 1
+   },
+   "numismatics_cost": 98304,
+   "trade_id": "cv_general_ancient_roe"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 24
+   },
+   "offer": {
+    "id": "kubejs:broken_clock",
+    "count": 1
+   },
+   "numismatics_cost": 98304,
+   "trade_id": "cv_general_broken_clock"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 24
+   },
+   "offer": {
+    "id": "kubejs:recycled_core",
+    "count": 1
+   },
+   "numismatics_cost": 98304,
+   "trade_id": "cv_general_recycled_core"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+name = "Cobblemon Fight or Flight Reborn"
+filename = "fightorflight-neoforge-0.12.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cTdIg5HZ/versions/M4b8BPDN/fightorflight-neoforge-0.12.0.jar"
+hash-format = "sha512"
+hash = "601c7b77205c51002d3675cca1a20d000a338414566cad289f4931d836b8b46f83f5856f177cdf8a58d106e45a0014f37779bac71e9e6a61cfd53d0123ed8d50"
+
+[update]
+[update.modrinth]
+mod-id = "cTdIg5HZ"
+version = "M4b8BPDN"

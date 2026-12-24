@@ -1,0 +1,15 @@
+{
+ "id": [
+  "minecraft:zombie",
+  "minecraft:skeleton",
+  "minecraft:creeper"
+ ],
+ "entityTypeTag": [],
+ "attachedElementalType": [
+  "Rock"
+ ],
+ "weakness": [],
+ "resistance": [],
+ "immune": [],
+ "ignoredByMoldBreaker": false
+}

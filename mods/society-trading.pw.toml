@@ -1,0 +1,13 @@
+name = "Society Trading"
+filename = "society_trading-2.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rFRQxRZI/versions/jh6y5Rya/society_trading-2.0.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "0c4724c0520c0d38434c55b4eb38157bca61712d1ef9ebf044c93f67a00544e00f732f33341e30a502c7ce3623cfa7a8f51a3eca85586473f94953ec90c4f205"
+
+[update]
+[update.modrinth]
+mod-id = "rFRQxRZI"
+version = "jh6y5Rya"

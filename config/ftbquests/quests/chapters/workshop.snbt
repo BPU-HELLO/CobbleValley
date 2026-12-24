@@ -1,0 +1,204 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "workshop"
+	group: "7ED9464765305D68"
+	icon: {
+		id: "kubejs:aging_cask"
+	}
+	id: "7D956271FC998317"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "08F4FB7741B13CA3"
+			rewards: [
+				{
+					id: "3EBF269EC79D19E5"
+					table_id: 8086047204093856210L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "65FDB360D6245EB0"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2B09A611B4723FAE"
+					item: { count: 1, id: "kubejs:apple_preserves" }
+					type: "item"
+				}
+				{
+					id: "62AEE390D331423F"
+					item: { count: 1, id: "kubejs:carrot_preserves" }
+					type: "item"
+				}
+				{
+					id: "22348D5E8A61CC75"
+					item: { count: 1, id: "kubejs:potato_preserves" }
+					type: "item"
+				}
+				{
+					id: "2E2930336E668304"
+					item: { count: 1, id: "kubejs:strawberry_preserves" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "50252321BC7BA55C"
+			rewards: [
+				{
+					id: "65B1BAE3ED91F8CB"
+					table_id: 448842064364815158L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "1A142570E611E7C9"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "3D2141DF37D8CF52"
+					item: { count: 1, id: "kubejs:mayonnaise" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0C0696F026E349F1"
+					item: { count: 1, id: "kubejs:canvas" }
+					type: "item"
+				}
+				{
+					id: "70154335A5C81123"
+					item: { count: 1, id: "kubejs:dried_apple" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "52465A1EC72DB8D1"
+			rewards: [
+				{
+					id: "20D37AB8908D9250"
+					table_id: 2571168506075833232L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "03EDE833AC3757D0"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "02FF288E66DD9CD9"
+					item: { count: 1, id: "kubejs:aged_cod_roe" }
+					type: "item"
+				}
+				{
+					id: "1E14603CB428FD72"
+					item: { count: 1, id: "kubejs:aged_salmon_roe" }
+					type: "item"
+				}
+				{
+					id: "7B80B1F49DCD5D61"
+					item: { count: 1, id: "kubejs:smoked_cod" }
+					type: "item"
+				}
+				{
+					id: "69E79290EF6EAB6A"
+					item: { count: 1, id: "kubejs:smoked_salmon" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "264FD4BD7C215F99"
+			rewards: [{
+				id: "44D54CD16EEACB2F"
+				table_id: 81779189394383980L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "564E5A7A7F9580D1"
+					item: { count: 1, id: "kubejs:aged_cheese_wheel" }
+					type: "item"
+				}
+				{
+					id: "65F94673635CFBBA"
+					item: { count: 1, id: "kubejs:truffle_oil" }
+					type: "item"
+				}
+				{
+					id: "0BBA35D3D23FE21B"
+					item: { count: 1, id: "kubejs:maple_syrup" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"08F4FB7741B13CA3"
+				"50252321BC7BA55C"
+				"52465A1EC72DB8D1"
+				"264FD4BD7C215F99"
+			]
+			id: "0302C5C2B4D7A59F"
+			rewards: [
+				{
+					count: 4
+					id: "22ACE6997432FAF2"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "75C23385E2ECDB36"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3EA7981E1154B718"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+	]
+}

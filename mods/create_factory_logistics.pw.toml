@@ -1,0 +1,13 @@
+name = "Create Factory Logistics"
+filename = "create_factory_logistics-1.21.1-1.6.2-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QMGO17gm/versions/pGiYLgo8/create_factory_logistics-1.21.1-1.6.2-all.jar"
+hash-format = "sha512"
+hash = "f4bc2b070bd2a097e04868450a44afb0cefa2a51917d8c2cba8f00a0a86ccc1bb23a9a16fcd32dda5ad6646c6f9800db639cb2fdb392417039fa4fe8b15cb311"
+
+[update]
+[update.modrinth]
+mod-id = "QMGO17gm"
+version = "pGiYLgo8"

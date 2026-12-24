@@ -1,0 +1,168 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cellar"
+	group: "7ED9464765305D68"
+	icon: {
+		id: "vinery:red_wine"
+	}
+	id: "095D16AA440BCEE4"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "1FFE21FD75DAD4FB"
+			rewards: [
+				{
+					id: "7AC287C2DABE3E44"
+					table_id: 4958973242962800871L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "307DE8C91A3FB548"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "5790E5D937F1EDBA"
+					item: { count: 1, id: "vinery:red_grape" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3DFCAB8E198D99E2"
+					item: { count: 1, id: "vinery:white_grape" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "68EA6FA618C8A16A"
+			rewards: [
+				{
+					id: "6FACE6598736798A"
+					table_id: 448842064364815158L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "45329DE01E61F3CA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "408DD7A877D7E704"
+					item: { count: 1, id: "vinery:red_grapejuice" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "12E7049E8698F962"
+					item: { count: 1, id: "vinery:white_grapejuice" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "61FB0E40F19CACA6"
+					item: { count: 1, id: "vinery:apple_juice" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "6B6256E067A2D215"
+			rewards: [
+				{
+					id: "435A8AC879BDBD15"
+					table_id: 8086047204093856210L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "625E918742BCE19F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1B1F06CED99F5419"
+					item: { count: 1, id: "vinery:red_wine" }
+					type: "item"
+				}
+				{
+					id: "30F3DD5096BA3FF2"
+					item: { count: 1, id: "vinery:apple_wine" }
+					type: "item"
+				}
+				{
+					id: "3D4E7AF0ABFE2FBD"
+					item: { count: 1, id: "vinery:mead" }
+					type: "item"
+				}
+				{
+					id: "03DE0EB5785E6A93"
+					item: { count: 1, id: "vinery:apple_cider" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1FFE21FD75DAD4FB"
+				"68EA6FA618C8A16A"
+				"6B6256E067A2D215"
+			]
+			id: "7B0D8C7C30D8755B"
+			rewards: [
+				{
+					count: 30
+					id: "2620AE8827CC3602"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "7309501E9500C52F"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7FBB7B500D5392BB"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+	]
+}

@@ -1,0 +1,160 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "auto"
+	group: ""
+	icon: {
+		id: "kubejs:auto_petter"
+	}
+	id: "6616268AE2934F0C"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "1E0E3509775E7911"
+			rewards: [{
+				count: 32
+				id: "337AF8AF790850D2"
+				item: {
+					count: 1
+					id: "kubejs:animal_feed"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4A608319AFC288D5"
+				item: { count: 1, id: "kubejs:feeding_trough" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E0E3509775E7911"]
+			id: "22EE9F5CC16B150D"
+			rewards: [{
+				id: "38375B0CB0B9290A"
+				item: {
+					count: 1
+					id: "numismatics:sun"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "29F3A406A45C9049"
+				item: { count: 1, id: "kubejs:artisan_hopper" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22EE9F5CC16B150D"]
+			id: "1013681C99C0D5DE"
+			rewards: [{
+				id: "6403F0278E5DA7CA"
+				item: {
+					count: 1
+					id: "numismatics:sun"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "21C8C3CD35DB1EAB"
+				item: { count: 1, id: "kubejs:auto_grabber" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1013681C99C0D5DE"]
+			id: "59095B556B4865B1"
+			rewards: [{
+				id: "58774F660B5A33DA"
+				item: {
+					count: 1
+					id: "numismatics:sun"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "25331CE9878DAD25"
+				item: { count: 1, id: "kubejs:fish_pond_basket" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59095B556B4865B1"]
+			id: "1A08B38FF06040EA"
+			rewards: [{
+				count: 2
+				id: "57F99DCE2228D038"
+				item: {
+					count: 1
+					id: "numismatics:sun"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F4C8260CDE1E7C7"
+				item: { count: 1, id: "kubejs:auto_petter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A08B38FF06040EA"]
+			icon: {
+				id: "kubejs:wide_hoe_1"
+			}
+			id: "286C0D5C46E5E0D8"
+			rewards: [{
+				id: "0AD8A804EAAAE977"
+				table_id: 448842064364815158L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "79CAB6AFCDD2395A"
+				stage: "cv_hoe"
+				type: "gamestage"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1E0E3509775E7911"
+				"1013681C99C0D5DE"
+				"1A08B38FF06040EA"
+			]
+			icon: {
+				id: "farm_and_charm:feeding_trough"
+			}
+			id: "7EFABEF23198EF95"
+			rewards: [
+				{
+					id: "3207354926BDE1C9"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+				{
+					id: "7B4D2C03CA438BAA"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "713A3EE143024BB8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+	]
+}

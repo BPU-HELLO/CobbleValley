@@ -1,0 +1,13 @@
+name = "Bot's Lib"
+filename = "bots_lib-4.1.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Oeb74GyG/versions/8v4XW7mV/bots_lib-4.1.1-1.21.1.jar"
+hash-format = "sha512"
+hash = "4c3046a14ced48e385c3d307e2e67e19b3e1f4357ab055ab5efb98d2c4d412b42d87597b8bb772e9dda09e04a6f37bc952b948e5de1879d27e6f5ec720c100d5"
+
+[update]
+[update.modrinth]
+mod-id = "Oeb74GyG"
+version = "8v4XW7mV"

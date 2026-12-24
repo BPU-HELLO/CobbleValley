@@ -1,0 +1,55 @@
+{
+	id: "70376917250E09D2"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 16
+			id: "1B43257C9FF5345E"
+			item: {
+				count: 1
+				id: "minecraft:bowl"
+			}
+		}
+		{
+			count: 16
+			id: "509ED7016164687C"
+			item: {
+				count: 1
+				id: "farm_and_charm:flour"
+			}
+		}
+		{
+			count: 4
+			id: "4E6A7ED51E96AFED"
+			item: {
+				count: 1
+				id: "farmersdelight:tomato_sauce"
+			}
+		}
+		{
+			count: 16
+			id: "0D6E3B31FB484765"
+			item: {
+				count: 1
+				id: "minecraft:sugar"
+			}
+		}
+		{
+			count: 4
+			id: "687AC00991E56CE4"
+			item: {
+				count: 1
+				id: "farm_and_charm:butter"
+			}
+		}
+		{
+			count: 16
+			id: "5628A906AE82833F"
+			item: {
+				count: 1
+				id: "farmersdelight:rice"
+			}
+		}
+	]
+}

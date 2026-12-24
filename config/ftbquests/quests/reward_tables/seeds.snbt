@@ -1,0 +1,71 @@
+{
+	id: "44D1CFE40576F0E7"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 8
+			id: "294A54F0B3BB0024"
+			item: {
+				count: 1
+				id: "farmersdelight:cabbage_seeds"
+			}
+		}
+		{
+			count: 8
+			id: "258BA5A6F0B1EFDE"
+			item: {
+				count: 1
+				id: "farmersdelight:tomato_seeds"
+			}
+		}
+		{
+			count: 8
+			id: "060A98D953F31AD2"
+			item: {
+				count: 1
+				id: "farm_and_charm:barley_seeds"
+			}
+		}
+		{
+			count: 8
+			id: "37C9F24216791B53"
+			item: {
+				count: 1
+				id: "farm_and_charm:oat_seeds"
+			}
+		}
+		{
+			count: 8
+			id: "670AE36F1FD8A121"
+			item: {
+				count: 1
+				id: "farm_and_charm:lettuce_seeds"
+			}
+		}
+		{
+			count: 8
+			id: "2AFF214AEDCBA193"
+			item: {
+				count: 1
+				id: "farm_and_charm:strawberry_seeds"
+			}
+		}
+		{
+			count: 4
+			id: "5A4CED74CE31DCBB"
+			item: {
+				count: 1
+				id: "vinery:red_grape_seeds"
+			}
+		}
+		{
+			count: 4
+			id: "6AC8807AF3ED6986"
+			item: {
+				count: 1
+				id: "vinery:white_grape_seeds"
+			}
+		}
+	]
+}

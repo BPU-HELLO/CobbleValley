@@ -1,0 +1,50 @@
+{
+ "level_limit": 12,
+ "experience_per_level": {
+  "type": "values",
+  "data": {
+   "values": [
+    250,
+    500,
+    1000,
+    2000,
+    4000,
+    6000,
+    7000,
+    10000,
+    11000,
+    12000,
+    13000,
+    20000
+   ]
+  }
+ },
+ "sources": [
+  {
+   "type": "puffish_skills:increase_stat",
+   "data": {
+    "variables": {
+     "bred": {
+      "operations": [
+       {
+        "type": "get_stat"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "stat": "minecraft.custom:minecraft.animals_bred"
+        }
+       }
+      ]
+     }
+    },
+    "experience": [
+     {
+      "condition": "bred",
+      "expression": "40"
+     }
+    ]
+   }
+  }
+ ]
+}

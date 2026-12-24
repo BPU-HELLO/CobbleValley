@@ -1,0 +1,12 @@
+{
+ "unlocked_by_default": true,
+ "title": "농사",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:netherite_hoe"
+  }
+ },
+ "background": "minecraft:textures/block/hay_block_side.png",
+ "spent_points_limit": 12
+}

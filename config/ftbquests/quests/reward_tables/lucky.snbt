@@ -1,0 +1,49 @@
+{
+	id: "012289BD4DDF246C"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{
+			count: 20
+			id: "798388D38F7EBDFB"
+			item: {
+				count: 1
+				id: "numismatics:cog"
+			}
+		}
+		{
+			count: 10
+			id: "176295AF7F2C17BF"
+			item: {
+				count: 1
+				id: "numismatics:crown"
+			}
+		}
+		{ id: "09CC1CF612145246", item: { count: 1, id: "cobblemon:rare_candy" } }
+		{
+			count: 3
+			id: "671217C4384008E1"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+		}
+		{ id: "76087E2C9A57BE5C", item: { count: 1, id: "cobblemon:exp_candy_l" } }
+		{
+			count: 3
+			id: "543AACEE57374C73"
+			item: {
+				count: 1
+				id: "vinery:red_wine"
+			}
+		}
+		{
+			count: 2
+			id: "397184BCC301E328"
+			item: {
+				count: 1
+				id: "meadow:cheese_wheel"
+			}
+		}
+	]
+}

@@ -63,8 +63,25 @@
 				type: "item"
 			}]
 			tasks: [{
+				action: "select_starter"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
 				id: "49A148BCFA119F3D"
-				type: "custom"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
 			}]
 			x: 3.0d
 			y: 0.0d
@@ -93,7 +110,7 @@
 			dependencies: ["3640EB97C79E3A94"]
 			id: "15C0F923EC4FE46F"
 			rewards: [{
-				count: 2
+				count: 20
 				id: "76E60D77BAFFDE02"
 				item: {
 					count: 1
@@ -114,11 +131,11 @@
 			dependencies: ["15C0F923EC4FE46F"]
 			id: "5E903400A584018E"
 			rewards: [{
-				count: 8
+				count: 5
 				id: "409D98A80F8738FC"
 				item: {
 					count: 1
-					id: "numismatics:spur"
+					id: "numismatics:sprocket"
 				}
 				type: "item"
 			}]
@@ -154,11 +171,11 @@
 			dependencies: ["1B9B892AF0257728"]
 			id: "3C778039E4C6C90C"
 			rewards: [{
-				count: 8
+				count: 5
 				id: "44AADB2774D5E356"
 				item: {
 					count: 1
-					id: "numismatics:spur"
+					id: "numismatics:sprocket"
 				}
 				type: "item"
 			}]

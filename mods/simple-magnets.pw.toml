@@ -1,0 +1,13 @@
+name = "Simple Magnets"
+filename = "simplemagnets-1.1.13-neoforge-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YyNQVpOu/versions/RuOxHJaV/simplemagnets-1.1.13-neoforge-mc1.21.jar"
+hash-format = "sha512"
+hash = "6b4dd97f109af183f72e26fcc9322162089728a118414f590113f84c166fedb1d082cef15d9a2175e55cca07cfd1e4a79ef96ab6e6e95b42d126e703207ddf29"
+
+[update]
+[update.modrinth]
+mod-id = "YyNQVpOu"
+version = "RuOxHJaV"

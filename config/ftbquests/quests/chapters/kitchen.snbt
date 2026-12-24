@@ -1,0 +1,205 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kitchen"
+	group: "7ED9464765305D68"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "1D3467B4CD24621E"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "40349821FEF9DE3C"
+			rewards: [
+				{
+					id: "43A94F889308826B"
+					table_id: 8086047204093856210L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "5E6FABB4FD2AB06D"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "3CDD59200243F577"
+					item: { count: 1, id: "farmersdelight:fried_egg" }
+					type: "item"
+				}
+				{
+					id: "037DCC36CCA6DC39"
+					item: { count: 1, id: "farm_and_charm:bacon_with_eggs" }
+					type: "item"
+				}
+				{
+					id: "47116C85BD28AB99"
+					item: { count: 1, id: "farm_and_charm:oatmeal_with_strawberries" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "08826BA5874CEA3A"
+			rewards: [
+				{
+					id: "723BC5A2D675D952"
+					table_id: 8086047204093856210L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "0E8F8A2E741753A1"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "26FE4BA60B4EA282"
+					item: { count: 1, id: "farm_and_charm:onion_soup" }
+					type: "item"
+				}
+				{
+					id: "078A65F3C63DEDFA"
+					item: { count: 1, id: "farm_and_charm:potato_soup" }
+					type: "item"
+				}
+				{
+					id: "19BD1D47192C6B3A"
+					item: { count: 1, id: "farm_and_charm:barley_soup" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "270A8F6D2A3F30E2"
+			rewards: [
+				{
+					id: "68BB06BC7A01134E"
+					table_id: 8086047204093856210L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "00B1B19EC1E9C019"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4B3F43A604F18CB4"
+					item: { count: 1, id: "farmersdelight:beef_stew" }
+					type: "item"
+				}
+				{
+					id: "355F666B564D6A8D"
+					item: { count: 1, id: "farmersdelight:baked_cod_stew" }
+					type: "item"
+				}
+				{
+					id: "6F0228D77DB5D673"
+					item: { count: 1, id: "farm_and_charm:goulash" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "4E41AF79CBD58F88"
+			rewards: [
+				{
+					id: "24340397146B6778"
+					table_id: 8086047204093856210L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "473343C3F6F85E0B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7838D4C7DD868C71"
+					item: { count: 1, id: "farmersdelight:apple_pie" }
+					type: "item"
+				}
+				{
+					id: "7F1F2014297E82BC"
+					item: { count: 1, id: "meadow:cheesecake" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "05B9A46BEC9ED341"
+					item: { count: 1, id: "farmersdelight:sweet_berry_cookie" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"40349821FEF9DE3C"
+				"08826BA5874CEA3A"
+				"270A8F6D2A3F30E2"
+				"4E41AF79CBD58F88"
+			]
+			id: "436450C89E09640D"
+			rewards: [
+				{
+					count: 30
+					id: "66A4B2D5BBE48D67"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "1A4E5F0C85D66374"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1941E2EF0F2566B5"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+	]
+}

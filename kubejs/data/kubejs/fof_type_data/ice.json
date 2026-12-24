@@ -1,0 +1,15 @@
+{
+ "id": [
+  "minecraft:stray",
+  "windswept:chilled",
+  "species:bewereager"
+ ],
+ "entityTypeTag": [],
+ "attachedElementalType": [
+  "Ice"
+ ],
+ "weakness": [],
+ "resistance": [],
+ "immune": [],
+ "ignoredByMoldBreaker": false
+}

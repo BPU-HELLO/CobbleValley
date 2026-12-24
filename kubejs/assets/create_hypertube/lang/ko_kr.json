@@ -1,0 +1,15 @@
+{
+ "hypertube.hud.splitter.front": "직진",
+ "hypertube.hud.splitter.left": "왼쪽",
+ "hypertube.hud.splitter.right": "오른쪽",
+ "hypertube.hud.splitter.forced": "정해진 길",
+ "subtitles.create_hypertube.chose_direction": "방향을 고르는 소리",
+ "subtitles.create_hypertube.entrance_open": "하이퍼튜브 입구가 열림",
+ "subtitles.create_hypertube.entrance_close": "하이퍼튜브 입구가 닫힘",
+ "item.create_hypertube.hypertube_funnel": "하이퍼튜브 깔때기",
+ "item.create_hypertube.hypertube_funnel.tooltip.recipe": "제작 재료로만 써요.",
+ "item.create_hypertube.hypertube_funnel.tooltip.placement": "땅에 놓을 수 없어요.",
+ "block.create_hypertube.hypertube_junction": "하이퍼튜브 갈림길",
+ "key.hypertube.tube_escape": "하이퍼튜브에서 내리기",
+ "key.categories.hypertube": "Create: 하이퍼튜브"
+}

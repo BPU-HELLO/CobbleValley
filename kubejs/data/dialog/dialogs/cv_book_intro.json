@@ -1,0 +1,65 @@
+{
+ "id": "cv_book_intro",
+ "title": "셀린",
+ "description": "첫인사",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "셀린"
+   },
+   "text": [
+    {
+     "text": "어머, 안녕하세요 @i 님. 저는 셀린이에요. 책을 모으고 나누는 일을 해요."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_book.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "셀린"
+   },
+   "text": [
+    {
+     "text": "한 번 읽으면 평생 몸에 남는 책들이에요. 값은 조금 나가지만 후회는 없을 거예요."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_book.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "speaker": {
+    "text": "셀린"
+   },
+   "text": [
+    {
+     "text": "읽고 싶은 책이 생기면 찾아와 주세요. 서두르지 않으셔도 돼요."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_book.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

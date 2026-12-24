@@ -1,0 +1,65 @@
+{
+ "id": "cv_pokemon_intro",
+ "title": "오스카",
+ "description": "첫인사",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "오스카"
+   },
+   "text": [
+    {
+     "text": "오, 반가워요 @i! 나는 오스카, 평생 포켓몬을 연구해 온 할아버지랍니다."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_pokemon.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "오스카"
+   },
+   "text": [
+    {
+     "text": "몬스터볼도 상처약도 넉넉히 챙겨 왔어요. 이 골짜기에는 포켓몬이 참 많이 살더라고요."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_pokemon.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "speaker": {
+    "text": "오스카"
+   },
+   "text": [
+    {
+     "text": "필요한 게 생기면 언제든 말을 걸어 주세요. 그럼 좋은 만남이 있기를!"
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_pokemon.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

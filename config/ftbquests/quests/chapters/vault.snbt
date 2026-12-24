@@ -1,0 +1,142 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "vault"
+	group: "7ED9464765305D68"
+	icon: {
+		id: "numismatics:crown"
+	}
+	id: "4577BB4E1C0D591F"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "50A59B917A021557"
+			rewards: [{
+				id: "30D23D77473DC371"
+				table_id: 81779189394383980L
+				type: "random"
+			}]
+			tasks: [{
+				count: 40L
+				id: "79FB192B69B52BC7"
+				item: { count: 1, id: "numismatics:cog" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "08753B94983E5DF8"
+			rewards: [{
+				id: "0A40A309FCD9DB55"
+				table_id: 81779189394383980L
+				type: "random"
+			}]
+			tasks: [{
+				count: 10L
+				id: "2E2CF0369CD9CDCE"
+				item: { count: 1, id: "numismatics:crown" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "28966B7191D41AAD"
+			rewards: [
+				{
+					id: "5C92E42D4D4B20A9"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+				{
+					id: "2E9AB7FF39415EC7"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 40L
+				id: "32649D31157257BC"
+				item: { count: 1, id: "numismatics:crown" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "764221CE2D80B971"
+			rewards: [
+				{
+					id: "5ECFB221F69958F5"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+				{
+					id: "41A71EECDAF8FA64"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+				{
+					id: "0F3BAA56FACA089F"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 100L
+				id: "4C1B56EBFB6899D6"
+				item: { count: 1, id: "numismatics:crown" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"50A59B917A021557"
+				"08753B94983E5DF8"
+				"28966B7191D41AAD"
+				"764221CE2D80B971"
+			]
+			id: "5EDF7BB2BE775B81"
+			rewards: [
+				{
+					count: 20
+					id: "02221DEB22A9F43C"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "121E6F4BDDB3E619"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+				{
+					id: "1FD399DA414E992D"
+					item: {
+						count: 1
+						id: "kubejs:skull_teleporter"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "707D4C4BD4C9F0D8"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+	]
+}

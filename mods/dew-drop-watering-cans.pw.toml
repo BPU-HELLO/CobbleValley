@@ -1,0 +1,13 @@
+name = "Watering Cans [Dew Drop]"
+filename = "dew_drop_watering_cans-1.0.2-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Jal3lwVg/versions/f9mOi7W5/dew_drop_watering_cans-1.0.2-1.21.1.jar"
+hash-format = "sha512"
+hash = "9e2742329c45ed07f8e8b58a5ecbe5718823508d9ea436c45a646be44ae8150d390f6678d2e178bd8c9c82a0cb3af10d14bb8fe89d3562995d8a3f7583c12eac"
+
+[update]
+[update.modrinth]
+mod-id = "Jal3lwVg"
+version = "f9mOi7W5"

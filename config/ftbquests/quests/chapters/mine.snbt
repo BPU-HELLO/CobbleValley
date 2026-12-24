@@ -1,0 +1,145 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mine"
+	group: ""
+	icon: {
+		id: "kubejs:skull_teleporter"
+	}
+	id: "4569302862940D6D"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			icon: {
+				id: "kubejs:skull_teleporter"
+			}
+			id: "06BA245FA7D17EC6"
+			rewards: [{
+				count: 5
+				id: "6F9CC2028FD423FA"
+				item: {
+					count: 1
+					id: "cobblemon:super_potion"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "15DA274B57461AB5"
+				stage: "cv_mine_intro"
+				type: "gamestage"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["06BA245FA7D17EC6"]
+			icon: {
+				id: "gag:escape_rope"
+			}
+			id: "6AC0541E705AF420"
+			rewards: [{
+				id: "58F8514D91E1F005"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "12042365B4427129"
+				stage: "cv_mine_home"
+				type: "gamestage"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6AC0541E705AF420"]
+			id: "2DFF06D8F28DECA1"
+			rewards: [{
+				count: 2
+				id: "2DAF6AD5E461565C"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "5EFE12CCFF473FFD"
+				item: { count: 1, id: "kubejs:raw_iridium" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2DFF06D8F28DECA1"]
+			id: "0535E5874F32FFBC"
+			rewards: [{
+				id: "5B6B09FAEAD82DFD"
+				item: {
+					count: 1
+					id: "cobblemon:rare_candy"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2E169878871C4BDF"
+				item: { count: 1, id: "kubejs:iridium_ingot" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0535E5874F32FFBC"]
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "0EF03AB3F11D9C71"
+			rewards: [
+				{
+					id: "206DF4293763F6AF"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+				{
+					id: "610909E90B650A37"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "031684835205A28D"
+				stage: "cv_mine_deep"
+				type: "gamestage"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0EF03AB3F11D9C71"]
+			id: "1A54E58C5638DB2D"
+			rewards: [{
+				id: "46A9D108010D8219"
+				item: {
+					count: 1
+					id: "numismatics:sun"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "093D0D13E9D50C23"
+				item: { count: 1, id: "numismatics:ancient_coin" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,235 @@
+{
+ "shop_id": "pokemon",
+ "name": "오스카",
+ "appearance": {
+  "texture": "dialog:textures/portraits/cv_pokemon"
+ },
+ "hidden_from_selector": true,
+ "hidden_from_auto_trader": true,
+ "trades": [
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "cobblemon:poke_ball",
+    "count": 1
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_pokemon_poke_ball",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 3
+   },
+   "offer": {
+    "id": "cobblemon:great_ball",
+    "count": 1
+   },
+   "numismatics_cost": 240,
+   "trade_id": "cv_pokemon_great_ball",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 3
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:crown",
+    "count": 1
+   },
+   "offer": {
+    "id": "cobblemon:ultra_ball",
+    "count": 1
+   },
+   "numismatics_cost": 640,
+   "trade_id": "cv_pokemon_ultra_ball",
+   "second_request": {
+    "id": "numismatics:cog",
+    "count": 2
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "cobblemon:potion",
+    "count": 1
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_pokemon_potion",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 3
+   },
+   "offer": {
+    "id": "cobblemon:super_potion",
+    "count": 1
+   },
+   "numismatics_cost": 240,
+   "trade_id": "cv_pokemon_super_potion",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 3
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:crown",
+    "count": 1
+   },
+   "offer": {
+    "id": "cobblemon:hyper_potion",
+    "count": 1
+   },
+   "numismatics_cost": 640,
+   "trade_id": "cv_pokemon_hyper_potion",
+   "second_request": {
+    "id": "numismatics:cog",
+    "count": 2
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 7
+   },
+   "offer": {
+    "id": "cobblemon:revive",
+    "count": 1
+   },
+   "numismatics_cost": 480,
+   "trade_id": "cv_pokemon_revive",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 2
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "cobblemon:antidote",
+    "count": 1
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_pokemon_antidote",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "cobblemon:paralyze_heal",
+    "count": 1
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_pokemon_paralyze_heal",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "cobblemon:awakening",
+    "count": 1
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_pokemon_awakening",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "cobblemon:burn_heal",
+    "count": 1
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_pokemon_burn_heal",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "cobblemon:ice_heal",
+    "count": 1
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_pokemon_ice_heal",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 1
+   },
+   "offer": {
+    "id": "cobblemon:rare_candy",
+    "count": 1
+   },
+   "numismatics_cost": 5120,
+   "trade_id": "cv_pokemon_rare_candy",
+   "second_request": {
+    "id": "numismatics:crown",
+    "count": 2
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 1
+   },
+   "offer": {
+    "id": "cobblemon:exp_share",
+    "count": 1
+   },
+   "numismatics_cost": 5120,
+   "trade_id": "cv_pokemon_exp_share",
+   "second_request": {
+    "id": "numismatics:crown",
+    "count": 2
+   }
+  }
+ ]
+}

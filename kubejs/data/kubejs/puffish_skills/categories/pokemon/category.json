@@ -1,0 +1,12 @@
+{
+ "unlocked_by_default": true,
+ "title": "포켓몬",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "cobblemon:poke_ball"
+  }
+ },
+ "background": "minecraft:textures/block/red_concrete.png",
+ "spent_points_limit": 12
+}

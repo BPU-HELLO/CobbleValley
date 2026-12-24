@@ -1,0 +1,8 @@
+{
+  "replace": true,
+  "values": [
+    "#c:crops/potato",
+    "minecraft:potato",
+    "minecraft:baked_potato"
+  ]
+}

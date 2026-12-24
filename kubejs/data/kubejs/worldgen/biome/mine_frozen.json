@@ -1,0 +1,77 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.8,
+ "downfall": 0.4,
+ "carvers": {},
+ "spawn_costs": {},
+ "spawners": {
+  "ambient": [
+   {
+    "type": "minecraft:bat",
+    "weight": 10,
+    "minCount": 1,
+    "maxCount": 2
+   }
+  ],
+  "axolotls": [],
+  "creature": [],
+  "misc": [],
+  "underground_water_creature": [],
+  "water_ambient": [],
+  "water_creature": [],
+  "monster": [
+   {
+    "type": "minecraft:stray",
+    "weight": 100,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "windswept:chilled",
+    "weight": 60,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "minecraft:creeper",
+    "weight": 40,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "species:bewereager",
+    "weight": 15,
+    "minCount": 1,
+    "maxCount": 3
+   }
+  ]
+ },
+ "features": [
+  [
+   "kubejs:mine_snow",
+   "kubejs:mine_packed_ice"
+  ],
+  [
+   "kubejs:mine_monster_room"
+  ],
+  [
+   "kubejs:mine_rope_ice",
+   "kubejs:mine_rock_ice"
+  ],
+  [
+   "kubejs:mine_lichen"
+  ]
+ ],
+ "effects": {
+  "fog_color": 9417942,
+  "sky_color": 0,
+  "water_color": 4159204,
+  "water_fog_color": 329011,
+  "mood_sound": {
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 6000,
+   "block_search_extent": 8,
+   "offset": 2.0
+  }
+ }
+}

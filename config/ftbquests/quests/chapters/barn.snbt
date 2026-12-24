@@ -1,0 +1,174 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "barn"
+	group: "7ED9464765305D68"
+	icon: {
+		id: "meadow:cheese_wheel"
+	}
+	id: "48B55C138C9202DE"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "435952F57F714D3B"
+			rewards: [
+				{
+					id: "00EEC3BF479A22B1"
+					table_id: 448842064364815158L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "38903E63C2A1F683"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "5FA6F54CF3F2AF50"
+					item: { count: 1, id: "minecraft:egg" }
+					type: "item"
+				}
+				{
+					id: "2077A7AE1BE80110"
+					item: { count: 1, id: "minecraft:milk_bucket" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "43DE7CDC98C3965A"
+					item: { count: 1, id: "minecraft:white_wool" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "602AF91FCF9EDF19"
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "6FAE37DE814453AD"
+			rewards: [
+				{
+					id: "4F46761BCBD69E05"
+					table_id: 8086047204093856210L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "504B5CABE8997EB3"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "41B9139256929E70"
+					item: { count: 1, id: "meadow:cheese_wheel" }
+					type: "item"
+				}
+				{
+					id: "40C0A024E6396883"
+					item: { count: 1, id: "meadow:goat_cheese_wheel" }
+					type: "item"
+				}
+				{
+					id: "54924E17AC9FA3CC"
+					item: { count: 1, id: "meadow:sheep_cheese_wheel" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "7D80F3CA8D43AFEA"
+			rewards: [
+				{
+					id: "7FFEE45A4AB1B155"
+					table_id: 8086047204093856210L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "092399366059D4D1"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "6998B0DA8D24C325"
+					item: { count: 1, id: "minecraft:beef" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "18BB632040260ACB"
+					item: { count: 1, id: "minecraft:chicken" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "73E74EA1B8EBAA8F"
+					item: { count: 1, id: "minecraft:mutton" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"435952F57F714D3B"
+				"6FAE37DE814453AD"
+				"7D80F3CA8D43AFEA"
+			]
+			id: "032D73B4A4013165"
+			rewards: [
+				{
+					count: 30
+					id: "3C1D07F9216B0BDD"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "4A3BA1C942D1E510"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7BAE035B71FFBEBA"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+	]
+}

@@ -1,0 +1,251 @@
+{
+ "shop_id": "seed",
+ "name": "마일로",
+ "appearance": {
+  "texture": "dialog:textures/portraits/cv_seed"
+ },
+ "hidden_from_selector": true,
+ "hidden_from_auto_trader": true,
+ "trades": [
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   },
+   "offer": {
+    "id": "minecraft:wheat_seeds",
+    "count": 1
+   },
+   "numismatics_cost": 24,
+   "trade_id": "cv_seed_wheat_seeds",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   },
+   "offer": {
+    "id": "minecraft:carrot",
+    "count": 1
+   },
+   "numismatics_cost": 24,
+   "trade_id": "cv_seed_carrot",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   },
+   "offer": {
+    "id": "minecraft:potato",
+    "count": 1
+   },
+   "numismatics_cost": 24,
+   "trade_id": "cv_seed_potato",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   },
+   "offer": {
+    "id": "minecraft:beetroot_seeds",
+    "count": 1
+   },
+   "numismatics_cost": 24,
+   "trade_id": "cv_seed_beetroot_seeds",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   },
+   "offer": {
+    "id": "farmersdelight:cabbage_seeds",
+    "count": 1
+   },
+   "numismatics_cost": 32,
+   "trade_id": "cv_seed_cabbage_seeds",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 2
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   },
+   "offer": {
+    "id": "farmersdelight:tomato_seeds",
+    "count": 1
+   },
+   "numismatics_cost": 32,
+   "trade_id": "cv_seed_tomato_seeds",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 2
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   },
+   "offer": {
+    "id": "farm_and_charm:barley_seeds",
+    "count": 1
+   },
+   "numismatics_cost": 32,
+   "trade_id": "cv_seed_barley_seeds",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 2
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   },
+   "offer": {
+    "id": "farm_and_charm:oat_seeds",
+    "count": 1
+   },
+   "numismatics_cost": 32,
+   "trade_id": "cv_seed_oat_seeds",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 2
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   },
+   "offer": {
+    "id": "farm_and_charm:lettuce_seeds",
+    "count": 1
+   },
+   "numismatics_cost": 32,
+   "trade_id": "cv_seed_lettuce_seeds",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 2
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   },
+   "offer": {
+    "id": "farm_and_charm:strawberry_seeds",
+    "count": 1
+   },
+   "numismatics_cost": 32,
+   "trade_id": "cv_seed_strawberry_seeds",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 2
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 2
+   },
+   "offer": {
+    "id": "minecraft:pumpkin_seeds",
+    "count": 1
+   },
+   "numismatics_cost": 40,
+   "trade_id": "cv_seed_pumpkin_seeds",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:sprocket",
+    "count": 2
+   },
+   "offer": {
+    "id": "minecraft:melon_seeds",
+    "count": 1
+   },
+   "numismatics_cost": 40,
+   "trade_id": "cv_seed_melon_seeds",
+   "second_request": {
+    "id": "numismatics:bevel",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "vinery:red_grape_seeds",
+    "count": 1
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_seed_red_grape_seeds",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "vinery:white_grape_seeds",
+    "count": 1
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_seed_white_grape_seeds",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  },
+  {
+   "request": {
+    "id": "numismatics:cog",
+    "count": 1
+   },
+   "offer": {
+    "id": "minecraft:oak_sapling",
+    "count": 1
+   },
+   "numismatics_cost": 80,
+   "trade_id": "cv_seed_oak_sapling",
+   "second_request": {
+    "id": "numismatics:sprocket",
+    "count": 1
+   }
+  }
+ ]
+}

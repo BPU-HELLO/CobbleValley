@@ -1,0 +1,12 @@
+{
+ "feature": "kubejs:mine_rock_ice",
+ "placement": [
+  {
+   "type": "minecraft:count_on_every_layer",
+   "count": 34
+  },
+  {
+   "type": "minecraft:biome"
+  }
+ ]
+}

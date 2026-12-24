@@ -1,0 +1,614 @@
+{
+ "fa_t0": {
+  "title": "도끼 효율",
+  "description": "나무를 더 빨리 베요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:axe_speed",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fa_t1": {
+  "title": "삽 효율",
+  "description": "흙을 더 빨리 파요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_shovel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:shovel_speed",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fa_t2": {
+  "title": "이동 속도 +5%",
+  "description": "조금 더 빨리 걸어요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.05,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "fa_t3": {
+  "title": "도끼 효율",
+  "description": "나무를 더 빨리 베요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:axe_speed",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fa_a0": {
+  "title": "경작인",
+  "description": "작물 출하 가격 +15%",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_tiller",
+     "lock_command": "kubejs stages remove @s cv_sk_tiller"
+    }
+   }
+  ]
+ },
+ "fa_as0": {
+  "title": "삽 효율",
+  "description": "흙을 더 빨리 파요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_shovel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:shovel_speed",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fa_a1": {
+  "title": "흙을 보는 눈",
+  "description": "작물을 직접 수확하면 15% 확률로 뼛가루를 얻어요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone_meal"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_soil",
+     "lock_command": "kubejs stages remove @s cv_sk_soil"
+    }
+   }
+  ]
+ },
+ "fa_a2": {
+  "title": "풍작",
+  "description": "작물을 직접 수확하면 25% 확률로 한 번 더 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_bounty",
+     "lock_command": "kubejs stages remove @s cv_sk_bounty"
+    }
+   }
+  ]
+ },
+ "fa_a3": {
+  "title": "나무의 속삭임",
+  "description": "나무열매와 규토리를 직접 따면 2개 더 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sweet_berries"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_fruit",
+     "lock_command": "kubejs stages remove @s cv_sk_fruit"
+    }
+   }
+  ]
+ },
+ "fa_as1": {
+  "title": "이동 속도 +5%",
+  "description": "조금 더 빨리 걸어요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.05,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "fa_as2": {
+  "title": "도끼 효율",
+  "description": "나무를 더 빨리 베요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:axe_speed",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fa_as3": {
+  "title": "삽 효율",
+  "description": "흙을 더 빨리 파요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_shovel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:shovel_speed",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fa_a4": {
+  "title": "농부의 축복",
+  "description": "작물을 직접 수확하면 20% 확률로 옆 작물이 한 단계 자라요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sunflower"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_bless",
+     "lock_command": "kubejs stages remove @s cv_sk_bless"
+    }
+   }
+  ]
+ },
+ "fa_a5": {
+  "title": "작물 수집가",
+  "description": "작물을 직접 수확하면 두 배로 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bundle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_collector",
+     "lock_command": "kubejs stages remove @s cv_sk_collector"
+    }
+   }
+  ]
+ },
+ "fa_b0": {
+  "title": "장인",
+  "description": "가공품 출하 가격 +20%",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "meadow:cheese_wheel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_artisan",
+     "lock_command": "kubejs stages remove @s cv_sk_artisan"
+    }
+   }
+  ]
+ },
+ "fa_bs0": {
+  "title": "삽 효율",
+  "description": "흙을 더 빨리 파요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_shovel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:shovel_speed",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fa_b1": {
+  "title": "끈적이는 작물",
+  "description": "작물을 직접 수확하면 10% 확률로 꿀이 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:honey_bottle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_sticky",
+     "lock_command": "kubejs stages remove @s cv_sk_sticky"
+    }
+   }
+  ]
+ },
+ "fa_b2": {
+  "title": "목축업자",
+  "description": "젖을 짜면 20% 확률로 우유병 4개를 더 얻어요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "farmersdelight:milk_bottle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_dairy",
+     "lock_command": "kubejs stages remove @s cv_sk_dairy"
+    }
+   }
+  ]
+ },
+ "fa_b3": {
+  "title": "미식가",
+  "description": "제대로 된 요리를 먹으면 30초 동안 힘이 나요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "farmersdelight:beef_stew"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_gourmet",
+     "lock_command": "kubejs stages remove @s cv_sk_gourmet"
+    }
+   }
+  ]
+ },
+ "fa_bs1": {
+  "title": "이동 속도 +5%",
+  "description": "조금 더 빨리 걸어요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.05,
+     "operation": "multiply_total"
+    }
+   }
+  ]
+ },
+ "fa_bs2": {
+  "title": "도끼 효율",
+  "description": "나무를 더 빨리 베요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:axe_speed",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fa_bs3": {
+  "title": "삽 효율",
+  "description": "흙을 더 빨리 파요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_shovel"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "task"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "puffish_attributes:shovel_speed",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "fa_b4": {
+  "title": "명인의 손맛",
+  "description": "제대로 된 요리를 먹으면 체력을 4 회복해요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cake"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_hearty",
+     "lock_command": "kubejs stages remove @s cv_sk_hearty"
+    }
+   }
+  ]
+ },
+ "fa_b5": {
+  "title": "장인 타이쿤",
+  "description": "가공품 출하 가격 +80%\n(앞 스킬과 더해지지 않고 큰 쪽만 적용돼요)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "vinery:red_wine"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_artful_tycoon",
+     "lock_command": "kubejs stages remove @s cv_sk_artful_tycoon"
+    }
+   }
+  ]
+ }
+}

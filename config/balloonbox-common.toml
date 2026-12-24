@@ -1,0 +1,35 @@
+[encounters]
+	# Default: 10
+	# Range: 1 ~ 1440
+	minimumIntervalMinutes = 10
+	# Default: 60
+	# Range: 1 ~ 1440
+	maximumIntervalMinutes = 60
+	morningEncounters = true
+	# Default: 1
+	# Range: 1 ~ 10
+	maximumLocalBalloons = 1
+	# Default: 8
+	# Range: 1 ~ 100
+	maximumGlobalBalloons = 8
+	windNotification = true
+
+[balloons]
+	# Default: 20
+	# Range: 1 ~ 300
+	floatHeight = 20
+	# Default: 3
+	# Range: 0 ~ 10
+	maximumFloatSpeed = 3
+	# Default: 10
+	# Range: 0 ~ 100
+	rareChancePercent = 10
+	rareBalloonsEnabled = true
+	# Default: 3
+	# Range: 0 ~ 10
+	rareExtraHits = 3
+
+[chests]
+	loseChestInWater = false
+	loseChestInLava = true
+	useVanillaLoot = true

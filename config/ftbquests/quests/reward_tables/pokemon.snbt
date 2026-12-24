@@ -1,0 +1,39 @@
+{
+	id: "23AEA02236526390"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 5
+			id: "4CD1F1F6A78012CE"
+			item: {
+				count: 1
+				id: "cobblemon:great_ball"
+			}
+		}
+		{
+			count: 2
+			id: "7F3B46DB19B37127"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+		}
+		{
+			count: 3
+			id: "2DE398C774F2B66B"
+			item: {
+				count: 1
+				id: "cobblemon:super_potion"
+			}
+		}
+		{
+			count: 2
+			id: "42A72B2395740DBC"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_m"
+			}
+		}
+	]
+}

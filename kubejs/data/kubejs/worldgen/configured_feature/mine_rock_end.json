@@ -1,0 +1,34 @@
+{
+ "type": "minecraft:simple_block",
+ "config": {
+  "to_place": {
+   "type": "minecraft:weighted_state_provider",
+   "entries": [
+    {
+     "weight": 194,
+     "data": {
+      "Name": "kubejs:end_stone_boulder"
+     }
+    },
+    {
+     "weight": 8,
+     "data": {
+      "Name": "minecraft:deepslate_diamond_ore"
+     }
+    },
+    {
+     "weight": 5,
+     "data": {
+      "Name": "minecraft:deepslate_emerald_ore"
+     }
+    },
+    {
+     "weight": 4,
+     "data": {
+      "Name": "kubejs:deepslate_iridium_ore"
+     }
+    }
+   ]
+  }
+ }
+}

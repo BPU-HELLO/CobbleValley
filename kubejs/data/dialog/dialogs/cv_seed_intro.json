@@ -1,0 +1,65 @@
+{
+ "id": "cv_seed_intro",
+ "title": "마일로",
+ "description": "첫인사",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "마일로"
+   },
+   "text": [
+    {
+     "text": "안녕, 네가 새로 왔다는 @i 맞지? 난 마일로야. 어릴 때부터 밭에서 자란 농사꾼이지."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_seed.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "마일로"
+   },
+   "text": [
+    {
+     "text": "농사는 때가 반이야. 제철에 심은 작물은 값도 더 쳐 주거든!"
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_seed.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "speaker": {
+    "text": "마일로"
+   },
+   "text": [
+    {
+     "text": "좋은 씨앗은 늘 챙겨 두고 있으니까, 밭이 비면 언제든 들러."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_seed.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

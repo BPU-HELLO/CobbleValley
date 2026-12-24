@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:add",
+ "argument1": {
+  "type": "minecraft:interpolated",
+  "argument": {
+   "type": "minecraft:add",
+   "argument1": {
+    "type": "minecraft:noise",
+    "noise": "kubejs:cavern",
+    "xz_scale": 1,
+    "y_scale": 1.6
+   },
+   "argument2": -0.06
+  }
+ },
+ "argument2": "kubejs:cavern_floors"
+}

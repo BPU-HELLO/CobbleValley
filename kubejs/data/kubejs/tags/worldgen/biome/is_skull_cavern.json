@@ -1,0 +1,10 @@
+{
+ "values": [
+  "kubejs:mine_umbra",
+  "kubejs:mine_blackstone",
+  "kubejs:mine_desert",
+  "kubejs:mine_frozen",
+  "kubejs:mine_stone",
+  "kubejs:mine_lush"
+ ]
+}

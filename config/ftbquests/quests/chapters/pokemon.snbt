@@ -34,8 +34,25 @@
 				}
 			]
 			tasks: [{
+				action: "catch"
+				amount: 5L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
 				id: "6C9625A3B7773AC8"
-				type: "custom"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
 			}]
 			x: 0.0d
 			y: 0.0d
@@ -53,8 +70,25 @@
 				type: "item"
 			}]
 			tasks: [{
+				action: "catch"
+				amount: 15L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
 				id: "5C63F742982D8404"
-				type: "custom"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
 			}]
 			x: 1.5d
 			y: 0.0d
@@ -72,8 +106,25 @@
 				type: "item"
 			}]
 			tasks: [{
+				action: "catch"
+				amount: 30L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
 				id: "58A5C1A53A542BBA"
-				type: "custom"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
 			}]
 			x: 3.0d
 			y: 0.0d
@@ -91,8 +142,25 @@
 				type: "item"
 			}]
 			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
 				id: "2AEF69F41C149DA3"
-				type: "custom"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "grass"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
 			}]
 			x: 4.5d
 			y: 0.0d
@@ -110,8 +178,25 @@
 				type: "item"
 			}]
 			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
 				id: "45279D46A398B431"
-				type: "custom"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "water"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
 			}]
 			x: 6.0d
 			y: 0.0d
@@ -129,8 +214,25 @@
 				type: "item"
 			}]
 			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
 				id: "5DCD372EF2EAFD81"
-				type: "custom"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "fire"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
 			}]
 			x: 7.5d
 			y: 0.0d
@@ -148,8 +250,25 @@
 				type: "item"
 			}]
 			tasks: [{
+				action: "evolve"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
 				id: "56A5D37B58DBD960"
-				type: "custom"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
 			}]
 			x: 0.0d
 			y: 1.5d
@@ -167,8 +286,25 @@
 				type: "item"
 			}]
 			tasks: [{
+				action: "level_up_to"
+				amount: 20L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
 				id: "4EABD3B02CDE87F6"
-				type: "custom"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
 			}]
 			x: 1.5d
 			y: 1.5d
@@ -185,8 +321,25 @@
 				type: "item"
 			}]
 			tasks: [{
+				action: "level_up_to"
+				amount: 40L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
 				id: "54AB6E93A5CD4C73"
-				type: "custom"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
 			}]
 			x: 3.0d
 			y: 1.5d
@@ -195,11 +348,11 @@
 			dependencies: ["0968CDC960B386D8"]
 			id: "2BA3BC440E179E82"
 			rewards: [{
-				count: 4
+				count: 5
 				id: "4FE5315A3B367973"
 				item: {
 					count: 1
-					id: "numismatics:spur"
+					id: "numismatics:bevel"
 				}
 				type: "item"
 			}]
@@ -246,11 +399,210 @@
 				type: "item"
 			}]
 			tasks: [{
+				action: "defeat"
+				amount: 20L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
 				id: "7B17366ADDA49F16"
-				type: "custom"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
 			}]
 			x: 7.5d
 			y: 1.5d
+		}
+		{
+			dependencies: ["06F1E550FE4F14B8"]
+			id: "0B18B0B6FF8785C5"
+			rewards: [{
+				id: "0212685FDCB8EC4C"
+				table_id: 2571168506075833232L
+				type: "choice"
+			}]
+			tasks: [{
+				action: "catch"
+				amount: 50L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "5424276A6B77D4D2"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0B18B0B6FF8785C5"]
+			id: "59A8C280F40DF703"
+			rewards: [{
+				count: 2
+				id: "48E6797798E0B89B"
+				item: {
+					count: 1
+					id: "cobblemon:exp_candy_l"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				action: "evolve"
+				amount: 5L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "5F677CF4FAC65EC7"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["59A8C280F40DF703"]
+			id: "3DEC8A2EF04BE82B"
+			rewards: [{
+				id: "4E235B2B9BCF0CE4"
+				item: {
+					count: 1
+					id: "cobblemon:thunder_stone"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "756B16794AFA2F54"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "electric"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3DEC8A2EF04BE82B"]
+			id: "555E31C8447E6E37"
+			rewards: [{
+				count: 5
+				id: "292F4047C37289DE"
+				item: {
+					count: 1
+					id: "cobblemon:ultra_ball"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				action: "catch"
+				amount: 1L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "5A1983229C6E9F1D"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: "dragon"
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["555E31C8447E6E37"]
+			id: "27D1DB0857E4555C"
+			rewards: [
+				{
+					count: 2
+					id: "3C8EB1A82B49FCA0"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					id: "008C4E3C29918F2E"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+			]
+			tasks: [{
+				action: "level_up_to"
+				amount: 60L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				id: "1FF8C24D272AFC2E"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: ""
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 6.0d
+			y: 3.0d
 		}
 	]
 }

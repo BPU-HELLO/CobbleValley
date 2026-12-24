@@ -1,0 +1,50 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "perfect"
+	group: "7ED9464765305D68"
+	icon: {
+		id: "kubejs:valley_medal"
+	}
+	id: "3DA86C8BCFEB4860"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [{
+		dependencies: [
+			"5DB923FB69FB4F3F"
+			"436450C89E09640D"
+			"7B0D8C7C30D8755B"
+			"032D73B4A4013165"
+			"0CA99335A88EB4AC"
+			"0302C5C2B4D7A59F"
+			"5EDF7BB2BE775B81"
+		]
+		id: "3BB82EB711CDD0BC"
+		rewards: [
+			{
+				id: "026CDEDD1DF44285"
+				item: {
+					count: 1
+					id: "kubejs:valley_medal"
+				}
+				type: "item"
+			}
+			{
+				count: 10
+				id: "3CCDB2D12921DC6C"
+				item: {
+					count: 1
+					id: "numismatics:sun"
+				}
+				type: "item"
+			}
+		]
+		tasks: [{
+			id: "2D37BD155BEA242A"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

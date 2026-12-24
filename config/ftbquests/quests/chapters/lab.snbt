@@ -1,0 +1,235 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lab"
+	group: "7ED9464765305D68"
+	icon: {
+		id: "cobblemon:poke_ball"
+	}
+	id: "69599ABBAEE46280"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "723915058B02B409"
+			rewards: [
+				{
+					id: "35056C2B1166701D"
+					table_id: 2571168506075833232L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "50FC97496CFD7E99"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2EEC1DEE075CC6BF"
+					item: { count: 1, id: "cobblemon:oran_berry" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2CC13407D58BDD34"
+					item: { count: 1, id: "cobblemon:pecha_berry" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "51833EB4A98E71D4"
+					item: { count: 1, id: "cobblemon:cheri_berry" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "554F119FC7DDCCCE"
+					item: { count: 1, id: "cobblemon:rawst_berry" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "2FE1011AEBDE483F"
+			rewards: [
+				{
+					id: "365CE7CE7B858D3C"
+					table_id: 2571168506075833232L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "6934CF7C77457615"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "649B8F2A324C0067"
+					item: { count: 1, id: "cobblemon:red_apricorn" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7504D0FFFA1D44DB"
+					item: { count: 1, id: "cobblemon:blue_apricorn" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2C6BF1C205DD71B3"
+					item: { count: 1, id: "cobblemon:yellow_apricorn" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5F84527E0501364D"
+					item: { count: 1, id: "cobblemon:green_apricorn" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7A611E4CA7533212"
+					item: { count: 1, id: "cobblemon:pink_apricorn" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "062D1D76A289AA8E"
+			rewards: [
+				{
+					id: "4DADAFF9E33F358D"
+					table_id: 2571168506075833232L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "6FE03FB44B3202D0"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 10L
+					id: "10E0BC7F79DE479E"
+					item: { count: 1, id: "cobblemon:poke_ball" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "2A6973F02B124A43"
+					item: { count: 1, id: "cobblemon:great_ball" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "132B3F22242C9068"
+					item: { count: 1, id: "cobblemon:ultra_ball" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C778039E4C6C90C"]
+			id: "4FCBE8FA3576BCDB"
+			rewards: [
+				{
+					id: "37400A7EE76E8752"
+					table_id: 2571168506075833232L
+					type: "choice"
+				}
+				{
+					count: 5
+					id: "1CD4287C347A5398"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7C5D186242E3689F"
+					item: { count: 1, id: "cobblemon:fire_stone" }
+					type: "item"
+				}
+				{
+					id: "3CA066FB7B5E5C50"
+					item: { count: 1, id: "cobblemon:water_stone" }
+					type: "item"
+				}
+				{
+					id: "5504041AD52F574C"
+					item: { count: 1, id: "cobblemon:leaf_stone" }
+					type: "item"
+				}
+				{
+					id: "67C369BC456C0C38"
+					item: { count: 1, id: "cobblemon:thunder_stone" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"723915058B02B409"
+				"2FE1011AEBDE483F"
+				"062D1D76A289AA8E"
+				"4FCBE8FA3576BCDB"
+			]
+			id: "0CA99335A88EB4AC"
+			rewards: [
+				{
+					count: 30
+					id: "35D5CABDAE7D19AF"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "07CD8E21F32EE1D6"
+					table_id: 81779189394383980L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1AA33F2FFD36E629"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+	]
+}

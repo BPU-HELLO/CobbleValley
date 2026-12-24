@@ -1,0 +1,12 @@
+{
+ "unlocked_by_default": true,
+ "title": "서적",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "kubejs:book_of_stars"
+  }
+ },
+ "background": "minecraft:textures/block/dark_oak_planks.png",
+ "spent_points_limit": 0
+}

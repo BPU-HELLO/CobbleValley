@@ -1,0 +1,65 @@
+{
+ "id": "cv_general_intro",
+ "title": "행크",
+ "description": "첫인사",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "행크"
+   },
+   "text": [
+    {
+     "text": "여, @i! 난 행크. 길 위에서 이것저것 모아 파는 잡화 상인이다."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_general.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "행크"
+   },
+   "text": [
+    {
+     "text": "횃불부터 양동이까지 없는 게 없지. 스킬을 다시 찍고 싶을 때 쓰는 수정도 있어."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_general.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "speaker": {
+    "text": "행크"
+   },
+   "text": [
+    {
+     "text": "아, 셀린이라고 책을 좋아하는 친구가 하나 있는데… 초대장을 줄 테니 관심 있으면 불러 봐."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_general.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+name = "Daily Weather"
+filename = "dew_drop_daily_weather-1.1.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fhMjR3no/versions/Smxs2H4C/dew_drop_daily_weather-1.1.1-1.21.1.jar"
+hash-format = "sha512"
+hash = "19f0dd5dff86a4e5bc26720b6e61873697f1f6bfe38717e7589913a340594a363d60b45d70a44f9e9e5d5b7c7041a4419d615a9291bff41fe02c69bd08a504e2"
+
+[update]
+[update.modrinth]
+mod-id = "fhMjR3no"
+version = "Smxs2H4C"

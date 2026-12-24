@@ -21,7 +21,19 @@
     "net.minecraft.client.gui.screens.options.OptionsScreen": false,
     "net.minecraft.client.gui.screens.options.LanguageSelectScreen": false,
     "dev.latvian.mods.kubejs.gui.KubeJSScreen": false,
-    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": false
+    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": false,
+    "top.yourzi.dialog.ui.DialogScreen": false,
+    "io.github.chakyl.societytrading.screen.ShopScreen": false,
+    "net.liukrast.eg.content.logistics.board.range.RangePanelScreen": false,
+    "de.mrjulsen.mcdragonlib.client.gui.widgets.base.DLScreen": false,
+    "com.metacontent.cobblenav.client.gui.pokenav.LocationScreen": false,
+    "com.cobblemon.mod.common.client.gui.pc.PCGUI": false,
+    "ht.treechop.client.gui.screen.ClientSettingsScreen": false,
+    "com.cobblemon.mod.common.client.gui.interact.partyselect.PartySelectGUI": false,
+    "net.satisfy.meadow.client.gui.WoodcutterGui": false,
+    "net.minecraft.client.gui.screens.options.controls.ControlsScreen": false,
+    "com.blamejared.controlling.client.NewKeyBindsScreen": false,
+    "xaero.common.gui.GuiMinimapMain": false
   },
   "hideBackground": {
     "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
@@ -29,6 +41,12 @@
     "com.cobblemon.mod.common.client.gui.pokedex.PokedexGUI": true,
     "dev.emi.emi.screen.RecipeScreen": true,
     "dev.latvian.mods.kubejs.gui.KubeJSScreen": true,
-    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true
+    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,
+    "io.github.chakyl.societytrading.screen.ShopScreen": true,
+    "net.liukrast.eg.content.logistics.board.range.RangePanelScreen": true,
+    "de.mrjulsen.mcdragonlib.client.gui.widgets.base.DLScreen": true,
+    "com.cobblemon.mod.common.client.gui.pc.PCGUI": true,
+    "com.cobblemon.mod.common.client.gui.interact.partyselect.PartySelectGUI": true,
+    "net.satisfy.meadow.client.gui.WoodcutterGui": true
   }
 }

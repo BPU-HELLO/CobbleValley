@@ -27,7 +27,7 @@ scroll_list_customization {
 }
 
 element {
-  audio_instance_0 = [source:local]/config/fancymenu/assets/cm_audio/north_province.ogg
+  audio_instance_0 = [source:local]/config/fancymenu/assets/cv_audio/farm_morning.ogg
   play_mode = normal
   looping = true
   volume = 1.0

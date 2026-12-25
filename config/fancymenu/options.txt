@@ -27,9 +27,9 @@ S:custom_game_intro_skip_text = '';
 
 B:show_custom_window_icon = 'true';
 S:custom_window_icon_macos = '/config/fancymenu/assets/cm_textures/iconmacos.icns';
-S:custom_window_icon_32 = '/config/fancymenu/assets/cm_textures/icon32x32.png';
-S:custom_window_title = 'Cobblemon 1.21.1';
-S:custom_window_icon_16 = '/config/fancymenu/assets/cm_textures/icon16x16.png';
+S:custom_window_icon_32 = '/config/fancymenu/assets/cv_textures/icon32x32.png';
+S:custom_window_title = '코블 밸리';
+S:custom_window_icon_16 = '/config/fancymenu/assets/cv_textures/icon16x16.png';
 
 
 ##[multiplayer_screen]

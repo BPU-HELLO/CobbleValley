@@ -157,8 +157,7 @@ preserve = true
 
 [[files]]
 file = "config/bountiful/errors.log"
-hash = "50ae1042c321e03ae7acb0acb42c3f416f632f24ea69160d40c5c963db258ae8"
-preserve = true
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/brewery-common.toml"
@@ -297,8 +296,7 @@ preserve = true
 
 [[files]]
 file = "config/create-client.toml"
-hash = "cce3eab1a290cc1f0eada00031f0577f661f883aee3438cf1139283c65d1f319"
-preserve = true
+hash = "eec64681017779e529ab998ca131d3c0532bd00509520cdaa19e1e0f9caa3b3c"
 
 [[files]]
 file = "config/create-common.toml"
@@ -9929,8 +9927,7 @@ preserve = true
 
 [[files]]
 file = "config/dungeonconfig/dungeonconfig.json5"
-hash = "5df33a55d688eb2dea2e918cd698ccbbd84fc9993bb9f74849bac5482e7c1595"
-preserve = true
+hash = "ef7bed1f286e6040a4d2c5fc5b5e21ae938986375a9e89fe47b90ba5cd230796"
 
 [[files]]
 file = "config/dynamiccrosshair.json5"
@@ -10204,7 +10201,7 @@ preserve = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "3be823298d8c226d7546e68a73794d56e82cb0287f734d20aacb48b1c84faa1a"
+hash = "8128fd5916355d200cb55a70ad98543cec209f3eca06d82ec99f032679ab110a"
 preserve = true
 
 [[files]]
@@ -10308,6 +10305,81 @@ hash = "da3a15e5b973369624ffa098a830f175383763476de426ee274fa021260d52ea"
 preserve = true
 
 [[files]]
+file = "config/fancymenu/assets/cv_audio/farm_morning.ogg"
+hash = "35561816127231ccc5f862d9687eb6c5767be7390da395113a767295b264eaa2"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/background.png"
+hash = "9e111cd01a910ba0e519ea7e7e7c5766d309d427880271299c76115ef49f7997"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/icon16x16.png"
+hash = "a18144307a829a579901b7e35a93683550c529940ab52d1673c285a7178b2594"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/icon32x32.png"
+hash = "75db293c8c26a041430ae75677d3613e68777d1ef5a83bebcbec55b709f227cb"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/mods.png"
+hash = "4f885bfa3a80b310571da0ffa46a7f18e2a937841ee4f4f24fa30be5c1481e08"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/mods_hover.png"
+hash = "7322e03c5e69364dfd03622494f844ad556e14bc4afa372da9a0719bb3a2feac"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/multi.png"
+hash = "877cf7b3aecf01c99c3cf334145387e5772e0a9fe50f8e467cbf09ec295208c3"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/multi_hover.png"
+hash = "1a3b5c53649c71395db3bb78c208e96dca4ad617e6cd9b99348803c1762f7835"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/options.png"
+hash = "e4394e899caab72ecde4ecb105cf15a952d572e0fe65ed6a5f3dde535c9d97e2"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/options_hover.png"
+hash = "f4152ca3948e2782b14d757a7ddf4ee0819c356bbc096c822dbe9c0db51bec16"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/quit.png"
+hash = "d55e96bd21ae4fb13853146ca600950d2612a73aa9193c553aa1626c79babe1d"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/quit_hover.png"
+hash = "e10240aa061ddc105d8b8f186b91dd0c43c16449182014499cfdef97dfe3206b"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/single.png"
+hash = "87f695a7f7a20d6bd805f3456322b190baf0ccf25fad502c205dab49448a64b5"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/single_hover.png"
+hash = "4393ed9c07c370be9ddef61c9a2d5a0b696c02447a2e9153240905659a32a8d3"
+preserve = true
+
+[[files]]
+file = "config/fancymenu/assets/cv_textures/title.png"
+hash = "4b956b0aebe3615d71e07ea612162cb8b345f181b45e4fb3c8d370795c7d803e"
+preserve = true
+
+[[files]]
 file = "config/fancymenu/audio_element_controller_metas.json"
 hash = "1e77547b11b825ea8b3bc9db5a749acfa6cde5aabf41d590a43abe3716425d2d"
 preserve = true
@@ -10329,13 +10401,11 @@ preserve = true
 
 [[files]]
 file = "config/fancymenu/customization/cm_music.txt"
-hash = "cca531251b6e167062447f230cf27c63126e751959b84671369bf614190ce19d"
-preserve = true
+hash = "20ee91f360217565a0dd17fee470f6c49ce64ff3b9a4090b7c32477504e385da"
 
 [[files]]
 file = "config/fancymenu/customization/cm_title.txt"
-hash = "3dda1b34ff80daa2fdb853316817c23ab7af33006b6dea74de470c4a7e0e5980"
-preserve = true
+hash = "4814f0b07bbc49e04054f27538277eeddc9f3fabb3eb8047142b3ba02ecd56d0"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -10349,8 +10419,7 @@ preserve = true
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "5a8960e83aba5542563bdf29b4990ea60c6279d518180a67c987a8062d242eb2"
-preserve = true
+hash = "9ad42d0eae3d5df2cc5820ca169f44861a267708e45dfe83920da2ed381467b2"
 
 [[files]]
 file = "config/fancymenu/slideshows/cm_showcase/images/alpha_pokemon.png"
@@ -10444,8 +10513,7 @@ preserve = true
 
 [[files]]
 file = "config/fancymenu/user_variables.db"
-hash = "f7b6125de1e267744e311629ac0e683717288ed0d94fa9de78d5126c82e04a4b"
-preserve = true
+hash = "653d0e0c2efd1d1a97c5ad9379cb59b8a2496e1defde33f154ad05c91663766a"
 
 [[files]]
 file = "config/farm_and_charm-common.toml"
@@ -11354,8 +11422,7 @@ preserve = true
 
 [[files]]
 file = "config/supplementaries-client.toml"
-hash = "6cdc1e654ec009f8aee1d01d85792d3455981faac8df0d84c9dad4f8bc3d5a82"
-preserve = true
+hash = "749f139a5e6654b7ff13aea9bc4d13c61694b3bfdc9cf05e4acd872205f3536d"
 
 [[files]]
 file = "config/supplementaries-common.toml"

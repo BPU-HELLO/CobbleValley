@@ -1,12 +1,12 @@
 name = "코블 밸리"
 author = "BPU-HELLO"
-version = "0.9"
+version = "0.10"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a14804e9244575ba90df0b156af2d38f6ac2b9ca27745e39794a942e5717c983"
+hash = "359c8943b6abbfe9ffb57c965a7924a0b401b699a192f633cf7dc457d26c9337"
 
 [versions]
 minecraft = "1.21.1"

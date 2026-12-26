@@ -10200,7 +10200,7 @@ preserve = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "a044ee5e6d41b02f98f6a6eff642361b2c3db9b7232ed1cfb3c008c0f46014c8"
+hash = "53997dc6bfe552fb96d735005149dbb6693bff411becac0190e3c6fde3f1871e"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -19260,6 +19260,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/better-leaves.pw.toml"
 hash = "eb0b5f269171cd5b891d9bdf2c5da89698e21a71ffec1172ead75bc19411cbdc"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "89c0ced778dd2fa228852969a97a6226baeca5de764d3b290ec247e0b154548f"
 metafile = true
 
 [[files]]

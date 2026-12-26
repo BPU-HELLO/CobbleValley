@@ -1,0 +1,13 @@
+name = "Korean Chat Patch"
+filename = "koreanpatch-neoforge-1.9.7+mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qyulnpBL/versions/t5To0E65/koreanpatch-neoforge-1.9.7%2Bmc1.21.jar"
+hash-format = "sha512"
+hash = "a817f40710d5422df75980cbabcad13fc0af4b48dd725703f83e02a0142d6882cbcea61ce02f9ee1665d898810e17c1f7ef645d7193aaa8f617d4f79922ac648"
+
+[update]
+[update.modrinth]
+mod-id = "qyulnpBL"
+version = "t5To0E65"

@@ -1,0 +1,147 @@
+{
+ "name": "관장 강연",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.05
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 0
+ },
+ "bag": [],
+ "team": [
+  {
+   "species": "arcanine",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "flareblitz",
+    "wildcharge",
+    "closecombat",
+    "extremespeed"
+   ],
+   "ability": "intimidate",
+   "heldItem": [
+    "cobblemon:liechi_berry"
+   ]
+  },
+  {
+   "species": "ninetales",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "heatwave",
+    "energyball",
+    "hypnosis",
+    "nastyplot"
+   ],
+   "ability": "flashfire",
+   "heldItem": [
+    "cobblemon:charti_berry"
+   ]
+  },
+  {
+   "species": "charizard",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "inferno",
+    "dragonrush",
+    "focusblast",
+    "honeclaws"
+   ],
+   "ability": "blaze",
+   "heldItem": [
+    "cobblemon:dragon_gem"
+   ]
+  },
+  {
+   "species": "magmortar",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "fireblast",
+    "psychic",
+    "thunderbolt",
+    "focusblast"
+   ],
+   "ability": "flamebody",
+   "heldItem": [
+    "cobblemon:petaya_berry"
+   ]
+  },
+  {
+   "species": "flareon",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "flamecharge",
+    "superpower",
+    "flail",
+    "yawn"
+   ],
+   "ability": "flashfire",
+   "heldItem": [
+    "cobblemon:salac_berry"
+   ]
+  },
+  {
+   "species": "rapidash",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "flareblitz",
+    "megahorn",
+    "wildcharge",
+    "hypnosis"
+   ],
+   "ability": "flashfire",
+   "heldItem": [
+    "cobblemon:shuca_berry"
+   ]
+  }
+ ]
+}

@@ -10,7 +10,21 @@ global.skCat = (c) => SK_API.getCategory(SK_RL.parse(`kubejs:${c}`)).orElse(null
 global.skXp = (pl, c, n) => {
   if (!pl || n <= 0 || pl.isFake()) return
   let cat = global.skCat(c)
-  if (cat) cat.getExperience().get().addTotal(pl, Math.round(n))
+  if (cat && !global.skMast(pl, c, n)) cat.getExperience().get().addTotal(pl, Math.round(n))
+}
+// 마스터리: 다 큰(12레벨) 스킬의 경험치가 넘어와요. 넘겼으면 true
+// 낚시·번식·처치·보물 상자의 기본 경험치는 puffish_skills 자료가 줘서, 그쪽은 skill_effects.js 가 이 함수를 따로 불러요
+global.skMast = (pl, c, n) => {
+  if (pl.isFake() || global.skCat(c).getExperience().get().getLevel(pl) < 12) return false
+  global.skMastOpen(pl)
+  global.skCat('mastery').getExperience().get().addTotal(pl, Math.round(n))
+  return true
+}
+global.skMastOpen = (pl) => {
+  let cat = global.skCat('mastery')
+  if (cat.isUnlocked(pl)) return
+  cat.unlock(pl)
+  global.skNotify(pl, '마스터리가 열렸어요!', '다 큰 스킬의 경험치가 이제 마스터리로 쌓여요 (K 키)')
 }
 const skHas = (pl, k) => pl && pl.stages.has('cv_sk_' + k)
 const skGive = (pl, id, n) => { if (n > 0) pl.give(Item.of(id, n)) }
@@ -51,6 +65,11 @@ global.skHarvest = (pl, level, pos, state) => {
     let d = ds.find((x) => !Item.of(x).hasTag('c:seeds')) || ds[0]
     if (d) SK_BLOCK.popResource(level, pos, d.copyWithCount(1))
   }
+  if (skHas(pl, 'ms_farming') && Math.random() < 0.03) { // 가장 좋은 별이 붙은 작물 3개
+    let ds = []; SK_BLOCK.getDrops(state, level, pos, null, pl, pl.mainHandItem).forEach((d) => ds.push(d))
+    let d = ds.find((x) => !Item.of(x).hasTag('c:seeds')) || ds[0]
+    if (d) { SK_BLOCK.popResource(level, pos, Item.of(`${d.id}[quality_food:quality={level:3,type:"quality_food:diamond"}]`, 3)); pl.displayClientMessage(Text.gold('아주 잘 자란 작물을 거뒀어요!'), true) }
+  }
   if (skHas(pl, 'soil') && Math.random() < 0.15) skPop(level, pos, 'minecraft:bone_meal')
   if (skHas(pl, 'sticky') && Math.random() < 0.1) skPop(level, pos, 'minecraft:honey_bottle')
   if (skHas(pl, 'fruit') && String(SK_BLOCKS.getKey(state.getBlock())) == 'minecraft:sweet_berry_bush') skPop(level, pos, 'minecraft:sweet_berries', 2)
@@ -90,8 +109,10 @@ StartupEvents.postInit(() => {
   SK_API.registerNewPointEvent((pl, id) => {
     if (String(id.getNamespace()) != 'kubejs') return
     let c = String(id.getPath()), cat = global.skCat(c)
+    if (c == 'mastery') { pl.give(Item.of('kubejs:prize_ticket', 2)); global.skNotify(pl, `마스터리 레벨 ${cat.getExperience().get().getLevel(pl)}!`, '마스터리 하나 찍기 (K 키) · 경품 티켓 +2'); return }
     if (!global.SK_NAMES[c]) return // 서적 탭은 레벨이 없어요
     global.skNotify(pl, `${global.SK_NAMES[c]} 레벨 ${cat.getExperience().get().getLevel(pl)}!`, '스킬 포인트 +1 (K 키)')
+    if (cat.getExperience().get().getLevel(pl) >= 12) global.skMastOpen(pl)
   })
   // 포켓몬 신호. 같은 이름의 함수가 두 개라 어떤 것인지 적어 줘야 해요
   const EV = Java.loadClass('com.cobblemon.mod.common.api.events.CobblemonEvents')
@@ -99,6 +120,7 @@ StartupEvents.postInit(() => {
   const SIG = 'subscribe(com.cobblemon.mod.common.api.Priority,java.util.function.Consumer)'
   const PLAYER = Java.loadClass('net.minecraft.server.level.ServerPlayer')
   const COBBLEMON = Java.loadClass('com.cobblemon.mod.common.Cobblemon')
+  const POKE = Java.loadClass('com.cobblemon.mod.common.entity.pokemon.PokemonEntity')
   const ACTOR = Java.loadClass('com.cobblemon.mod.common.battles.actor.PlayerBattleActor')
   EV.EXPERIENCE_GAINED_EVENT_PRE[SIG](NORMAL, (e) => {
     let pl = e.getPokemon().getOwnerPlayer()
@@ -120,11 +142,20 @@ StartupEvents.postInit(() => {
       dex.putBoolean(sp, true); pl.persistentData.put('cvDex', dex)
       if (skHas(pl, 'dex')) { pl.give(Item.of('numismatics:sprocket', 8)); pl.displayClientMessage(Text.gold('새 포켓몬 상금 128스퍼!'), true) }
     }
+    if (skHas(pl, 'book_shinydex') && Math.random() < 0.05) { pl.give('cobblemon:rare_candy'); pl.displayClientMessage(Text.gold('이상한사탕을 찾았어요!'), true) }
     global.skXp(pl, 'pokemon', (fresh ? 160 : 60) * (skHas(pl, 'lucky') ? 2 : 1))
     if (pl.stages.has('cv_sk_ball') && String(ball.getName().getPath()) != 'master_ball' && Math.random() < 0.25) {
       pl.give(ball.stack(1))
       pl.displayClientMessage(Text.gold('볼이 돌아왔어요!'), true)
     }
+  })
+  // 이로치 사냥꾼 +50%, 포켓몬 마스터리 +100%: 야생 계산에는 사람 정보가 없어서, 나타나는 순간 늘어난 만큼 한 번 더 뽑아요
+  global.skShiny = (pl) => (skHas(pl, 'shiny') ? 0.5 : 0) + (skHas(pl, 'ms_pokemon') ? 1 : 0)
+  EV.ENTITY_SPAWN[SIG](NORMAL, (e) => {
+    let who = e.getCause().getEntity(), t = e.getEntity()
+    if (!(who instanceof PLAYER) || !(t instanceof POKE)) return
+    let more = global.skShiny(who), rate = COBBLEMON.INSTANCE.getConfig().getShinyRate()
+    if (more && rate >= 1 && !t.getPokemon().getShiny() && Math.random() < more / rate) t.getPokemon().setShiny(true)
   })
   global.skWin = (e) => {
     if (e.getWasWildCapture()) return

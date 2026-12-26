@@ -1,0 +1,148 @@
+{
+ "name": "관장 초련",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.05
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 0
+ },
+ "bag": [],
+ "team": [
+  {
+   "species": "alakazam",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "psyshock",
+    "shadowball",
+    "focusblast",
+    "chargebeam"
+   ],
+   "ability": "innerfocus",
+   "heldItem": [
+    "cobblemon:colbur_berry"
+   ]
+  },
+  {
+   "species": "hypno",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "hypnosis",
+    "dreameater",
+    "calmmind",
+    "shadowball"
+   ],
+   "ability": "insomnia",
+   "heldItem": [
+    "cobblemon:sitrus_berry"
+   ]
+  },
+  {
+   "species": "mrmime",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "psychic",
+    "lightscreen",
+    "chargebeam",
+    "reflect"
+   ],
+   "ability": "filter",
+   "heldItem": [
+    "cobblemon:kasib_berry"
+   ]
+  },
+  {
+   "species": "slowking",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "psyshock",
+    "icebeam",
+    "calmmind",
+    "slackoff"
+   ],
+   "ability": "owntempo",
+   "heldItem": [
+    "cobblemon:ganlon_berry"
+   ]
+  },
+  {
+   "species": "espeon",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "psyshock",
+    "shadowball",
+    "reflect",
+    "yawn"
+   ],
+   "ability": "synchronize",
+   "heldItem": [
+    "cobblemon:petaya_berry"
+   ]
+  },
+  {
+   "species": "jynx",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "lovelykiss",
+    "dreameater",
+    "frostbreath",
+    "energyball"
+   ],
+   "ability": "forewarn",
+   "gender": "FEMALE",
+   "heldItem": [
+    "cobblemon:salac_berry"
+   ]
+  }
+ ]
+}

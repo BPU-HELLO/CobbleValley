@@ -2,7 +2,7 @@
 //  - 스킬은 기계를 놓은 사람 것을 써요. 그 사람이 없을 때는 마지막으로 본 스킬을 기억해 둬요 (be.data 의 sk)
 //  - 실제 일은 손으로 할 때와 같은 함수를 불러요. 사람 자리에 auWorker 를 넣어서 물건은 상자로, 경험치는 없음
 const AU_UUID = Java.loadClass('java.util.UUID')
-const AU_SKILLS = ['shepherd', 'triple', 'mana', 'caviar', 'overfish', 'scum', 'mitosis', 'book_bull']
+const AU_SKILLS = ['shepherd', 'triple', 'mana', 'caviar', 'overfish', 'scum', 'mitosis', 'book_bull', 'book_ranch', 'book_hopper']
 const auDay = (level) => Math.floor(Number(level.getDayTime()) / 24000)
 function auWorker(block, be) {
   let d = be.data, pl = d.contains('own') ? block.level.server.getPlayerList().getPlayer(AU_UUID.fromString(String(d.getString('own')))) : null
@@ -118,7 +118,7 @@ const AU_WORK = {
     let top = block.up.inventory, inv = block.down.inventory
     if (!inv) { auWhy(be, 'chest'); return }
     if (!top) { auWhy(be, 'top'); return }
-    let fuel = auFuel(block, [inv, top]), why = '', bag = []
+    let fuel = auFuel(block, [inv, top]), w = auWorker(block, be), why = '', bag = []
     if (!fuel.ok()) { auWhy(be, 'fuel'); return }
     auAround(block, global.AUTO.artisan_hopper.r, global.AUTO.artisan_hopper.r, (b) => {
       let id = String(b.id)
@@ -129,7 +129,8 @@ const AU_WORK = {
         if (!auRoom(inv)) { why = 'full'; return false }
         if (!fuel.ok()) { why = 'fuel'; return false }
         mcTake(b, e).forEach((s) => bag.push(s))
-        fuel.use(); auStore(block, inv, bag)
+        if (!global.skHas(w, 'book_hopper') || Math.random() >= 0.25) fuel.use()
+        auStore(block, inv, bag)
       }
       mcFeed(b, e, top)
     })

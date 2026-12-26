@@ -1,0 +1,46 @@
+{
+ "id": "cv_letter_surge",
+ "title": "마티스",
+ "description": "도전장",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "마티스"
+   },
+   "text": [
+    {
+     "text": "헤이, @i! 전기 타입 관장 마티스다! 네 목장 동물들이 아주 씩씩하게 자란다더군!"
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_surge.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "마티스"
+   },
+   "text": [
+    {
+     "text": "씩씩한 걸로는 내 라이츄도 지지 않지! 체육관을 세워 놓고 기다려라. 찌릿한 맛을 보여 주마!"
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_surge.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

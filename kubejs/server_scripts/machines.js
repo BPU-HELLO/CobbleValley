@@ -147,7 +147,10 @@ BlockEvents.rightClicked(MC_IDS, (event) => {
   let inv = be.attachments.inventory, tap = String(block.id) == 'kubejs:tapper', took = mcIs(block, 'mature')
   let empty = event.item.empty // 꺼낸 물건이 빈손에 들어와도 다시 넣지 않게
   if (took) {
-    mcTake(block, be).forEach((s) => { if (/^kubejs:aged_.*_roe$/.test(String(s.id))) cvQ(pl, 'cv_p_aged'); pl.give(s) })
+    let list = mcTake(block, be)
+    if (tap && global.skHas(pl, 'book_syrup')) list.push(list[0].copy())
+    if (String(block.id) == 'kubejs:aging_cask' && global.skHas(pl, 'aged') && Math.random() < 0.05) { list.push(Item.of('cobblemon:rare_candy'), Item.of('kubejs:prize_ticket')); pl.tell(Text.gold('숙성통 바닥에서 이상한사탕과 경품 티켓을 찾았어요!')) }
+    list.forEach((s) => { if (/^kubejs:aged_.*_roe$/.test(String(s.id))) cvQ(pl, 'cv_p_aged'); pl.give(s) })
     cvQMach(pl, String(block.id).split(':')[1])
     global.skXp(pl, 'farming', m.xp)
     if (tap || empty) { event.cancel(); return }

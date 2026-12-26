@@ -1,0 +1,46 @@
+{
+ "id": "cv_letter_sabrina",
+ "title": "초련",
+ "description": "도전장",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "초련"
+   },
+   "text": [
+    {
+     "text": "…@i. 나는 에스퍼 타입 관장 초련. 네가 연못가에 앉아 있는 모습이 보였어. 직접 본 건 아니야."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_sabrina.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "초련"
+   },
+   "text": [
+    {
+     "text": "네가 체육관을 짓는 것도 이미 보였어. 기다리고 있을게."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_sabrina.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

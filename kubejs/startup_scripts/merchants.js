@@ -1,5 +1,5 @@
 // 상인 초대장과 거주지 (동작은 server_scripts/merchants.js, 그림·모델은 assets/kubejs)
-const MC_TYPES = ['pokemon', 'seed', 'general', 'book']
+const MC_TYPES = ['pokemon', 'seed', 'general', 'book', 'carpenter']
 StartupEvents.registry('item', (event) => {
   for (let k of MC_TYPES) event.create(`kubejs:merchant_ticket_${k}`).texture(`kubejs:item/merchant_ticket_${k}`).maxStackSize(1)
   event.create('kubejs:celine_hat').maxStackSize(1) // 책 상인이 쓰는 모자 (모델: assets, gen_hat)

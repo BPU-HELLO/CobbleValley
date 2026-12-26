@@ -610,5 +610,55 @@
     }
    }
   ]
+ },
+ "fa_a6": {
+  "title": "수확의 낫",
+  "description": "동물 특산물을 직접 받으면 5% 확률로 다이아몬드 심장도 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_hoe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_reap",
+     "lock_command": "kubejs stages remove @s cv_sk_reap"
+    }
+   }
+  ]
+ },
+ "fa_b6": {
+  "title": "숙성 보상",
+  "description": "숙성통에서 직접 꺼내면 5% 확률로 이상한사탕과 경품 티켓도 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:prize_ticket"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_aged",
+     "lock_command": "kubejs stages remove @s cv_sk_aged"
+    }
+   }
+  ]
  }
 }

@@ -1,0 +1,147 @@
+{
+ "name": "관장 이슬",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.05
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 0
+ },
+ "bag": [],
+ "team": [
+  {
+   "species": "starmie",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "psychic",
+    "hydropump",
+    "icebeam",
+    "thunderbolt"
+   ],
+   "ability": "naturalcure",
+   "heldItem": [
+    "cobblemon:petaya_berry"
+   ]
+  },
+  {
+   "species": "golduck",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "blizzard",
+    "focusblast",
+    "aquajet",
+    "honeclaws"
+   ],
+   "ability": "cloudnine",
+   "heldItem": [
+    "cobblemon:water_gem"
+   ]
+  },
+  {
+   "species": "seaking",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "megahorn",
+    "waterfall",
+    "poisonjab",
+    "agility"
+   ],
+   "ability": "swiftswim",
+   "heldItem": [
+    "cobblemon:wacan_berry"
+   ]
+  },
+  {
+   "species": "lapras",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "hydropump",
+    "icebeam",
+    "thunderbolt",
+    "confuseray"
+   ],
+   "ability": "waterabsorb",
+   "heldItem": [
+    "cobblemon:ganlon_berry"
+   ]
+  },
+  {
+   "species": "slowbro",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "psyshock",
+    "scald",
+    "slackoff",
+    "yawn"
+   ],
+   "ability": "owntempo",
+   "heldItem": [
+    "cobblemon:apicot_berry"
+   ]
+  },
+  {
+   "species": "blastoise",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "avalanche",
+    "hydropump",
+    "irontail",
+    "irondefense"
+   ],
+   "ability": "torrent",
+   "heldItem": [
+    "cobblemon:salac_berry"
+   ]
+  }
+ ]
+}

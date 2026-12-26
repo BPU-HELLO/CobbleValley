@@ -1,0 +1,46 @@
+{
+ "id": "cv_letter_giovanni",
+ "title": "비주기",
+ "description": "도전장",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "비주기"
+   },
+   "text": [
+    {
+     "text": "@i. 땅 타입 관장 비주기다. 저절로 돌아가는 농장이라… 사업가로서 아주 흥미롭군."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_giovanni.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "비주기"
+   },
+   "text": [
+    {
+     "text": "마지막 배지는 내가 가지고 있다. 체육관을 준비해라. 네 실력의 값어치를 직접 보겠다."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_giovanni.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

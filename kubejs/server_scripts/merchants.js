@@ -4,7 +4,8 @@ const MC_SHOPS = {
   pokemon: { name: '포켓몬 상인 오스카', skin: 'PROFESSOR_01', type: 'humanoid' },
   seed: { name: '씨앗 상인 마일로', skin: 'FARMER_01', type: 'humanoid' },
   general: { name: '잡화 상인 행크', skin: 'KNIGHT_01', type: 'humanoid' },
-  book: { name: '책 상인 셀린', skin: 'KNIGHT_02', type: 'humanoid', hat: 'kubejs:celine_hat' } // 그림: assets/easy_npc (gen_skins)
+  book: { name: '책 상인 셀린', skin: 'KNIGHT_02', type: 'humanoid', hat: 'kubejs:celine_hat' }, // 그림: assets/easy_npc (gen_skins)
+  carpenter: { name: '목수 상인 토비', skin: 'SECURITY_01', type: 'humanoid', selector: 'cv_carpenter' } // 도면 종류가 많아서 고르는 창부터 열어요
 }
 const MC_KEYS = Object.keys(MC_SHOPS)
 const MC_HOMES = MC_KEYS.map((k) => `kubejs:merchant_home_${k}`)
@@ -27,7 +28,7 @@ EntityEvents.spawned((event) => { if (event.entity.tags.contains('cv_merchant'))
 
 function mcSummon(level, b, pl) {
   let key = mcKey(b.id), s = MC_SHOPS[key]
-  let yaw = Math.round(Number(pl.yaw) + 180) // 놓은 사람을 바라보게
+  let yaw = Math.round(parseFloat(String(pl.getYRot ? pl.getYRot() : pl.yaw)) + 180) || 0 // 놓은 사람을 바라보게. 서버에는 yaw 만, 싱글에는 getYRot 만 있어요
   let nbt = `{VariantType:"${s.skin}",SkinData:{Type:"DEFAULT"},CustomName:'"${s.name}"',CustomNameVisible:1b,PersistenceRequired:1b,Invulnerable:1b,` +
     `Rotation:[${yaw}f,0f],Tags:["cv_merchant","cv_m_${key}","cv_o_${pl.uuid}","${mcTag(b.x, b.y, b.z)}"],` +
     `ObjectiveData:{ObjectiveDataSet:[{Type:"LOOK_AT_RESET"},{Type:"LOOK_AT_PLAYER"}]}}`
@@ -99,10 +100,14 @@ ItemEvents.entityInteracted((event) => {
     pl.stages.add(`cv_met_${key}`)
     pl.server.runCommandSilent(`execute as ${pl.uuid} run dialog show cv_${key}_intro`)
   } else {
-    pl.server.runCommandSilent(`execute as ${pl.uuid} run openshop @s ${key}`)
+    pl.server.runCommandSilent(`execute as ${pl.uuid} run ${MC_SHOPS[key].selector ? 'openselector @s ' + MC_SHOPS[key].selector : 'openshop @s ' + key}`)
   }
   event.cancel()
 })
+
+// 도면은 토비한테서만: 블록을 복사하는 도구는 만들 수 없게, 땅을 대신 치우는 주민도 오지 않게 해요
+ServerEvents.recipes((event) => event.remove({ mod: 'portable_blueprints' }))
+ServerEvents.loaded((event) => event.server.runCommandSilent('gamerule businessVillagerEnabled false'))
 
 // 자동 거래기는 우리 상점과 연결돼 있지 않아서 숨겨요
 ServerEvents.recipes((event) => event.remove({ id: 'society_trading:auto_trader' }))

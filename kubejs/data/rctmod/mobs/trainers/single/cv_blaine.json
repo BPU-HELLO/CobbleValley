@@ -1,0 +1,17 @@
+{
+ "type": "leader",
+ "series": [
+  "cobblevalley"
+ ],
+ "requiredDefeats": [
+  [
+   "cv_sabrina"
+  ]
+ ],
+ "optional": false,
+ "maxTrainerDefeats": 1,
+ "maxTrainerWins": -1,
+ "battleCooldownTicks": 0,
+ "spawnWeightFactor": 0,
+ "signatureItem": "kubejs:badge_blaine"
+}

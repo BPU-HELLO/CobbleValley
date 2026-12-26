@@ -1,0 +1,37 @@
+﻿코블 밸리 - 체육관 건물 출처와 라이선스
+======================================
+
+관장 체육관 도면 8채와 챔피언 탑은 "Radical Gyms & Structures" (만든이: JayOnline)의
+건물 파일을 바탕으로 만들었습니다.
+
+  원본: https://modrinth.com/mod/radical-gyms-cobblemon
+  라이선스: MIT
+
+바꾼 점 (2026-12-26, 코블 밸리)
+  - 청사진 형식으로 바꾸고, 가운데에 관장을 부르는 단을 넣었습니다.
+  - 영어 표지판, 단추, 압력판, 안 보이는 조명 블록을 뺐습니다. 탑의 승강 장치는 우리 블록으로 바꿨습니다.
+비주기 체육관은 검은먹 체육관 건물의 색을 바꾼 것입니다.
+대사와 배지 그림은 코블 밸리에서 새로 만들었습니다.
+관장의 이름과 모습, 팀 구성은 포켓몬스터(© Nintendo / Creatures Inc. / GAME FREAK inc.)를 따른 비공식 팬 작업입니다.
+
+MIT License
+
+Copyright (c) JayOnline
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

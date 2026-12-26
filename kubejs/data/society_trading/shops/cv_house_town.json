@@ -1,0 +1,525 @@
+{
+ "shop_id": "cv_house_town",
+ "name": "가게와 마을 건물",
+ "appearance": {
+  "texture": "dialog:textures/portraits/cv_carpenter",
+  "display_type": "image"
+ },
+ "hidden_from_selector": true,
+ "hidden_from_auto_trader": true,
+ "trades": [
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:12,blueprint_name:\"기본 마트\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:16,lunghezzaZ:16,nome:\"기본 마트\",owner:\"worn\",owner_name:\"EeveeBeby\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 마트 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_market_basic",
+   "image": "kubejs:textures/gui/house/market_basic",
+   "image_description": "기본 마트 (16×16칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"솔방울마을 마트\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:14,lunghezzaZ:18,nome:\"솔방울마을 마트\",owner:\"worn\",owner_name:\"beawitchd\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"솔방울마을 마트 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_market_pineconetown",
+   "image": "kubejs:textures/gui/house/market_pineconetown",
+   "image_description": "솔방울마을 마트 (14×18칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:9,blueprint_name:\"전원 마트\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:17,lunghezzaZ:17,nome:\"전원 마트\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 마트 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_market_rural",
+   "image": "kubejs:textures/gui/house/market_rural",
+   "image_description": "전원 마트 (17×17칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:11,blueprint_name:\"기본 대장장이의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:16,lunghezzaZ:15,nome:\"기본 대장장이의 집\",owner:\"worn\",owner_name:\"Kanlamari\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 대장장이의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_blacksmith_basic",
+   "image": "kubejs:textures/gui/house/blacksmith_basic",
+   "image_description": "기본 대장장이의 집 (16×15칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:14,blueprint_name:\"솔방울마을 대장장이의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:9,lunghezzaZ:21,nome:\"솔방울마을 대장장이의 집\",owner:\"worn\",owner_name:\"beawitchd\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"솔방울마을 대장장이의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_blacksmith_pineconetown",
+   "image": "kubejs:textures/gui/house/blacksmith_pineconetown",
+   "image_description": "솔방울마을 대장장이의 집 (9×21칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:17,blueprint_name:\"전원 대장장이의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:19,lunghezzaZ:19,nome:\"전원 대장장이의 집\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 대장장이의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_blacksmith_rural",
+   "image": "kubejs:textures/gui/house/blacksmith_rural",
+   "image_description": "전원 대장장이의 집 (19×19칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:12,blueprint_name:\"기본 목수의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:10,lunghezzaZ:11,nome:\"기본 목수의 집\",owner:\"worn\",owner_name:\"EeveeBeby\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 목수의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_carpenter_basic",
+   "image": "kubejs:textures/gui/house/carpenter_basic",
+   "image_description": "기본 목수의 집 (10×11칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:11,blueprint_name:\"솔방울마을 목수의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:16,lunghezzaZ:13,nome:\"솔방울마을 목수의 집\",owner:\"worn\",owner_name:\"beawitchd\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"솔방울마을 목수의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_carpenter_pineconetown",
+   "image": "kubejs:textures/gui/house/carpenter_pineconetown",
+   "image_description": "솔방울마을 목수의 집 (16×13칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:12,blueprint_name:\"전원 목수의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:17,lunghezzaZ:17,nome:\"전원 목수의 집\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 목수의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_carpenter_rural",
+   "image": "kubejs:textures/gui/house/carpenter_rural",
+   "image_description": "전원 목수의 집 (17×17칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:12,blueprint_name:\"기본 낚시꾼의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:13,lunghezzaZ:14,nome:\"기본 낚시꾼의 집\",owner:\"worn\",owner_name:\"Nyxzerria\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 낚시꾼의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_fisher_basic",
+   "image": "kubejs:textures/gui/house/fisher_basic",
+   "image_description": "기본 낚시꾼의 집 (13×14칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:15,blueprint_name:\"솔방울마을 낚시꾼의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:12,lunghezzaZ:14,nome:\"솔방울마을 낚시꾼의 집\",owner:\"worn\",owner_name:\"beawitchd\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"솔방울마을 낚시꾼의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_fisher_pineconetown",
+   "image": "kubejs:textures/gui/house/fisher_pineconetown",
+   "image_description": "솔방울마을 낚시꾼의 집 (12×14칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:19,blueprint_name:\"전원 낚시꾼의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:19,lunghezzaZ:19,nome:\"전원 낚시꾼의 집\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 낚시꾼의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_fisher_rural",
+   "image": "kubejs:textures/gui/house/fisher_rural",
+   "image_description": "전원 낚시꾼의 집 (19×19칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 5
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:8,blueprint_name:\"기본 사서의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:12,lunghezzaZ:13,nome:\"기본 사서의 집\",owner:\"worn\",owner_name:\"Chakyl\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 사서의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 20480,
+   "trade_id": "cv_house_librarian_basic",
+   "image": "kubejs:textures/gui/house/librarian_basic",
+   "image_description": "기본 사서의 집 (12×13칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 5
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:19,blueprint_name:\"솔방울마을 사서의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:23,lunghezzaZ:25,nome:\"솔방울마을 사서의 집\",owner:\"worn\",owner_name:\"beawitchd\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"솔방울마을 사서의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 20480,
+   "trade_id": "cv_house_librarian_pineconetown",
+   "image": "kubejs:textures/gui/house/librarian_pineconetown",
+   "image_description": "솔방울마을 사서의 집 (23×25칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 5
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:17,blueprint_name:\"전원 사서의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:19,lunghezzaZ:19,nome:\"전원 사서의 집\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 사서의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 20480,
+   "trade_id": "cv_house_librarian_rural",
+   "image": "kubejs:textures/gui/house/librarian_rural",
+   "image_description": "전원 사서의 집 (19×19칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:9,blueprint_name:\"기본 양치기의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:16,lunghezzaZ:16,nome:\"기본 양치기의 집\",owner:\"worn\",owner_name:\"EeveeBeby\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 양치기의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_shepherd_basic",
+   "image": "kubejs:textures/gui/house/shepherd_basic",
+   "image_description": "기본 양치기의 집 (16×16칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:14,blueprint_name:\"솔방울마을 양치기의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:22,lunghezzaZ:19,nome:\"솔방울마을 양치기의 집\",owner:\"worn\",owner_name:\"beawitchd\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"솔방울마을 양치기의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_shepherd_pineconetown",
+   "image": "kubejs:textures/gui/house/shepherd_pineconetown",
+   "image_description": "솔방울마을 양치기의 집 (22×19칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:9,blueprint_name:\"전원 양치기의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:19,lunghezzaZ:17,nome:\"전원 양치기의 집\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 양치기의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_shepherd_rural",
+   "image": "kubejs:textures/gui/house/shepherd_rural",
+   "image_description": "전원 양치기의 집 (19×17칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 5
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:7,blueprint_name:\"기본 상인의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:15,lunghezzaZ:14,nome:\"기본 상인의 집\",owner:\"worn\",owner_name:\"Chakyl\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 상인의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 20480,
+   "trade_id": "cv_house_trader_basic",
+   "image": "kubejs:textures/gui/house/trader_basic",
+   "image_description": "기본 상인의 집 (15×14칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 5
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:11,blueprint_name:\"솔방울마을 상인의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:11,lunghezzaZ:12,nome:\"솔방울마을 상인의 집\",owner:\"worn\",owner_name:\"beawitchd\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"솔방울마을 상인의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 20480,
+   "trade_id": "cv_house_trader_pineconetown",
+   "image": "kubejs:textures/gui/house/trader_pineconetown",
+   "image_description": "솔방울마을 상인의 집 (11×12칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 5
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:7,blueprint_name:\"전원 상인의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:17,lunghezzaZ:19,nome:\"전원 상인의 집\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 상인의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 20480,
+   "trade_id": "cv_house_trader_rural",
+   "image": "kubejs:textures/gui/house/trader_rural",
+   "image_description": "전원 상인의 집 (17×19칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"기본 은행원의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:17,lunghezzaZ:15,nome:\"기본 은행원의 집\",owner:\"worn\",owner_name:\"Kanlamari\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 은행원의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_banker_basic",
+   "image": "kubejs:textures/gui/house/banker_basic",
+   "image_description": "기본 은행원의 집 (17×15칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:17,blueprint_name:\"솔방울마을 은행원의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:14,lunghezzaZ:21,nome:\"솔방울마을 은행원의 집\",owner:\"worn\",owner_name:\"beawitchd\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"솔방울마을 은행원의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_banker_pineconetown",
+   "image": "kubejs:textures/gui/house/banker_pineconetown",
+   "image_description": "솔방울마을 은행원의 집 (14×21칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:14,blueprint_name:\"전원 은행원의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:19,lunghezzaZ:18,nome:\"전원 은행원의 집\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 은행원의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_banker_rural",
+   "image": "kubejs:textures/gui/house/banker_rural",
+   "image_description": "전원 은행원의 집 (19×18칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 4
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:41,blueprint_name:\"기본 마녀의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:15,lunghezzaZ:15,nome:\"기본 마녀의 집\",owner:\"worn\",owner_name:\"Chakyl\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 마녀의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 16384,
+   "trade_id": "cv_house_witch_basic",
+   "image": "kubejs:textures/gui/house/witch_basic",
+   "image_description": "기본 마녀의 집 (15×15칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 4
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:31,blueprint_name:\"솔방울마을 마녀의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:17,lunghezzaZ:19,nome:\"솔방울마을 마녀의 집\",owner:\"worn\",owner_name:\"beawitchd\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"솔방울마을 마녀의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 16384,
+   "trade_id": "cv_house_witch_pineconetown",
+   "image": "kubejs:textures/gui/house/witch_pineconetown",
+   "image_description": "솔방울마을 마녀의 집 (17×19칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 4
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:41,blueprint_name:\"전원 마녀의 집\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:17,lunghezzaZ:19,nome:\"전원 마녀의 집\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 마녀의 집 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 16384,
+   "trade_id": "cv_house_witch_rural",
+   "image": "kubejs:textures/gui/house/witch_rural",
+   "image_description": "전원 마녀의 집 (17×19칸)"
+  }
+ ]
+}

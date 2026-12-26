@@ -33,7 +33,12 @@
     "net.satisfy.meadow.client.gui.WoodcutterGui": false,
     "net.minecraft.client.gui.screens.options.controls.ControlsScreen": false,
     "com.blamejared.controlling.client.NewKeyBindsScreen": false,
-    "xaero.common.gui.GuiMinimapMain": false
+    "xaero.common.gui.GuiMinimapMain": false,
+    "net.puffish.skillsmod.client.gui.SkillsScreen": false,
+    "io.github.chakyl.societytrading.screen.SelectorScreen": false,
+    "io.github.chakyl.societytrading.screen.ImageShopScreen": false,
+    "nimble.portable_blueprints.client.screen.BlueprintScreen": false,
+    "adapter1": false
   },
   "hideBackground": {
     "me.shedaniel.rei.impl.client.gui.screen.DefaultDisplayViewingScreen": true,
@@ -47,6 +52,8 @@
     "de.mrjulsen.mcdragonlib.client.gui.widgets.base.DLScreen": true,
     "com.cobblemon.mod.common.client.gui.pc.PCGUI": true,
     "com.cobblemon.mod.common.client.gui.interact.partyselect.PartySelectGUI": true,
-    "net.satisfy.meadow.client.gui.WoodcutterGui": true
+    "net.satisfy.meadow.client.gui.WoodcutterGui": true,
+    "io.github.chakyl.societytrading.screen.SelectorScreen": true,
+    "io.github.chakyl.societytrading.screen.ImageShopScreen": true
   }
 }

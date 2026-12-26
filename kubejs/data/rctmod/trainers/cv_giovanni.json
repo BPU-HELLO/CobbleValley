@@ -1,0 +1,110 @@
+{
+ "name": "관장 비주기",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.15
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 2
+ },
+ "bag": [
+  {
+   "item": "cobblemon:super_potion",
+   "quantity": 1
+  }
+ ],
+ "team": [
+  {
+   "species": "rhyhorn",
+   "level": 45,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "stomp",
+    "tailwhip",
+    "furyattack",
+    "horndrill"
+   ]
+  },
+  {
+   "species": "dugtrio",
+   "level": 42,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "growl",
+    "dig",
+    "sandattack",
+    "slash"
+   ]
+  },
+  {
+   "species": "nidoqueen",
+   "level": 44,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "scratch",
+    "tailwhip",
+    "poisonsting",
+    "bodyslam"
+   ]
+  },
+  {
+   "species": "nidoking",
+   "level": 45,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "tackle",
+    "hornattack",
+    "poisonsting",
+    "thrash"
+   ]
+  },
+  {
+   "species": "rhydon",
+   "level": 50,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "stomp",
+    "tailwhip",
+    "fissure",
+    "horndrill"
+   ]
+  }
+ ]
+}

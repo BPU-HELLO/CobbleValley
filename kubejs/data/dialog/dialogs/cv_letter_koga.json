@@ -1,0 +1,46 @@
+{
+ "id": "cv_letter_koga",
+ "title": "독수",
+ "description": "도전장",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "독수"
+   },
+   "text": [
+    {
+     "text": "@i. 나는 독 타입 관장 독수. 그대가 만든 기계 장치의 소문을 들었소."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_koga.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "독수"
+   },
+   "text": [
+    {
+     "text": "닌자의 함정과 겨룰 만한지 확인하고 싶군. 체육관을 세우시오. 소리 없이 찾아가겠소."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_koga.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

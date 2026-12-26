@@ -1,0 +1,15 @@
+{
+ "selector_id": "cv_carpenter",
+ "name": "토비의 도면집",
+ "shop_ids": [
+  "cv_house_home",
+  "cv_house_shed",
+  "cv_house_large_shed",
+  "cv_house_coop",
+  "cv_house_barn",
+  "cv_house_deluxe_barn",
+  "cv_house_greenhouse",
+  "cv_house_town",
+  "cv_house_gym"
+ ]
+}

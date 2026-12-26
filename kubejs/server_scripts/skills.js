@@ -5,9 +5,12 @@ ServerEvents.tags('entity_type', (event) => {
   reg.keySet().forEach((id) => { if (String(reg.get(id).getCategory().name()) == 'MONSTER') event.add('kubejs:monsters', String(id)) })
 })
 
+// 도면으로 집을 지을 때도 '캤다'는 신호가 와요. 그 자리에 정말 그 블록이 있을 때만 세요
+function skReal(event) { let b = event.block; return String(event.level.getBlock(b.x, b.y, b.z).id) == String(b.id) }
 // ---------- 농사 ----------
 // 우클릭 수확은 startup_scripts/skills.js (Quark보다 먼저 봐야 해서)
 BlockEvents.broken((event) => {
+  if (!skReal(event)) return
   let b = event.block, id = String(b.id), pl = event.player
   if (id == 'minecraft:melon' || id == 'minecraft:pumpkin') {
     // 줄기에 붙어 있는 것만 (놓고 부수기 방지)
@@ -18,6 +21,7 @@ BlockEvents.broken((event) => {
 })
 // 책 '나무꾼의 하루' (통째로 쓰러뜨린 나무는 startup_scripts/skill_effects.js). shortcut: 놓았다 다시 캔 원목도 세요, 악용되면 놓은 자리를 기록하기
 BlockEvents.broken((event) => {
+  if (!skReal(event)) return
   let b = event.block, pl = event.player
   if (!pl.isCreative() && b.id != 'treechop:chopped_log' && b.hasTag('minecraft:logs') && global.skHas(pl, 'book_wood') && Math.random() < 0.15) b.popItem(String(b.id))
 })
@@ -43,8 +47,10 @@ function skOreXp(id) {
 function skSilk(st) { return String(st.getEnchantments()).indexOf('silk_touch') >= 0 }
 const SK_MINERAL = ['minecraft:coal', 'minecraft:raw_iron', 'minecraft:raw_copper', 'minecraft:redstone', 'minecraft:lapis_lazuli']
 const SK_GEM = ['minecraft:amethyst_shard', 'minecraft:amethyst_shard', 'minecraft:quartz', 'minecraft:quartz', 'minecraft:emerald', 'minecraft:diamond']
+const SK_STONES = ['fire', 'water', 'thunder', 'leaf', 'moon', 'sun', 'shiny', 'dusk', 'dawn', 'ice']
 const SK_BLOCK = Java.loadClass('net.minecraft.world.level.block.Block')
 BlockEvents.broken((event) => {
+  if (!skReal(event)) return
   let b = event.block, id = String(b.id), pl = event.player
   if (pl.isCreative()) return
   let rock = /^kubejs:.*_boulder$/.test(id)
@@ -53,6 +59,7 @@ BlockEvents.broken((event) => {
   if (!xp || skSilk(pl.mainHandItem)) return
   global.skXp(pl, 'mining', xp)
   if (!rock) {
+    if (global.skHas(pl, 'excavate') && Math.random() < 0.03) b.popItem(`cobblemon:${SK_STONES[Math.floor(Math.random() * SK_STONES.length)]}_stone`)
     let has = (k) => global.skHas(pl, k)
     if (has('book_ore')) b.popItem('minecraft:redstone')
     if (has('mineral') && Math.random() < 0.1) b.popItem(SK_MINERAL[Math.floor(Math.random() * SK_MINERAL.length)])
@@ -63,6 +70,7 @@ BlockEvents.broken((event) => {
   }
   if (String(event.level.dimension) != 'kubejs:skull_cavern') return
   if (global.skHas(pl, 'prism') && Math.random() < 0.01) b.popItem('kubejs:raw_iridium')
+  if (global.skHas(pl, 'ms_mining') && Math.random() < 0.01) b.popItem('kubejs:raw_iridium')
   if (pl.stages.has('cv_sk_rope') && Math.random() < 0.15) skShowRopes(event.level, b, pl)
   if (pl.stages.has('cv_sk_vein') && Math.random() < 0.1) skVein(event.level, b, pl)
 })

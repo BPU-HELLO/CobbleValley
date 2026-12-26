@@ -1,0 +1,316 @@
+{
+ "shop_id": "cv_house_deluxe_barn",
+ "name": "고급 외양간",
+ "appearance": {
+  "texture": "dialog:textures/portraits/cv_carpenter",
+  "display_type": "image"
+ },
+ "hidden_from_selector": true,
+ "hidden_from_auto_trader": true,
+ "trades": [
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:12,blueprint_name:\"기본 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:21,lunghezzaZ:27,nome:\"기본 고급 외양간\",owner:\"worn\",owner_name:\"EeveeBeby & Chakyl\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_basic",
+   "image": "kubejs:textures/gui/house/deluxe_barn_basic",
+   "image_description": "기본 고급 외양간 (21×27칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:12,blueprint_name:\"알프스 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:21,lunghezzaZ:25,nome:\"알프스 고급 외양간\",owner:\"worn\",owner_name:\"Krewella\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"알프스 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_alpine",
+   "image": "kubejs:textures/gui/house/deluxe_barn_alpine",
+   "image_description": "알프스 고급 외양간 (21×25칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:11,blueprint_name:\"사막 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:23,lunghezzaZ:23,nome:\"사막 고급 외양간\",owner:\"worn\",owner_name:\"Saphichu\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"사막 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_arid",
+   "image": "kubejs:textures/gui/house/deluxe_barn_arid",
+   "image_description": "사막 고급 외양간 (23×23칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"대나무 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:24,nome:\"대나무 고급 외양간\",owner:\"worn\",owner_name:\"aviahime\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"대나무 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_bamboo",
+   "image": "kubejs:textures/gui/house/deluxe_barn_bamboo",
+   "image_description": "대나무 고급 외양간 (25×24칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:18,blueprint_name:\"바이에른 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:29,lunghezzaZ:27,nome:\"바이에른 고급 외양간\",owner:\"worn\",owner_name:\"Howester84\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"바이에른 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_bavarian",
+   "image": "kubejs:textures/gui/house/deluxe_barn_bavarian",
+   "image_description": "바이에른 고급 외양간 (29×27칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:24,blueprint_name:\"동굴 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:20,lunghezzaZ:20,nome:\"동굴 고급 외양간\",owner:\"worn\",owner_name:\"Malcureos\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"동굴 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_cavern",
+   "image": "kubejs:textures/gui/house/deluxe_barn_cavern",
+   "image_description": "동굴 고급 외양간 (20×20칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:12,blueprint_name:\"벚꽃 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:21,lunghezzaZ:27,nome:\"벚꽃 고급 외양간\",owner:\"worn\",owner_name:\"Chakyl\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"벚꽃 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_cherry",
+   "image": "kubejs:textures/gui/house/deluxe_barn_cherry",
+   "image_description": "벚꽃 고급 외양간 (21×27칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:19,blueprint_name:\"엔트라나 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:19,lunghezzaZ:23,nome:\"엔트라나 고급 외양간\",owner:\"worn\",owner_name:\"Kanlamari\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"엔트라나 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_entrana",
+   "image": "kubejs:textures/gui/house/deluxe_barn_entrana",
+   "image_description": "엔트라나 고급 외양간 (19×23칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:21,blueprint_name:\"플로럴 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:27,lunghezzaZ:25,nome:\"플로럴 고급 외양간\",owner:\"worn\",owner_name:\"SianaTheSavage\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"플로럴 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_floral",
+   "image": "kubejs:textures/gui/house/deluxe_barn_floral",
+   "image_description": "플로럴 고급 외양간 (27×25칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:14,blueprint_name:\"석공의 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:27,lunghezzaZ:23,nome:\"석공의 고급 외양간\",owner:\"worn\",owner_name:\"Kanlamari\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"석공의 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_mason",
+   "image": "kubejs:textures/gui/house/deluxe_barn_mason",
+   "image_description": "석공의 고급 외양간 (27×23칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"프리즈마린 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:31,nome:\"프리즈마린 고급 외양간\",owner:\"worn\",owner_name:\"AndieCherries\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"프리즈마린 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_prismarine",
+   "image": "kubejs:textures/gui/house/deluxe_barn_prismarine",
+   "image_description": "프리즈마린 고급 외양간 (25×31칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:9,blueprint_name:\"전원 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:26,lunghezzaZ:21,nome:\"전원 고급 외양간\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_rural",
+   "image": "kubejs:textures/gui/house/deluxe_barn_rural",
+   "image_description": "전원 고급 외양간 (26×21칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:19,blueprint_name:\"꽃놀이 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:27,lunghezzaZ:21,nome:\"꽃놀이 고급 외양간\",owner:\"worn\",owner_name:\"EeveeBeby\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"꽃놀이 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_sakura",
+   "image": "kubejs:textures/gui/house/deluxe_barn_sakura",
+   "image_description": "꽃놀이 고급 외양간 (27×21칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:14,blueprint_name:\"시베리아 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:21,lunghezzaZ:27,nome:\"시베리아 고급 외양간\",owner:\"worn\",owner_name:\"Chakyl\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"시베리아 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_siberian",
+   "image": "kubejs:textures/gui/house/deluxe_barn_siberian",
+   "image_description": "시베리아 고급 외양간 (21×27칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:17,blueprint_name:\"튜더 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:21,lunghezzaZ:24,nome:\"튜더 고급 외양간\",owner:\"worn\",owner_name:\"Kanlamari\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"튜더 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_tudor",
+   "image": "kubejs:textures/gui/house/deluxe_barn_tudor",
+   "image_description": "튜더 고급 외양간 (21×24칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:10,blueprint_name:\"무지개마을 고급 외양간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:20,lunghezzaZ:20,nome:\"무지개마을 고급 외양간\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"무지개마을 고급 외양간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_house_deluxe_barn_vibrantown",
+   "image": "kubejs:textures/gui/house/deluxe_barn_vibrantown",
+   "image_description": "무지개마을 고급 외양간 (20×20칸)"
+  }
+ ]
+}

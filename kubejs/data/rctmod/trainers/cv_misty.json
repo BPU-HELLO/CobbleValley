@@ -1,0 +1,54 @@
+{
+ "name": "관장 이슬",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.15
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 2
+ },
+ "bag": [
+  {
+   "item": "cobblemon:potion",
+   "quantity": 1
+  }
+ ],
+ "team": [
+  {
+   "species": "staryu",
+   "level": 18,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "tackle",
+    "watergun"
+   ]
+  },
+  {
+   "species": "starmie",
+   "level": 21,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "tackle",
+    "watergun",
+    "harden",
+    "bubblebeam"
+   ]
+  }
+ ]
+}

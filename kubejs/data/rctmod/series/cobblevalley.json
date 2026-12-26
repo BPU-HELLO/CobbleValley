@@ -1,0 +1,12 @@
+{
+ "title": {
+  "literal": "코블 밸리"
+ },
+ "description": {
+  "literal": "농장을 돌보며 여덟 관장을 만나요"
+ },
+ "difficulty": 3,
+ "initialLevelCap": 17,
+ "relativeLevelCap": 3,
+ "requiredSeries": []
+}

@@ -1,62 +1,128 @@
 {
  "bo_field": {
   "definition": "bo_field",
-  "x": -96,
-  "y": -32,
+  "x": -192,
+  "y": -64,
   "root": true
  },
  "bo_wood": {
   "definition": "bo_wood",
-  "x": -32,
-  "y": -32,
+  "x": -128,
+  "y": -64,
   "root": true
  },
  "bo_ore": {
   "definition": "bo_ore",
-  "x": 32,
-  "y": -32,
+  "x": -64,
+  "y": -64,
   "root": true
  },
  "bo_fish": {
   "definition": "bo_fish",
-  "x": 96,
-  "y": -32,
+  "x": 0,
+  "y": -64,
   "root": true
  },
  "bo_animal": {
   "definition": "bo_animal",
-  "x": -96,
-  "y": 32,
+  "x": 64,
+  "y": -64,
   "root": true
  },
  "bo_melee": {
   "definition": "bo_melee",
-  "x": -32,
-  "y": 32,
+  "x": 128,
+  "y": -64,
   "root": true
  },
  "bo_loot": {
   "definition": "bo_loot",
-  "x": 32,
-  "y": 32,
+  "x": 192,
+  "y": -64,
   "root": true
  },
  "bo_pokemon": {
   "definition": "bo_pokemon",
-  "x": 96,
-  "y": 32,
+  "x": -192,
+  "y": 0,
   "root": true
  },
  "bo_pond": {
   "definition": "bo_pond",
-  "x": -96,
-  "y": 96,
+  "x": -128,
+  "y": 0,
   "root": true
  },
  "bo_bull": {
   "definition": "bo_bull",
-  "x": -32,
-  "y": 96,
+  "x": -64,
+  "y": 0,
+  "root": true
+ },
+ "bo_pickle": {
+  "definition": "bo_pickle",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "bo_syrup": {
+  "definition": "bo_syrup",
+  "x": 64,
+  "y": 0,
+  "root": true
+ },
+ "bo_pat": {
+  "definition": "bo_pat",
+  "x": 128,
+  "y": 0,
+  "root": true
+ },
+ "bo_name": {
+  "definition": "bo_name",
+  "x": 192,
+  "y": 0,
+  "root": true
+ },
+ "bo_hopper": {
+  "definition": "bo_hopper",
+  "x": -192,
+  "y": 64,
+  "root": true
+ },
+ "bo_soil": {
+  "definition": "bo_soil",
+  "x": -128,
+  "y": 64,
+  "root": true
+ },
+ "bo_ranch": {
+  "definition": "bo_ranch",
+  "x": -64,
+  "y": 64,
+  "root": true
+ },
+ "bo_gems": {
+  "definition": "bo_gems",
+  "x": 0,
+  "y": 64,
+  "root": true
+ },
+ "bo_roe": {
+  "definition": "bo_roe",
+  "x": 64,
+  "y": 64,
+  "root": true
+ },
+ "bo_red": {
+  "definition": "bo_red",
+  "x": 128,
+  "y": 64,
+  "root": true
+ },
+ "bo_shinydex": {
+  "definition": "bo_shinydex",
+  "x": 192,
+  "y": 64,
   "root": true
  }
 }

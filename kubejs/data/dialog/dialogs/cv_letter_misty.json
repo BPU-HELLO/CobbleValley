@@ -1,0 +1,46 @@
+{
+ "id": "cv_letter_misty",
+ "title": "이슬",
+ "description": "도전장",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "이슬"
+   },
+   "text": [
+    {
+     "text": "안녕, @i! 물 타입 관장 이슬이야. 네 요리가 그렇게 맛있다며? 바다까지 소문이 다 났어!"
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_misty.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "이슬"
+   },
+   "text": [
+    {
+     "text": "맛있는 냄새에 반해서 온 건 아니야. 체육관을 지어 두면 내 물 포켓몬들이 시원하게 상대해 줄게!"
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_misty.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

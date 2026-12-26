@@ -1,0 +1,17 @@
+{
+ "level_limit": 6,
+ "experience_per_level": {
+  "type": "values",
+  "data": {
+   "values": [
+    20000,
+    30000,
+    40000,
+    50000,
+    60000,
+    70000
+   ]
+  }
+ },
+ "sources": []
+}

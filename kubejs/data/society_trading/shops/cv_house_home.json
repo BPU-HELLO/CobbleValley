@@ -1,0 +1,316 @@
+{
+ "shop_id": "cv_house_home",
+ "name": "집",
+ "appearance": {
+  "texture": "dialog:textures/portraits/cv_carpenter",
+  "display_type": "image"
+ },
+ "hidden_from_selector": true,
+ "hidden_from_auto_trader": true,
+ "trades": [
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:15,blueprint_name:\"기본 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:22,lunghezzaZ:22,nome:\"기본 농가\",owner:\"worn\",owner_name:\"EeveeBeby\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_basic",
+   "image": "kubejs:textures/gui/house/home_basic",
+   "image_description": "기본 농가 (22×22칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:19,blueprint_name:\"알프스 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:24,lunghezzaZ:18,nome:\"알프스 농가\",owner:\"worn\",owner_name:\"Krewella\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"알프스 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_alpine",
+   "image": "kubejs:textures/gui/house/home_alpine",
+   "image_description": "알프스 농가 (24×18칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"사막 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:27,lunghezzaZ:25,nome:\"사막 농가\",owner:\"worn\",owner_name:\"Saphichu\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"사막 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_arid",
+   "image": "kubejs:textures/gui/house/home_arid",
+   "image_description": "사막 농가 (27×25칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:16,blueprint_name:\"대나무 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:19,lunghezzaZ:26,nome:\"대나무 농가\",owner:\"worn\",owner_name:\"aviahime\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"대나무 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_bamboo",
+   "image": "kubejs:textures/gui/house/home_bamboo",
+   "image_description": "대나무 농가 (19×26칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:30,blueprint_name:\"바이에른 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:27,lunghezzaZ:29,nome:\"바이에른 농가\",owner:\"worn\",owner_name:\"Howester84\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"바이에른 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_bavarian",
+   "image": "kubejs:textures/gui/house/home_bavarian",
+   "image_description": "바이에른 농가 (27×29칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:26,blueprint_name:\"동굴 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:24,lunghezzaZ:23,nome:\"동굴 농가\",owner:\"worn\",owner_name:\"Malcureos\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"동굴 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_cavern",
+   "image": "kubejs:textures/gui/house/home_cavern",
+   "image_description": "동굴 농가 (24×23칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"벚꽃 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:21,lunghezzaZ:19,nome:\"벚꽃 농가\",owner:\"worn\",owner_name:\"Chakyl\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"벚꽃 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_cherry",
+   "image": "kubejs:textures/gui/house/home_cherry",
+   "image_description": "벚꽃 농가 (21×19칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:22,blueprint_name:\"엔트라나 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:28,lunghezzaZ:26,nome:\"엔트라나 농가\",owner:\"worn\",owner_name:\"Kanlamari\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"엔트라나 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_entrana",
+   "image": "kubejs:textures/gui/house/home_entrana",
+   "image_description": "엔트라나 농가 (28×26칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:26,blueprint_name:\"플로럴 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:25,nome:\"플로럴 농가\",owner:\"worn\",owner_name:\"SianaTheSavage\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"플로럴 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_floral",
+   "image": "kubejs:textures/gui/house/home_floral",
+   "image_description": "플로럴 농가 (25×25칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:20,blueprint_name:\"석공의 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:28,lunghezzaZ:24,nome:\"석공의 농가\",owner:\"worn\",owner_name:\"Kanlamari\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"석공의 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_mason",
+   "image": "kubejs:textures/gui/house/home_mason",
+   "image_description": "석공의 농가 (28×24칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:15,blueprint_name:\"프리즈마린 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:22,lunghezzaZ:20,nome:\"프리즈마린 농가\",owner:\"worn\",owner_name:\"AndieCherries\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"프리즈마린 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_prismarine",
+   "image": "kubejs:textures/gui/house/home_prismarine",
+   "image_description": "프리즈마린 농가 (22×20칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:21,blueprint_name:\"전원 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:21,lunghezzaZ:21,nome:\"전원 농가\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_rural",
+   "image": "kubejs:textures/gui/house/home_rural",
+   "image_description": "전원 농가 (21×21칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:23,blueprint_name:\"꽃놀이 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:21,lunghezzaZ:20,nome:\"꽃놀이 농가\",owner:\"worn\",owner_name:\"EeveeBeby\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"꽃놀이 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_sakura",
+   "image": "kubejs:textures/gui/house/home_sakura",
+   "image_description": "꽃놀이 농가 (21×20칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:8,blueprint_name:\"시베리아 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:17,lunghezzaZ:19,nome:\"시베리아 농가\",owner:\"worn\",owner_name:\"Chakyl\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"시베리아 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_siberian",
+   "image": "kubejs:textures/gui/house/home_siberian",
+   "image_description": "시베리아 농가 (17×19칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:16,blueprint_name:\"튜더 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:13,lunghezzaZ:20,nome:\"튜더 농가\",owner:\"worn\",owner_name:\"Chakyl\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"튜더 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_tudor",
+   "image": "kubejs:textures/gui/house/home_tudor",
+   "image_description": "튜더 농가 (13×20칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 6
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:16,blueprint_name:\"무지개마을 농가\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:15,lunghezzaZ:15,nome:\"무지개마을 농가\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"무지개마을 농가 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 24576,
+   "trade_id": "cv_house_home_vibrantown",
+   "image": "kubejs:textures/gui/house/home_vibrantown",
+   "image_description": "무지개마을 농가 (15×15칸)"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "kubejs:block/tower_desk",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "kubejs:block/tower_desk",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "kubejs:block/tower_desk",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "kubejs:block/tower_desk",
+   "y": 270
+  }
+ }
+}

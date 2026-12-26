@@ -1,0 +1,152 @@
+{
+ "ma_farming": {
+  "title": "농사 마스터리",
+  "description": "작물을 직접 수확하면 3% 확률로 가장 좋은 별이 붙은 작물 3개를 더 얻어요.\n책 상인 셀린이 \"땅의 품질\" 책을 팔아요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_ms_farming",
+     "lock_command": "kubejs stages remove @s cv_sk_ms_farming"
+    }
+   }
+  ]
+ },
+ "ma_husbandry": {
+  "title": "목축 마스터리",
+  "description": "동물을 직접 쓰다듬으면 1% 확률로 동물 과자를 얻어요.\n책 상인 셀린이 \"목장의 하루\" 책을 팔아요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:animal_cracker"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_ms_husbandry",
+     "lock_command": "kubejs stages remove @s cv_sk_ms_husbandry"
+    }
+   }
+  ]
+ },
+ "ma_mining": {
+  "title": "채광 마스터리",
+  "description": "해골 광산에서 바위를 캐면 1% 확률로 이리듐 원석이 더 나와요.\n책 상인 셀린이 \"보석 감정법\" 책을 팔아요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:raw_iridium"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_ms_mining",
+     "lock_command": "kubejs stages remove @s cv_sk_ms_mining"
+    }
+   }
+  ]
+ },
+ "ma_fishing": {
+  "title": "낚시 마스터리",
+  "description": "날씨와 상관없이 낚시하면 5% 확률로 귀한 물고기가 같이 나와요.\n책 상인 셀린이 \"어란 미식 수첩\" 책을 팔아요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "aquaculture:goldfish"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_ms_fishing",
+     "lock_command": "kubejs stages remove @s cv_sk_ms_fishing"
+    }
+   }
+  ]
+ },
+ "ma_adventuring": {
+  "title": "탐험 마스터리",
+  "description": "보물 상자를 처음 열면 10% 확률로 기계 강화 아이템을 얻어요.\n책 상인 셀린이 \"적과 흑\" 책을 팔아요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:recycled_core"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_ms_adventuring",
+     "lock_command": "kubejs stages remove @s cv_sk_ms_adventuring"
+    }
+   }
+  ]
+ },
+ "ma_pokemon": {
+  "title": "포켓몬 마스터리",
+  "description": "야생 이로치 포켓몬이 나올 확률이 두 배가 돼요.\n책 상인 셀린이 \"반짝이는 별 도감\" 책을 팔아요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nether_star"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_ms_pokemon",
+     "lock_command": "kubejs stages remove @s cv_sk_ms_pokemon"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "parent": "kubejs:block/merchant_home",
+ "textures": {
+  "side": "minecraft:block/polished_deepslate",
+  "particle": "#side",
+  "top": "kubejs:block/gym_stand_surge"
+ }
+}

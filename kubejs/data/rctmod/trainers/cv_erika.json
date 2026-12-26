@@ -1,0 +1,72 @@
+{
+ "name": "관장 민화",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.15
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 2
+ },
+ "bag": [
+  {
+   "item": "cobblemon:super_potion",
+   "quantity": 1
+  }
+ ],
+ "team": [
+  {
+   "species": "victreebel",
+   "level": 29,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "wrap",
+    "poisonpowder",
+    "sleeppowder",
+    "razorleaf"
+   ]
+  },
+  {
+   "species": "tangela",
+   "level": 24,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "bind",
+    "constrict"
+   ]
+  },
+  {
+   "species": "vileplume",
+   "level": 29,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "poisonpowder",
+    "megadrain",
+    "sleeppowder",
+    "petaldance"
+   ]
+  }
+ ]
+}

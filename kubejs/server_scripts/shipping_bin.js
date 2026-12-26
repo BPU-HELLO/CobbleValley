@@ -17,7 +17,7 @@ const SB_SKILL = {
   fish: [['cv_sk_fish_seller', 1.25], ['cv_sk_fish_tycoon', 1.5]],
   animal: [['cv_sk_animal_seller', 1.25]],
 }
-const SB_BOOK = { fish: 'cv_sk_book_fish', explore: 'cv_sk_book_loot' } // 책은 스킬에 곱해져요
+const SB_BOOK = { fish: 'cv_sk_book_fish', explore: 'cv_sk_book_loot', gem: 'cv_sk_book_gems' } // 책은 스킬에 곱해져요
 // 5장 "제철 보너스 받기" / "한 번에 5000 스퍼" 퀘스트 번호 (qgen/gen.js 의 money:7, money:8)
 const SB_Q_SEASON = '752B84FA2944CAE4', SB_Q_BIG = '5F5CB5D5D1B7AF2A'
 const SB_BIG = 5000
@@ -60,6 +60,14 @@ function sbSkillMult(stages, cat) {
   if (SB_BOOK[cat] && stages.indexOf(SB_BOOK[cat]) >= 0) best *= 1.25
   return best
 }
+// 물건 하나하나를 보는 책: 절임, 어란, 작물의 별
+function sbBookMult(stages, id, q) {
+  let has = (k) => stages.indexOf('cv_sk_book_' + k) >= 0, m = 1
+  if (/^kubejs:.*_preserves$/.test(id) && has('pickle')) m *= 2
+  if (/_roe$/.test(id) && has('roe')) m *= 1.5
+  if (q && global.SHIP.catOf[id] == 'crop' && has('soil')) m *= (global.SHIP.quality[q] * 2 - 1) / global.SHIP.quality[q]
+  return m
+}
 function sbNotify(pl, sold, earned) {
   // 알림 칸이 좁아서 두 줄로: "출하함 · N개 판매" / "+돈 스퍼"
   let text = Text.of([Text.of(`출하함 · ${sold}개 판매`).color(0xffd27a), '\n', Text.of(`+${earned} 스퍼`).color(0xffffff)])
@@ -89,7 +97,7 @@ function sbSell(event) {
     let bonus = season && s && s.indexOf(season) >= 0
     if (bonus) inSeason = true
     let q = sbQuality(st)
-    let v = p * (q ? cfg.quality[q] : 1) * (bonus ? 1 + cfg.bonus : 1) * sbSkillMult(os.list, cfg.catOf[id])
+    let v = p * (q ? cfg.quality[q] : 1) * (bonus ? 1 + cfg.bonus : 1) * sbSkillMult(os.list, cfg.catOf[id]) * sbBookMult(os.list, id, q)
     total += v * st.count
     sold += st.count
     inv.setStackInSlot(i, Item.empty)

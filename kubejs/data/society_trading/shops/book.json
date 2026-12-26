@@ -130,6 +130,150 @@
   {
    "request": {
     "id": "numismatics:sun",
+    "count": 20
+   },
+   "offer": {
+    "id": "kubejs:book_pickle",
+    "count": 1
+   },
+   "numismatics_cost": 81920,
+   "trade_id": "cv_book_book_pickle"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 12
+   },
+   "offer": {
+    "id": "kubejs:book_syrup",
+    "count": 1
+   },
+   "numismatics_cost": 49152,
+   "trade_id": "cv_book_book_syrup"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 8
+   },
+   "offer": {
+    "id": "kubejs:book_pat",
+    "count": 1
+   },
+   "numismatics_cost": 32768,
+   "trade_id": "cv_book_book_pat"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 4
+   },
+   "offer": {
+    "id": "kubejs:book_name",
+    "count": 1
+   },
+   "numismatics_cost": 16384,
+   "trade_id": "cv_book_book_name"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 4
+   },
+   "offer": {
+    "id": "kubejs:book_hopper",
+    "count": 1
+   },
+   "numismatics_cost": 16384,
+   "trade_id": "cv_book_book_hopper"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 24
+   },
+   "offer": {
+    "id": "kubejs:book_soil",
+    "count": 1
+   },
+   "numismatics_cost": 98304,
+   "trade_id": "cv_book_book_soil",
+   "stage_required": "cv_sk_ms_farming",
+   "unlock_description": "농사 마스터리를 찍으면 살 수 있어요"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 24
+   },
+   "offer": {
+    "id": "kubejs:book_ranch",
+    "count": 1
+   },
+   "numismatics_cost": 98304,
+   "trade_id": "cv_book_book_ranch",
+   "stage_required": "cv_sk_ms_husbandry",
+   "unlock_description": "목축 마스터리를 찍으면 살 수 있어요"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 24
+   },
+   "offer": {
+    "id": "kubejs:book_gems",
+    "count": 1
+   },
+   "numismatics_cost": 98304,
+   "trade_id": "cv_book_book_gems",
+   "stage_required": "cv_sk_ms_mining",
+   "unlock_description": "채광 마스터리를 찍으면 살 수 있어요"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 24
+   },
+   "offer": {
+    "id": "kubejs:book_roe",
+    "count": 1
+   },
+   "numismatics_cost": 98304,
+   "trade_id": "cv_book_book_roe",
+   "stage_required": "cv_sk_ms_fishing",
+   "unlock_description": "낚시 마스터리를 찍으면 살 수 있어요"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 24
+   },
+   "offer": {
+    "id": "kubejs:book_red",
+    "count": 1
+   },
+   "numismatics_cost": 98304,
+   "trade_id": "cv_book_book_red",
+   "stage_required": "cv_sk_ms_adventuring",
+   "unlock_description": "탐험 마스터리를 찍으면 살 수 있어요"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 24
+   },
+   "offer": {
+    "id": "kubejs:book_shinydex",
+    "count": 1
+   },
+   "numismatics_cost": 98304,
+   "trade_id": "cv_book_book_shinydex",
+   "stage_required": "cv_sk_ms_pokemon",
+   "unlock_description": "포켓몬 마스터리를 찍으면 살 수 있어요"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
     "count": 2
    },
    "offer": {

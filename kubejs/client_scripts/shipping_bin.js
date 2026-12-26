@@ -15,7 +15,7 @@ function sbComma(v) {
 }
 ItemEvents.modifyTooltips((event) => {
   event.modify(Object.keys(global.SHIP.prices), (t) => t.dynamic('cv_ship_price'))
-  for (let k of ['pokemon', 'seed', 'general', 'book']) {
+  for (let k of ['pokemon', 'seed', 'general', 'book', 'carpenter']) {
     event.add(`kubejs:merchant_ticket_${k}`, Text.green('우클릭하면 마을에 상인을 초대할 수 있어요.'))
     event.add(`kubejs:merchant_home_${k}`, [Text.gray('놓으면 상인이 찾아와요. 위로 두 칸이 비어 있어야 해요.'), Text.gray('캐면 상인이 떠나고 다시 가져갈 수 있어요.')])
   }
@@ -38,4 +38,15 @@ ItemEvents.dynamicTooltips('cv_ship_price', (event) => {
   let sub = [Text.aqua(`분류: ${cfg.catNames[cfg.catOf[id]]}`)]
   if (s) sub.push(Text.green(`  제철 ${s.map((x) => SB_KO[x]).join('·')} +${Math.round(cfg.bonus * 100)}%`))
   event.add(Text.of(sub))
+})
+// 동전을 여러 개 겹치면 합친 값도 보여 주기
+const SB_COIN = { 'numismatics:spur': 1, 'numismatics:bevel': 8, 'numismatics:sprocket': 16, 'numismatics:cog': 64, 'numismatics:crown': 512, 'numismatics:sun': 4096, 'numismatics:neptunium_coin': 32768, 'numismatics:ancient_coin': 262144, 'numismatics:prismatic_coin': 16777216 }
+ItemEvents.modifyTooltips((event) => {
+  event.modify(Object.keys(SB_COIN), (t) => t.dynamic('cv_coin_sum'))
+  let up = { spur: '코그 1개가', bevel: '크라운 1개가', sprocket: '크라운 2개가', cog: '썬 1개가', crown: '넵튜늄 동전 1개가', sun: '고대 동전 1개가', neptunium_coin: '고대 동전 8개가' }
+  for (let k in up) event.add('numismatics:' + k, Text.gray(`64개를 들고 우클릭하면 ${up[k]} 돼요.`))
+})
+ItemEvents.dynamicTooltips('cv_coin_sum', (event) => {
+  let n = event.item.count, one = SB_COIN[String(event.item.id)]
+  if (one && n > 1) event.add(Text.of([Text.gold(`합계: ${sbComma(one * n)} 스퍼`), Text.gray(` (${sbComma(one)} x ${n}개)`)]))
 })

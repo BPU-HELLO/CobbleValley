@@ -259,6 +259,52 @@
 	"task.79CAB6AFCDD2395A.title": "넓은 괭이로 땅 갈기"
 	"quest.7EFABEF23198EF95.title": "손 안 대는 목장"
 	"quest.7EFABEF23198EF95.quest_desc": ["이제 목장이 알아서 돌아가요!"]
+	"chapter.4B7AC07FD120F64B.title": "14장. 체육관"
+	"quest.5A3A843CCD84914B.title": "웅의 도전장"
+	"quest.5A3A843CCD84914B.quest_desc": ["2장을 절반 하면 도전장이 와요. 우클릭해서 읽으면 체육관 도면을 받아요."]
+	"quest.6D4B13919A5F6013.title": "회색배지"
+	"quest.6D4B13919A5F6013.quest_desc": ["바위 타입 관장 웅! 가장 센 포켓몬은 레벨 14예요.", "이기면 포켓몬을 레벨 24까지 키울 수 있어요."]
+	"task.6AE7925A76ABF06E.title": "웅 관장 이기기"
+	"quest.0663F540CB165E49.title": "이슬의 도전장"
+	"quest.0663F540CB165E49.quest_desc": ["3장을 절반 하면 도전장이 와요. 우클릭해서 읽으면 체육관 도면을 받아요."]
+	"quest.7A0564F08778E235.title": "블루배지"
+	"quest.7A0564F08778E235.quest_desc": ["물 타입 관장 이슬! 가장 센 포켓몬은 레벨 21이에요.", "이기면 포켓몬을 레벨 27까지 키울 수 있어요."]
+	"task.783D3E2CB06B99F8.title": "이슬 관장 이기기"
+	"quest.288C6EA858C9FD70.title": "마티스의 도전장"
+	"quest.288C6EA858C9FD70.quest_desc": ["6장을 절반 하면 도전장이 와요. 우클릭해서 읽으면 체육관 도면을 받아요."]
+	"quest.557C330F20887AF7.title": "오렌지배지"
+	"quest.557C330F20887AF7.quest_desc": ["전기 타입 관장 마티스! 가장 센 포켓몬은 레벨 24예요.", "이기면 포켓몬을 레벨 32까지 키울 수 있어요."]
+	"task.36A5756D56915A59.title": "마티스 관장 이기기"
+	"quest.1A55956E1ADD0989.title": "민화의 도전장"
+	"quest.1A55956E1ADD0989.quest_desc": ["7장을 절반 하면 도전장이 와요. 우클릭해서 읽으면 체육관 도면을 받아요."]
+	"quest.50CC6F9497479A88.title": "무지개배지"
+	"quest.50CC6F9497479A88.quest_desc": ["풀 타입 관장 민화! 가장 센 포켓몬은 레벨 29예요.", "이기면 포켓몬을 레벨 46까지 키울 수 있어요."]
+	"task.2D6158B9EA77E851.title": "민화 관장 이기기"
+	"quest.3CBD572A553D9072.title": "독수의 도전장"
+	"quest.3CBD572A553D9072.quest_desc": ["8장을 절반 하면 도전장이 와요. 우클릭해서 읽으면 체육관 도면을 받아요."]
+	"quest.7E4605E7E05EFB58.title": "핑크배지"
+	"quest.7E4605E7E05EFB58.quest_desc": ["독 타입 관장 독수! 가장 센 포켓몬은 레벨 43이에요.", "이기면 포켓몬을 레벨 46까지 키울 수 있어요."]
+	"task.18C13B86D7DC5274.title": "독수 관장 이기기"
+	"quest.21024FFC0056F7A9.title": "초련의 도전장"
+	"quest.21024FFC0056F7A9.quest_desc": ["10장을 절반 하면 도전장이 와요. 우클릭해서 읽으면 체육관 도면을 받아요."]
+	"quest.36E927501BDCB30C.title": "골드배지"
+	"quest.36E927501BDCB30C.quest_desc": ["에스퍼 타입 관장 초련! 가장 센 포켓몬은 레벨 43이에요.", "이기면 포켓몬을 레벨 50까지 키울 수 있어요."]
+	"task.4A6413900201488B.title": "초련 관장 이기기"
+	"quest.02A8F8ABFDD7D452.title": "강연의 도전장"
+	"quest.02A8F8ABFDD7D452.quest_desc": ["12장을 절반 하면 도전장이 와요. 우클릭해서 읽으면 체육관 도면을 받아요."]
+	"quest.3BB7CA7FDB4303D1.title": "진홍색배지"
+	"quest.3BB7CA7FDB4303D1.quest_desc": ["불꽃 타입 관장 강연! 가장 센 포켓몬은 레벨 47이에요.", "이기면 포켓몬을 레벨 53까지 키울 수 있어요."]
+	"task.3EDE9CA334AE1A73.title": "강연 관장 이기기"
+	"quest.76CE47E439EC4E83.title": "비주기의 도전장"
+	"quest.76CE47E439EC4E83.quest_desc": ["13장을 절반 하면 도전장이 와요. 우클릭해서 읽으면 체육관 도면을 받아요."]
+	"quest.2584D6E3E9E65EC0.title": "그린배지"
+	"quest.2584D6E3E9E65EC0.quest_desc": ["땅 타입 관장 비주기! 가장 센 포켓몬은 레벨 50이에요.", "이기면 포켓몬을 레벨 69까지 키울 수 있어요."]
+	"task.2C468826DA5C6A40.title": "비주기 관장 이기기"
+	"quest.351A8EE51107AB06.title": "챔피언의 도전장"
+	"quest.351A8EE51107AB06.quest_desc": ["여덟 배지를 모두 모았어요! 도전장을 우클릭하면 챔피언의 단을 받아요."]
+	"quest.470038D36D538D36.title": "밸리 챔피언"
+	"quest.470038D36D538D36.quest_desc": ["챔피언 난천! 가장 센 포켓몬은 레벨 66이에요.", "가장 강한 여섯 마리를 데려가세요. 하루에 한 번 다시 겨룰 수 있어요."]
+	"task.556977F166539B59.title": "챔피언 이기기"
 	"chapter.137EB00F4C8CD0C8.title": "식료품 저장실"
 	"quest.028642395C392723.title": "봄 작물 꾸러미"
 	"quest.167DFD25E2EA6D8D.title": "여름 작물 꾸러미"

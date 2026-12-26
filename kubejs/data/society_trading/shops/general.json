@@ -9,6 +9,18 @@
  "trades": [
   {
    "request": {
+    "id": "numismatics:sun",
+    "count": 1
+   },
+   "offer": {
+    "id": "kubejs:prize_ticket",
+    "count": 1
+   },
+   "numismatics_cost": 4096,
+   "trade_id": "cv_general_prize_ticket"
+  },
+  {
+   "request": {
     "id": "numismatics:cog",
     "count": 3
    },
@@ -258,6 +270,18 @@
    },
    "numismatics_cost": 512,
    "trade_id": "cv_general_merchant_ticket_book"
+  },
+  {
+   "request": {
+    "id": "numismatics:crown",
+    "count": 1
+   },
+   "offer": {
+    "id": "kubejs:merchant_ticket_carpenter",
+    "count": 1
+   },
+   "numismatics_cost": 512,
+   "trade_id": "cv_general_merchant_ticket_carpenter"
   },
   {
    "request": {

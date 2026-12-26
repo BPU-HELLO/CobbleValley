@@ -1,0 +1,316 @@
+{
+ "shop_id": "cv_house_large_shed",
+ "name": "큰 헛간",
+ "appearance": {
+  "texture": "dialog:textures/portraits/cv_carpenter",
+  "display_type": "image"
+ },
+ "hidden_from_selector": true,
+ "hidden_from_auto_trader": true,
+ "trades": [
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:11,blueprint_name:\"기본 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:22,lunghezzaZ:20,nome:\"기본 큰 헛간\",owner:\"worn\",owner_name:\"EeveeBeby & Chakyl\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_basic",
+   "image": "kubejs:textures/gui/house/large_shed_basic",
+   "image_description": "기본 큰 헛간 (22×20칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:11,blueprint_name:\"알프스 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:22,lunghezzaZ:23,nome:\"알프스 큰 헛간\",owner:\"worn\",owner_name:\"Krewella\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"알프스 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_alpine",
+   "image": "kubejs:textures/gui/house/large_shed_alpine",
+   "image_description": "알프스 큰 헛간 (22×23칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:23,blueprint_name:\"사막 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:29,lunghezzaZ:17,nome:\"사막 큰 헛간\",owner:\"worn\",owner_name:\"Saphichu\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"사막 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_arid",
+   "image": "kubejs:textures/gui/house/large_shed_arid",
+   "image_description": "사막 큰 헛간 (29×17칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:12,blueprint_name:\"대나무 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:23,lunghezzaZ:27,nome:\"대나무 큰 헛간\",owner:\"worn\",owner_name:\"aviahime\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"대나무 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_bamboo",
+   "image": "kubejs:textures/gui/house/large_shed_bamboo",
+   "image_description": "대나무 큰 헛간 (23×27칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:17,blueprint_name:\"바이에른 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:29,nome:\"바이에른 큰 헛간\",owner:\"worn\",owner_name:\"Howester84\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"바이에른 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_bavarian",
+   "image": "kubejs:textures/gui/house/large_shed_bavarian",
+   "image_description": "바이에른 큰 헛간 (25×29칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:11,blueprint_name:\"동굴 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:24,nome:\"동굴 큰 헛간\",owner:\"worn\",owner_name:\"Malcureos\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"동굴 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_cavern",
+   "image": "kubejs:textures/gui/house/large_shed_cavern",
+   "image_description": "동굴 큰 헛간 (25×24칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:12,blueprint_name:\"벚꽃 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:20,lunghezzaZ:20,nome:\"벚꽃 큰 헛간\",owner:\"worn\",owner_name:\"Chakyl\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"벚꽃 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_cherry",
+   "image": "kubejs:textures/gui/house/large_shed_cherry",
+   "image_description": "벚꽃 큰 헛간 (20×20칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:19,blueprint_name:\"엔트라나 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:28,lunghezzaZ:22,nome:\"엔트라나 큰 헛간\",owner:\"worn\",owner_name:\"Kanlamari\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"엔트라나 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_entrana",
+   "image": "kubejs:textures/gui/house/large_shed_entrana",
+   "image_description": "엔트라나 큰 헛간 (28×22칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:22,blueprint_name:\"플로럴 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:25,nome:\"플로럴 큰 헛간\",owner:\"worn\",owner_name:\"SianaTheSavage\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"플로럴 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_floral",
+   "image": "kubejs:textures/gui/house/large_shed_floral",
+   "image_description": "플로럴 큰 헛간 (25×25칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:18,blueprint_name:\"석공의 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:21,lunghezzaZ:26,nome:\"석공의 큰 헛간\",owner:\"worn\",owner_name:\"Kanlamari\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"석공의 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_mason",
+   "image": "kubejs:textures/gui/house/large_shed_mason",
+   "image_description": "석공의 큰 헛간 (21×26칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:11,blueprint_name:\"프리즈마린 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:22,lunghezzaZ:24,nome:\"프리즈마린 큰 헛간\",owner:\"worn\",owner_name:\"AndieCherries\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"프리즈마린 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_prismarine",
+   "image": "kubejs:textures/gui/house/large_shed_prismarine",
+   "image_description": "프리즈마린 큰 헛간 (22×24칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:22,blueprint_name:\"전원 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:23,nome:\"전원 큰 헛간\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_rural",
+   "image": "kubejs:textures/gui/house/large_shed_rural",
+   "image_description": "전원 큰 헛간 (25×23칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:24,blueprint_name:\"꽃놀이 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:27,lunghezzaZ:26,nome:\"꽃놀이 큰 헛간\",owner:\"worn\",owner_name:\"EeveeBeby\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"꽃놀이 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_sakura",
+   "image": "kubejs:textures/gui/house/large_shed_sakura",
+   "image_description": "꽃놀이 큰 헛간 (27×26칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:14,blueprint_name:\"시베리아 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:22,lunghezzaZ:21,nome:\"시베리아 큰 헛간\",owner:\"worn\",owner_name:\"Chakyl\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"시베리아 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_siberian",
+   "image": "kubejs:textures/gui/house/large_shed_siberian",
+   "image_description": "시베리아 큰 헛간 (22×21칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:21,blueprint_name:\"튜더 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:24,lunghezzaZ:27,nome:\"튜더 큰 헛간\",owner:\"worn\",owner_name:\"Kanlamari\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"튜더 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_tudor",
+   "image": "kubejs:textures/gui/house/large_shed_tudor",
+   "image_description": "튜더 큰 헛간 (24×27칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:10,blueprint_name:\"무지개마을 큰 헛간\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:15,lunghezzaZ:15,nome:\"무지개마을 큰 헛간\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"무지개마을 큰 헛간 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_large_shed_vibrantown",
+   "image": "kubejs:textures/gui/house/large_shed_vibrantown",
+   "image_description": "무지개마을 큰 헛간 (15×15칸)"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "unlocked_by_default": false,
+ "title": "마스터리",
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:nether_star"
+  }
+ },
+ "background": "minecraft:textures/block/amethyst_block.png",
+ "spent_points_limit": 6
+}

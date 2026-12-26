@@ -291,7 +291,7 @@ preserve = true
 
 [[files]]
 file = "config/craftpresence.json"
-hash = "4e639c610cd45216ab63964ac335b1347661ac2adc78f46f87685b4e1f0d8e01"
+hash = "64acf7aaf51a0d46f2a584002ea131575f536a6453e5b14e33bd0d870bcd3466"
 preserve = true
 
 [[files]]
@@ -10171,8 +10171,7 @@ preserve = true
 
 [[files]]
 file = "config/everycomp-entries.toml"
-hash = "ea2a96e6f4224f7eb119f9ae52b13edf158005333e3f7c80ae3b719868961c2b"
-preserve = true
+hash = "3b55572cb28318a75dd80790178298c2052672f3a575cedb5a643f8ed6face4f"
 
 [[files]]
 file = "config/everycomp-hazardous.toml"
@@ -10201,8 +10200,7 @@ preserve = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "8128fd5916355d200cb55a70ad98543cec209f3eca06d82ec99f032679ab110a"
-preserve = true
+hash = "859219e7745d73fb52b892d93591a3f36e0ddfa856045890a73dcd4f9bb5c953"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -10631,6 +10629,10 @@ hash = "8097172e4b276991fcff784d2e704ac637e39ae8b9cf6c163ced8d95cde40cce"
 preserve = true
 
 [[files]]
+file = "config/ftbquests/quests/chapters/gym.snbt"
+hash = "4b95f5765a1d36eb8cfff92f63a9d3a1b13db87de54ae5b1e236b703829bd964"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
 hash = "56118c3ea8643df9c3829cb084050fc33037e0ced958eb1397f05e2150746990"
 preserve = true
@@ -10677,8 +10679,7 @@ preserve = true
 
 [[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
-hash = "65abbc5946cd473926e6a6115a1435e8e678366d91f66de1e543d5bba1b662c6"
-preserve = true
+hash = "3506abd783454e4c794014fd39e2736bc286d81255fd30f1d8aced04cb21b926"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/vault.snbt"
@@ -10702,13 +10703,11 @@ preserve = true
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "df9d00ad95a25eda8e2a3e0513b67dbed6f5f073bc841ed5e534b83c683f781c"
-preserve = true
+hash = "116652458c9697f577e319875029ed137daf133927887ccaf90b205709f82f0c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ko_kr.snbt"
-hash = "df9d00ad95a25eda8e2a3e0513b67dbed6f5f073bc841ed5e534b83c683f781c"
-preserve = true
+hash = "116652458c9697f577e319875029ed137daf133927887ccaf90b205709f82f0c"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/cooking.snbt"
@@ -10822,8 +10821,7 @@ preserve = true
 
 [[files]]
 file = "config/invmove/unrecognized.json"
-hash = "48dda9dcb55eb150e8c939eed31aeccc8dbf145d66532b986ffacc11c7c49654"
-preserve = true
+hash = "986f7ed16a9bdfe82a78d277aeb5e54f09a9cbe6f72d2e0918005fd793a79bf3"
 
 [[files]]
 file = "config/invmove/vanilla.json"
@@ -10912,8 +10910,7 @@ preserve = true
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "afc9149d0e680410063420ed8b1e374239bcf44f89bad61c2299e059338feab4"
-preserve = true
+hash = "1ae58aed5527ad76f2c13ca19d58ddfa7f4b9e0d221aaefd027b3fe4476463f8"
 
 [[files]]
 file = "config/jei/jei-client.ini"
@@ -11206,6 +11203,26 @@ hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
 preserve = true
 
 [[files]]
+file = "config/portable_blueprints-client.toml"
+hash = "bb5e22a17f450eb4bcd11835617a8f7ac9aa14fd0c445a6581209b9482d6b768"
+
+[[files]]
+file = "config/portable_blueprints-server.toml"
+hash = "a6081f04b186efadf9df41cd133f1e167bb50ba98d6c18328c3f4257ac7e657c"
+
+[[files]]
+file = "config/portable_blueprints/custom_block_propriety_handle/mirror_settings.json"
+hash = "dadcb1958c24a9c7bb0bd7388fd072e72c344e412ae30210e2bcbcde12c15b1d"
+
+[[files]]
+file = "config/portable_blueprints/custom_block_propriety_handle/rotation_settings.json"
+hash = "e339dc5a3cae4b8fbf3f49285dca839095ede9188601cf8b448137030ef4175c"
+
+[[files]]
+file = "config/portable_blueprints/world_injection_worn_blueprints/settings.json"
+hash = "211c5bbecc7521006b9a5e1cb21a44d6db790ce5706aca366a6a66d0b3cc3648"
+
+[[files]]
 file = "config/presencefootsteps/updater.json"
 hash = "1e7c61df09c105e1eeca8cf3dcbdfeb976700e9904bcb3983fc7791adb7fad2e"
 preserve = true
@@ -11249,6 +11266,14 @@ preserve = true
 file = "config/railways-server.toml"
 hash = "ffa9360afd80c2952b87b6892d6f782a3e9e82dbba98613a728d4fc4ecd647c1"
 preserve = true
+
+[[files]]
+file = "config/rctmod-client.toml"
+hash = "fea22def4a675a7bda428aeced4e5724aa4080fec6b01f2432afa4d18fbb13a2"
+
+[[files]]
+file = "config/rctmod-server.toml"
+hash = "988d3f0567697ccc116766875276129368f58ca5c700f5f3db63e685bca32eee"
 
 [[files]]
 file = "config/rehooked-client.toml"
@@ -11399,6 +11424,10 @@ preserve = true
 file = "config/sophisticatedstorage-server.toml"
 hash = "6b72c8691e6fd50ea12fa9ba3e9c5828bb0d3f716f2039ce7b651602c5a51acf"
 preserve = true
+
+[[files]]
+file = "config/spa_packs.json"
+hash = "1c1e3a6714ccf0712babb41dda9f1adb4b6438ffda13c92045d8f43ee9c16477"
 
 [[files]]
 file = "config/species-client.toml"
@@ -11686,6 +11715,10 @@ file = "kubejs/assets/cluttered/lang/ko_kr.json"
 hash = "635e5fe4844e1517e685cfd1f437429fb87c68a9708dbb571925eabef6055247"
 
 [[files]]
+file = "kubejs/assets/cobblefurnies/lang/ko_kr.json"
+hash = "c52516f0200685f678a6320f9b8ad4a39862a2aa924baeac25bdd5bfd0d9bbfa"
+
+[[files]]
 file = "kubejs/assets/cobblemon/lang/ko_kr.json"
 hash = "9b8326523c66795babfeaf5606e8ce73f5fe3888e7abac5359ac6ea5ee02b140"
 
@@ -11754,12 +11787,92 @@ file = "kubejs/assets/cvko/lang/ko_kr.json"
 hash = "4549846b0ab336657cbfb4ee0f6f0768f824300a071c0efa69f1eac6119385d5"
 
 [[files]]
+file = "kubejs/assets/cvlook/optifine/cem/leader.properties"
+hash = "9418fe94459a522a6ecdd890c0207054b26bc7d06b489c499f07107e1a97b57d"
+
+[[files]]
+file = "kubejs/assets/cvlook/optifine/cem/leader10.jem"
+hash = "5991082dc161b42d3caf2a7b3c02bf616077edb94b314ee55715e1674c7b65d7"
+
+[[files]]
+file = "kubejs/assets/cvlook/optifine/cem/leader2.jem"
+hash = "1a90875f4510078d11e67c32c10b0fa48610d90226435ada3c1cce6c1ce03350"
+
+[[files]]
+file = "kubejs/assets/cvlook/optifine/cem/leader3.jem"
+hash = "ec3cab3a1254d4de94ff168ecbadf69bcb4fb8818e8c5d075e81204510ec4a81"
+
+[[files]]
+file = "kubejs/assets/cvlook/optifine/cem/leader4.jem"
+hash = "ab9488b5ea678a6c67aded26c980874130c2b09c69535ce53da1e02a966abef6"
+
+[[files]]
+file = "kubejs/assets/cvlook/optifine/cem/leader5.jem"
+hash = "9655d86afe6bd6d60d6d8ba2854aa9922b7929cdbbf8353b693fac73c082675a"
+
+[[files]]
+file = "kubejs/assets/cvlook/optifine/cem/leader6.jem"
+hash = "c731e86cae30cb45856866542ecf8943b9b859625c07a3bdb78ba294297eb6fc"
+
+[[files]]
+file = "kubejs/assets/cvlook/optifine/cem/leader7.jem"
+hash = "ee4dccd9040d053346a2dc341e8470e24f81ff19f067fa409956d69ce2950fb3"
+
+[[files]]
+file = "kubejs/assets/cvlook/optifine/cem/leader8.jem"
+hash = "f8f4b3fb4fec97310bdbe16822304628b50d0a0967087f0c40cca2713a123631"
+
+[[files]]
+file = "kubejs/assets/cvlook/optifine/cem/leader9.jem"
+hash = "d19c758b49bccc2285d03ce7542fc15f8a5531cb076beba3de86d52efa9a73f9"
+
+[[files]]
 file = "kubejs/assets/dialog/textures/portraits/cv_book.png"
 hash = "49e8f30765d5a2eb51ae0f564eeb3a940bbbc2bf57d3276cbfad29b19cf9907d"
 
 [[files]]
+file = "kubejs/assets/dialog/textures/portraits/cv_carpenter.png"
+hash = "ea673f55230801204fbaaa9d6037fe2675bdcb5ab9ee01804ad1ac9ed92f0705"
+
+[[files]]
 file = "kubejs/assets/dialog/textures/portraits/cv_general.png"
 hash = "fdcda0f5f49a1526069dcad9975372e7c4c7aa91ae18659c3c264ee8f55a443e"
+
+[[files]]
+file = "kubejs/assets/dialog/textures/portraits/cv_gym_blaine.png"
+hash = "04bf0d90df984f57f87715de4649a3049a57c0f1aaaaab7a9b8176f9a3058567"
+
+[[files]]
+file = "kubejs/assets/dialog/textures/portraits/cv_gym_brock.png"
+hash = "f9606135e2423f95091aff2b9559dfcffcfc2e4e16b12640fde26862590010b8"
+
+[[files]]
+file = "kubejs/assets/dialog/textures/portraits/cv_gym_cynthia.png"
+hash = "329710477fadef4c30c816cd446046d6cc9351b890095f28928e38c08160c58c"
+
+[[files]]
+file = "kubejs/assets/dialog/textures/portraits/cv_gym_erika.png"
+hash = "58ce696fa7d79943df34e48702144f1366fd6fc15d2d57908aff939a2f27673d"
+
+[[files]]
+file = "kubejs/assets/dialog/textures/portraits/cv_gym_giovanni.png"
+hash = "ccdcfcff7023c97624ae3af8c0c51d90215a02e638245f3a8e3f159144fd059e"
+
+[[files]]
+file = "kubejs/assets/dialog/textures/portraits/cv_gym_koga.png"
+hash = "91f9658c4acc2399749723909bfc7449b3672468c18162ac650f4f74c09a86d4"
+
+[[files]]
+file = "kubejs/assets/dialog/textures/portraits/cv_gym_misty.png"
+hash = "e7004fc658d062a434c4428869d52647d6d2f9191ceee463fdcc66120258972b"
+
+[[files]]
+file = "kubejs/assets/dialog/textures/portraits/cv_gym_sabrina.png"
+hash = "34af5c7fb92156b1ebe5a3021f5e2a487f89e7705d406a23ed36f003c2b54dd1"
+
+[[files]]
+file = "kubejs/assets/dialog/textures/portraits/cv_gym_surge.png"
+hash = "3f385aa61ba22ecd5ad217c27c9d510ef8812cdaebf6c334c26ebd3343206944"
 
 [[files]]
 file = "kubejs/assets/dialog/textures/portraits/cv_pokemon.png"
@@ -11774,6 +11887,10 @@ file = "kubejs/assets/easy_npc/textures/entity/humanoid/farmer_01.png"
 hash = "073f706b797292a580c1ff517d7eb6664d75654b7fdb4e4cd12224aa56915081"
 
 [[files]]
+file = "kubejs/assets/easy_npc/textures/entity/humanoid/jayjasonbo.png"
+hash = "1502209c2e032140ad5f95247b56fd9039c5c9a47788f6880905673d1cfd8b85"
+
+[[files]]
 file = "kubejs/assets/easy_npc/textures/entity/humanoid/knight_01.png"
 hash = "8e24087881b1fb207b9402ef07541bb7c00deec2776b3e815f2b709fc548ac31"
 
@@ -11784,6 +11901,10 @@ hash = "c220b385ac2105a56d43a9fb520a8e662744748d7bb7d5330bc6123a7534d650"
 [[files]]
 file = "kubejs/assets/easy_npc/textures/entity/humanoid/professor_01.png"
 hash = "67313a89d0fc76805a87fad6b3507c8e3a7494fb275a36abdab60c478066018c"
+
+[[files]]
+file = "kubejs/assets/easy_npc/textures/entity/humanoid/security_01.png"
+hash = "4cdb335f5162ba6dad3863ad01a0c578e39d7d071ab04158ed1529f38b7ca05a"
 
 [[files]]
 file = "kubejs/assets/easy_npc/textures/entity/humanoid_slim/mage_01.png"
@@ -11870,6 +11991,46 @@ file = "kubejs/assets/kubejs/blockstates/fish_smoker.json"
 hash = "8cb29b81eeb71263e546ffacb7143375c1a4adb2cc5322118dd70ec6269c50cb"
 
 [[files]]
+file = "kubejs/assets/kubejs/blockstates/gym_stand_blaine.json"
+hash = "2aaf388144241db5de2a2f8c1d05dd9a1798b4d5b6f7456210ba06e8d9a6f604"
+
+[[files]]
+file = "kubejs/assets/kubejs/blockstates/gym_stand_brock.json"
+hash = "0e3f685e397371c88cf084424432be9bf8fd9c70a9406dd58e458d072e56a200"
+
+[[files]]
+file = "kubejs/assets/kubejs/blockstates/gym_stand_cynthia.json"
+hash = "1afc8b285f153dcca504f88a80cd6894d2deae6e13fbd72589015af836c8280e"
+
+[[files]]
+file = "kubejs/assets/kubejs/blockstates/gym_stand_erika.json"
+hash = "443b4ad2d816256f20ab063cdaad3e9e9d680604a0250ac4cacde3c8a229c611"
+
+[[files]]
+file = "kubejs/assets/kubejs/blockstates/gym_stand_giovanni.json"
+hash = "3adba2b0dec4bff0c449c3cf587eae87d113125b05fd76a1ece3b868420e1312"
+
+[[files]]
+file = "kubejs/assets/kubejs/blockstates/gym_stand_koga.json"
+hash = "b752087579c1f3cc8cf8a2edca28d743f68dfc32e287c805857966f5d8d86bd9"
+
+[[files]]
+file = "kubejs/assets/kubejs/blockstates/gym_stand_misty.json"
+hash = "2cd92f24ebd39efd2f47a5a6f5217740ad3e7b55f22e7b64b63b5c14b5473a6b"
+
+[[files]]
+file = "kubejs/assets/kubejs/blockstates/gym_stand_sabrina.json"
+hash = "287987ab5b857f1dea64f32fb673782bf076327cab09774dbf902af512fe7ea6"
+
+[[files]]
+file = "kubejs/assets/kubejs/blockstates/gym_stand_surge.json"
+hash = "57cd73cea4f4eae5d1bfbd258c5ae26bf85c11c3d17100eba38152524427c2fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/blockstates/league_lift.json"
+hash = "a4f18b86a649fd073f0657ad42696c40911593d0391388ebbd63e156bc2b3ef5"
+
+[[files]]
 file = "kubejs/assets/kubejs/blockstates/loom.json"
 hash = "c1b3d99c6c311c022b8fcb33dd56bab08b6d9f4878c82e61fd899ac4e64361e1"
 
@@ -11880,6 +12041,10 @@ hash = "097b25ba0f2eb69957d3851ecead432644fd88fb82ff04b006d287bd7bbd0645"
 [[files]]
 file = "kubejs/assets/kubejs/blockstates/merchant_home_book.json"
 hash = "37a69a321c18d9fb3271b1dae956b1471ea216d50ba53108359f1a48f6949c2f"
+
+[[files]]
+file = "kubejs/assets/kubejs/blockstates/merchant_home_carpenter.json"
+hash = "f58a71a7725a236dd5180d21032a484dbfe7c6bbdfec7575abb3334aa596e42d"
 
 [[files]]
 file = "kubejs/assets/kubejs/blockstates/merchant_home_general.json"
@@ -11914,12 +12079,20 @@ file = "kubejs/assets/kubejs/blockstates/tapper.json"
 hash = "5c1e931c1d0fbec6ca0be4b829c6d92e79fb1cb2b1eab6c883cb37603024858a"
 
 [[files]]
+file = "kubejs/assets/kubejs/blockstates/tower_desk.json"
+hash = "92d448d997b33972f8894d1b0b190f885506b3491ae0ca37230acd59c266737f"
+
+[[files]]
+file = "kubejs/assets/kubejs/blockstates/tower_stand.json"
+hash = "deef63b29c6c7c45f395983d6e6ffd9d10b7469ceb5473fe69b5c8052b3f532d"
+
+[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "390c60e5317982dc1e34499c44c335957536a442c16e17f319bad149722eb3a8"
+hash = "a9271512818ebead0ddf01d1dc04d539ac988f18ea79998b9b883263b3a82cc2"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ko_kr.json"
-hash = "726e7c8646ca68af8a8f0caeb8e6b458dbd21b96bc7b5c0d82e234aabe7f4488"
+hash = "675f98043a1af65b43386149ae9704723d424a79d0a27ffe0f5594dad70090f3"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/blackstone_boulder.json"
@@ -11938,12 +12111,52 @@ file = "kubejs/assets/kubejs/models/block/end_stone_boulder.json"
 hash = "f3a521151a7b45904ba35ebdb05931588fd1db00df6a17d5fe6fbf8d73233b38"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/block/gym_stand_blaine.json"
+hash = "8e358549805d808982b7b2fbbf28e7c690ca5438f4d47e2260405ee41fb2cda5"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/gym_stand_brock.json"
+hash = "51ff70f1c6dd2e5985883e0b2868ce8e5879e98d7b2a8c6898f21cc3daba1d67"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/gym_stand_cynthia.json"
+hash = "dc6e87fab2cc56f2ca5d227ffbf9ca2425f08aa85e9dc69d10370557147ae660"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/gym_stand_erika.json"
+hash = "1dd707d4dd71767bbcd86d2eeed10c455790e82366aa7babfe6cf49e1ea418bf"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/gym_stand_giovanni.json"
+hash = "266b6c114157a2ae0bcc43558eded0bcd9fa39fadc99514c4e8e60e46ecec02a"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/gym_stand_koga.json"
+hash = "f18669999a020acae03d009a8bac13930cc7cba8bf5d19b2f3208d0fd14af4e0"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/gym_stand_misty.json"
+hash = "71f72464fdbc7d2cef7cd4fdfdd1fe256144be3ca437b946032c51520add0f91"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/gym_stand_sabrina.json"
+hash = "4d5b623b65aea1625165bfc21d84c12f66400c75ebbbc32aa0cdcddfec8a3bb0"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/gym_stand_surge.json"
+hash = "d8720f9c0e4a80bfcd9a6663941fb4cbd45d9ca09bbe41077a4dae06a20c1570"
+
+[[files]]
 file = "kubejs/assets/kubejs/models/block/ice_boulder.json"
 hash = "da21a1bf1acd291279a75578c8019f6b23ed38248340c4070e674e7f1b2362bd"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/iridium_ore.json"
 hash = "6c58dce845744931d0ce9e91c82c3ace7370e016335c3b104aac720aa222f087"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/league_lift.json"
+hash = "bd2f42edd8206dd6ccdcd42978a386a270cef24fcac9860514fe9f976e4363f2"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/machine/aging_cask.json"
@@ -12130,6 +12343,10 @@ file = "kubejs/assets/kubejs/models/block/merchant_home_book.json"
 hash = "2ae28ff14761f2ae96b1909adac96f5340afa85dae6bf6cf8a086df0a04f55fa"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/block/merchant_home_carpenter.json"
+hash = "6e4795e66d086900fd8efa27fc90458383c55e47168de161b40fc83943f0c7a0"
+
+[[files]]
 file = "kubejs/assets/kubejs/models/block/merchant_home_general.json"
 hash = "cc01e315516f3e73de287118c441906c6bc12350ec1674b68d5b24bcebb9fe8b"
 
@@ -12168,6 +12385,14 @@ hash = "2b371f9711e3b63e40473b9af9a0251f65ad03aa3ded13488d958ab764abf588"
 [[files]]
 file = "kubejs/assets/kubejs/models/block/stone_boulder.json"
 hash = "eb500c60a11fb50937aae68dda0dfd5beec3fc6f6e3f81d1bce89c2baee23ebc"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/tower_desk.json"
+hash = "68060075bc41d5af271ea441437a8a554cefb71422203c3f3e186e5b340d4503"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/tower_stand.json"
+hash = "7a28c867cd1e359cac2b3d5b930df47f6d36c4c42394789229e4371a740c86b8"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/aging_cask.json"
@@ -12230,12 +12455,52 @@ file = "kubejs/assets/kubejs/models/item/fish_smoker.json"
 hash = "74a599118871ed28985a583143f46550338532e7c0a0e9c9619ce721e1e7eb1a"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/item/gym_stand_blaine.json"
+hash = "53b77d243532169b4f722282a3ebeab5ca0b65e3ad3c0f8950b20978dd767f1c"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/gym_stand_brock.json"
+hash = "28e8010357b8d64f4e12e46e8b0ec92734a38e33590178d32fb8b23b7d360e8f"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/gym_stand_cynthia.json"
+hash = "bba95a7466075a828ebfe5e66db4ade9ccce58b2d37b80cfc2b58d24cd88b021"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/gym_stand_erika.json"
+hash = "65bb8a21ed46ecdb84828c506aab829e0f6deac2478bc2b4870d1da7ca4e2ae0"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/gym_stand_giovanni.json"
+hash = "002e4f63e40a1b4145fa1b9a004a9a0a50d7e45c31eedbcb86eaabaef13538f0"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/gym_stand_koga.json"
+hash = "974618542e9db6d4c80efa862a9e69303ef990c2aba0175eb85f2234654d6675"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/gym_stand_misty.json"
+hash = "5b7adf9faa2b016e37e745659b556a59a9ece718ecafdedcef673ed6baad610f"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/gym_stand_sabrina.json"
+hash = "5718787f8fafabe7621560af3cfff2f80e2a98e8b17ec5b4bf7bfcd948396239"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/gym_stand_surge.json"
+hash = "a6d007e6c490931186b10568c50cf744d592885ec57411ab156989edd7a4a6e4"
+
+[[files]]
 file = "kubejs/assets/kubejs/models/item/ice_boulder.json"
 hash = "757df4193244644684945ca31af1ca7fdb5e748ae099a674fd332cb0109725f4"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/iridium_ore.json"
 hash = "e8360ad051abeb10d2f9193df1988837b184710478eb80de9bd5f008abe2d965"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/league_lift.json"
+hash = "208c71c99297dab1b2fb98f9d506e7cd397b4c917bd7a84eb827dad099c6596c"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/loom.json"
@@ -12248,6 +12513,10 @@ hash = "316e1f22099db9944c8ed05dd0c185013e262aa2d8b59f106e5fd2de2a42257c"
 [[files]]
 file = "kubejs/assets/kubejs/models/item/merchant_home_book.json"
 hash = "40c13d3c3d3e4f7cb01170274bc45d0e337d9b1f6d67b1f658387065caaa3e4c"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/merchant_home_carpenter.json"
+hash = "757425ea50568a8d58fe3a13a9c81a36f25c348a3cc157ab3b0ff6daa7beb2b3"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/merchant_home_general.json"
@@ -12302,12 +12571,60 @@ file = "kubejs/assets/kubejs/models/item/tapper.json"
 hash = "756a217d0c3867470e8d9c267a6e5c58868597013bd39bff19e251bc4fe2b1f7"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/item/tower_desk.json"
+hash = "c94c03ae6824ebff75fe38cab20c3a28a9ca7cb1bcd7edec0b685c78a4818240"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/tower_stand.json"
+hash = "8554b4093d39870921db4be43dce3f5deb96e5a22106bb271d361ed287bd4e97"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/gym_stand_blaine.png"
+hash = "e6edca3fbc0bfa07b648f1fb7267456a73fb54d9cf9bb2c00881e5285bf4ba71"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/gym_stand_brock.png"
+hash = "00d22bb80b274fde21a3a65173e0af93bca32143d5a0ef26233fcebf2c761af8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/gym_stand_cynthia.png"
+hash = "8f78ae3315532375226e35dea49e09b47c2928b85c3e572300a3a92e07edf723"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/gym_stand_erika.png"
+hash = "b688e6f459509b37aedab7d2ce614b0ec9951a2d0e2da3576528d901659cc74b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/gym_stand_giovanni.png"
+hash = "a2523c1534643831923d787ca793a4565de0ac5d06ae041469cb7a2c3bab2f9d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/gym_stand_koga.png"
+hash = "e026addac1629cb04acffd321c6b7d4f514d00397eaeeb1e43f1c8c3edd3f2ad"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/gym_stand_misty.png"
+hash = "71042628892e606d030383e025f7f615e80b6f1eb2847e8bbb851dea407de537"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/gym_stand_sabrina.png"
+hash = "f38bb2181e1c1ba104ab3bcee864bbdf0ff8166c63677f6d6bf2675f0b25d92b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/gym_stand_surge.png"
+hash = "2011f3a020230c1becec8b5c7e27d9a66a1f9688e8242ddb7d03d6e28515bd16"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/iridium_overlay.png"
 hash = "a2fe39694261954c5dd3a1950314d8b4bf4448f327a12c3f347ae54489ab3340"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/league_lift.png"
+hash = "dbcac1fab9958a5e248f2e197f467d9dac992a54c96a86e05ee58b8080c0d4cb"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/machine/bait.png"
@@ -12562,6 +12879,10 @@ file = "kubejs/assets/kubejs/textures/block/merchant_home_book.png"
 hash = "f8f608cefd8cc6d1ce5021e79b02cd433feb8774cd7ee9a02ea18a0245797c19"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/merchant_home_carpenter.png"
+hash = "386cbad0ce2008a0997be73b57443a1ce0ddf18854245d21f113773c59d225ea"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/merchant_home_general.png"
 hash = "2d3e982d1ee982a74adf4fa764f4e058ae1a5f941d3fbeb3163d48c940c50619"
 
@@ -12626,6 +12947,626 @@ file = "kubejs/assets/kubejs/textures/block/smart_shipping_bin_top.png"
 hash = "d9852893150a006376bba3de3ed13e0085f876273dfaf0b4c229457edd792d84"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/tower_book.png"
+hash = "58fe371be7b898fc47c561464c43fa8e3aac5bdc547599e564697e4a9a4a590a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/tower_desk.png"
+hash = "1b3e354b5977fa638ca651917246c3afaab5e86ecc6375488c3e60502125018d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/tower_g.png"
+hash = "ced62d7144015a9258ede30b13e9465b47f34c03af355e6dd4c5e477ae332af0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/tower_k.png"
+hash = "f7d9d173c121b950a84652a0de8e1b216fa5a171bdb43ff9090ad9b3175e9bab"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/tower_r.png"
+hash = "6b4174fb45a79155e337f913efdaef95d2b7cd69ca2643c5f92bd02c05195970"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/tower_sign.png"
+hash = "53661c42fb4d398e407fec4f422c71ffce792f0f34a85d2ac7aaa8a04f7b90f4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/tower_stand.png"
+hash = "a852670105f3f139ad19408281c94060a032491e5f31161bebb8a31da216e508"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/tower_w.png"
+hash = "abfff98f84bf40a25ae42e486a61f413ffdb69309aa33f99e9f98c486b4d04a7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/banker_basic.png"
+hash = "3122bed872e7ee85978d0f3eb3488972b4bd0c33435205c992f73f83ee6a744d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/banker_pineconetown.png"
+hash = "af8a633846fa804f2d052375009142a900c80178782b00635e690ff148e36990"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/banker_rural.png"
+hash = "b46cc001b8df93027363d34b9a0e6b2b9bc6499827b4c67149569c3b2662c53a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_alpine.png"
+hash = "d7583353f19fde1800e748c1544e47cab319ec53505905be5143099e430c1575"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_arid.png"
+hash = "a9168a6805bcf489336861094a4ba6f82ef7b2ab3482d5be67713d4bd0249483"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_bamboo.png"
+hash = "5c77816203031720da443c60e5c76bac308a499b815a0b899e6604563865df24"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_basic.png"
+hash = "492b34fe14735c264202b2ef87ad851d695f0c0a96835b40b882ff2f79261aec"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_bavarian.png"
+hash = "13b2cf7dc39173b0a089fb5ab96582456a8353c685a9fa754018126efb9564df"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_cavern.png"
+hash = "3cf358b0e8362ba56823065b0018034b7e7336dabf05180030aea3ab27eff42a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_cherry.png"
+hash = "78156b35b07a7736d3ee640f7dcd3043b4d443425550e900c86e7c555c0894b4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_entrana.png"
+hash = "0f09fc1327fec33eb5ad7d346f900428da1b86c73d1f5c89bce972d46f34135c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_floral.png"
+hash = "4d3c54f1bbed2253a31405370b33949fb2c91e702a88959f8349d14c80f06726"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_mason.png"
+hash = "56ae330d3c1817150af236f4325a5723a077861c43bce5efa0558ddf75ae550e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_prismarine.png"
+hash = "81e14aea51f0ed367c3dc307c846d3fccd4164b754eae48254dbe6581d5e957b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_rural.png"
+hash = "25fb123130c3bd52947441bf984773b281fd25e923f228a3f3eb0d819a9f5bed"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_sakura.png"
+hash = "04c6b33a8b274054222b8ce815cae66c888f18309232113f89073624ccb3d8b3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_siberian.png"
+hash = "5072a21091a1a0dc45d2e7e471794a64e1a17328af2eea64cfbb6a9462e53b7b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_tudor.png"
+hash = "a91cb86d3ee0af0ed166ecd2f4abaa6286813b43cd9f64e237e7da5839d9ddbb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/barn_vibrantown.png"
+hash = "4cbee60bf76f979960d9c8a65a9e75827b19f9889433a7537d593f5949759ce2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/blacksmith_basic.png"
+hash = "1c5f03591b65e9731d702084350cebc0fcc1385f5adb55c8ffa84c3b62ce86c7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/blacksmith_pineconetown.png"
+hash = "453c3d79daaa24542a72e56ff8caa406d2a7d5476176b0dc9e0a3a67aef70b25"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/blacksmith_rural.png"
+hash = "acb7f84fcd04749c47caaffd05786f4910c77fbb80e17a4e987a525415b7533c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/carpenter_basic.png"
+hash = "8921088156b35a6bc957fc32c357f36f8007e729086011c62944139860241d34"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/carpenter_pineconetown.png"
+hash = "730154cdbc7c9bca009a7c55b1112cb8ca4dc89839c44e661ad00eb2ab31bebc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/carpenter_rural.png"
+hash = "5dbd1a6ad682dff953b4da611327795ded45ed2f175b7ee50ed54e38a93077d4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_alpine.png"
+hash = "3333e99d1ba7329a14454304b7b075d998172eeaaf1bb9888ff79ba31417a1fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_arid.png"
+hash = "e3665ff161b13fe1c05954443967d9d66aae3fb9dd531512256ca8f5b21db36a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_bamboo.png"
+hash = "f3f2b5d564fb9dd51f1d88187598ae83ac572cae727d0a3bb88289b32d733b1b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_basic.png"
+hash = "43fe825f28d6ff8a2a2e47a23e73c2b6d19806623a6086f439ddb69cfd81ac14"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_bavarian.png"
+hash = "0c4298ebed605caf45af0e558c1e0292d7a8a6969484b549bf82775f1ab9d518"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_cavern.png"
+hash = "f2e1b43a22ea6b0cc1134804e09551fd0af54fbd1149e4fade97219db9e59181"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_cherry.png"
+hash = "eb56a6caa1930a7a06b03225f88858b432f7d4407c41b25f8976ee58b85166f4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_entrana.png"
+hash = "994a2f0b89f1abf5dd13255617fff24fe593af467591ca06690b5aa976146f70"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_floral.png"
+hash = "8eca261e7e0bc7529d8c45235b9718bc75b032e07e63cdd6c6a0591fb9c0eb11"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_mason.png"
+hash = "7989daae2d7f5b5cdfc443aada8c52741cbf046763a61172cc32a5b21ecc0a81"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_prismarine.png"
+hash = "c0ec0286c2a93a65aa2e1721a1543385bef6ab966b83ce16b62c1f923b3e06b3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_rural.png"
+hash = "c083fe9d466c72b955464f373643fe29c8116d9486b8599c16451a95df85e49b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_sakura.png"
+hash = "419fd26e34ed0f46aa1e5679ae88985765f2f26a263d9eb23a6197a9ba073af1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_siberian.png"
+hash = "caf59273fe8f9e73958f6ea91eb2577a87b19f08e9e9bc851e8a5d6e3c076dba"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_tudor.png"
+hash = "9b9cdb98f3d7b0b8932791daaff27a563a169f5a229b63897ee425da5b45cd46"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/coop_vibrantown.png"
+hash = "71859b322ce35aa513e0a2a90b5e76e0702851c34ef26e1e96908a32e3f4c92a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_alpine.png"
+hash = "93a7236036df879ef637e34f8e5ab8c9348f409807edadf5522bced96d735f5d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_arid.png"
+hash = "eb1e3771cd2aaf2be0a8f4a5ab23a64b2d763a030b4d82ea53d75de5ea3742b0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_bamboo.png"
+hash = "4bdf66110f60a11e08076aa083341335004517ba9fc2790a89a57504bf253c8b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_basic.png"
+hash = "380f894bc704849091e452d267e37af754ceba3c3420a3764b4d4ded5ae862f1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_bavarian.png"
+hash = "68250dc8a3618bf60d653b2a95c4c5ee159d505bab16d05c25622e7debea7c9b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_cavern.png"
+hash = "a3b6af7ab84e4dc0b7d34b9bd461eccea79bb161d8b8db921f4615c7a2fa4742"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_cherry.png"
+hash = "b3919e16fcd60d161bf98b9afb0dcceb069b72d7abb12bcd9ccb5c63957f657d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_entrana.png"
+hash = "e9c89b735e40761da39f3b58bd34bd479be77adec2401e3435ad0cd85e7ef582"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_floral.png"
+hash = "237043f7cf921213788f0fa0fa789de25e408df33318713684fcbe03b03d0dba"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_mason.png"
+hash = "f487622a71454dd790061792ba9c19dc2126cf874bdb09011012fb1ece2fc2b5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_prismarine.png"
+hash = "a7da53bcb17b5b27d76074696537c4a0a8530440ac82d641e4b15e3565f40537"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_rural.png"
+hash = "002684c39d502ce56343abf4dc664a532141f76aff37342b1f33d2bf28273801"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_sakura.png"
+hash = "0e5168bb4d23ad68baae4b6f148e40f9ac594e64374a13d9a1fd453956516852"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_siberian.png"
+hash = "38b5a217dd4363f2013009ba001870b733c6d37ba23f599012b5f7b95d7fee45"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_tudor.png"
+hash = "fe1c3d0b561707948b38c9f780a44a411c8f42a1e2280f894f225be55840c491"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/deluxe_barn_vibrantown.png"
+hash = "f312abb62f26454dfb1280eaa41d02b6facb8bd3f8f92b5a5d3407953b774213"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/fisher_basic.png"
+hash = "7e77bcf4c50e8d6224ef37901fcea88c740c7c8513bffb43c9efd0e91116e2ff"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/fisher_pineconetown.png"
+hash = "e0064687c5a2f76bccebf63dc60b3057f016a85d8905468dfa933dc4e9835c65"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/fisher_rural.png"
+hash = "770457be85a452a7e151116563b6dc77e8dd3d806a4b7d07bbf6371b9567f94e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_alpine.png"
+hash = "a11790e5a35c4944cef4d3385a9c26c65cbb61224049ba3f7c6b448cacafadf1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_arid.png"
+hash = "8fbf21a7657dc5fdc03764b67aa70f8649b202e58787f312681977fd013cdf1e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_bamboo.png"
+hash = "758ffe853c04885f2139cf8512bf5ea6a505e4c32958bcdaeea04babd841d5e9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_basic.png"
+hash = "fe8ae50cf1648af8f71f8640fdfb6cac0e4713bbd0392c6456ecfb02ce052e77"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_bavarian.png"
+hash = "631f7e3c2a5248af576c5826d53e025422a7684acb81e386a5099d6ce0628012"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_cavern.png"
+hash = "7a902df992a26c8410f9efcd83f4171ce8ca97afaa010729d6a53ff7eea4f2d0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_cherry.png"
+hash = "b60cd4039b88bbec16323f9f9ee17b1d59f87e1be3b94292948d041939dd0e0b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_entrana.png"
+hash = "9995450d458c78ed76b8f3242be73b45392377d54fdfa80727ba7d58d1d4aef3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_floral.png"
+hash = "2602d99263162b6ae361916853f6ffb573fe05d71b0c582d1145d97327123b77"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_mason.png"
+hash = "243cf19ff8e1f94e36864aa0f7740dbc297f3e697a210d2697966c5e34cad85d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_prismarine.png"
+hash = "0290215106c66b2075fe72d170ee7e2947c0aef7f21228ca5fdc95d6fc4c3f7b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_rural.png"
+hash = "ec5331f63073c61ad6737a9db77e91034fcb56b566026cf6d31583b336115e42"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_sakura.png"
+hash = "7be48cc9d4284ea8fc124f01b8d0e5cf3b97c504690bfd7594bd3a6465ea73ae"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_siberian.png"
+hash = "f1ffc4da693f4844b1078d628517d4babe15628b422b50eb1e86ba1b38d9235f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_tudor.png"
+hash = "a7d1f87e100751da49937439ea725d0f742e1f63d62d4549741a87b3565b7aea"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/greenhouse_vibrantown.png"
+hash = "aa793ed59bd88f248a0d1d65523c2f662835c1f09de0f0ca546926fe8cd10015"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/gym_blaine.png"
+hash = "e3ccee720a319ffe7bdd8eff2892c86e8fdb70cad7916a23475b401442cfd474"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/gym_brock.png"
+hash = "461e3f75170b7dc5f47c59e324b320d50e02448be412204e794a1e68d9c53520"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/gym_erika.png"
+hash = "d0f0fa17e1e2b866ae5b93d67c072773ebf459e47a3f2b9e423a7d9995f90325"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/gym_giovanni.png"
+hash = "51872a9434e8d4bbd3d2600dc4085cc5199bf3fde8c0a735143a07fa70015cc8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/gym_koga.png"
+hash = "903b2411e700e69b025d5505733b3012a87266b1fb72ca33961c0ebc8bb797d9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/gym_misty.png"
+hash = "6d8650a9c1b33a60eca327bf389ce99f87917f4378ff7cf93071e641e3ac29c5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/gym_sabrina.png"
+hash = "d5b21a2063617ca191f2e340018293e185a06b801fa1bfc3a6e4f5a4f75bdce8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/gym_surge.png"
+hash = "b928c14d8374c6e24d64bc259b3fca2c00d904ac6e664b99a470cc29e941987d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_alpine.png"
+hash = "62b299e1a7258663a45da080efdeda0d0e6daa24d43168fd5ea581b79f3ee920"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_arid.png"
+hash = "da4c51b74b9ae71bd649bcc39c1e57ad16f9333eef73672b8c7bb13ad3ef64e4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_bamboo.png"
+hash = "c06c2cf43ac7152d5a3bc790ab9ce2957829663d9411c3811544b1c357790292"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_basic.png"
+hash = "34786a9fa9fc33f4ac7f9f394b27a4b86e976a55f73145cf9e9d5b15b86aec76"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_bavarian.png"
+hash = "a6de25ce1324e1627c36d05debcbaac6f0816108bdb18591ee3471798555131b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_cavern.png"
+hash = "44c66b27ca1c365a673df694f9dc3ae36d2ce7e4357c06eae3d884b66119a0d3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_cherry.png"
+hash = "14dc53ac75d38eb6b7cfa16d31e853270730e95fa20ff7761ad2fcddb8619d39"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_entrana.png"
+hash = "22d52484ee8ee444c94e01f1320d3bfe6b272a4c8002929e5f6d81f33fee0924"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_floral.png"
+hash = "d9da0b2a674647cc7476a2c26181614ab37310a0810ec5f11838280fcdca89b5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_mason.png"
+hash = "310d23cc12830cd833859c40bbeb5a8783bbfbeacf22674812b1c245623003d6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_prismarine.png"
+hash = "1f192ffe2b4543c00677e512b851313a2c14915f89edf3a0f7b35862934f473e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_rural.png"
+hash = "7bd7afd076b0e4265740b0317b897bcecd2dfde8866a86424ea5ed7bb202a766"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_sakura.png"
+hash = "005c8421f0aeba90061860b2bcc4e52eb79c2f18fa4b2b879d50c91dbe9dfd20"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_siberian.png"
+hash = "392b4165917487d9abdbb833ef7384b8a9223008f6f175de2d2b8706fb18243d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_tudor.png"
+hash = "e556eff56cb6d25f058198991795dad91f0f38b4f79fbebda65a38ff96b9574c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/home_vibrantown.png"
+hash = "e625b1178664b155ef7ae2d0932bcbf3dc12ddbab0cc841d2b196f0138b7452d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_alpine.png"
+hash = "5fef949888877d47f6c303ae9348adef3d9a90197cf8c041fafdba1d26d9f878"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_arid.png"
+hash = "4416d24ddfc11e01e60ace798bb0eab09386a9ea05eae6c01aef54f49192ac57"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_bamboo.png"
+hash = "7b1eb5f6927d23af6ab06aaec5855b00e745e7399b4ae80bcabd2671c9c59288"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_basic.png"
+hash = "b469cc69fcece95b052b17258bf8f0e5c689dea129b26e69e7f6fe5f484bb627"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_bavarian.png"
+hash = "2ec18fa11bd5c36cff010e4ae63276d549f0219a30d8e45672a1a5195ae6ae68"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_cavern.png"
+hash = "3ac24579a8c6c19f0508c2635330c67c27815043df85421ac6b2aba36dfc80a0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_cherry.png"
+hash = "21443ccb359007c30850425485ce5d79adf4975ed9a02762ec83564140968a85"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_entrana.png"
+hash = "6463c552ed966dcc5593271f4cb05a48f2157b319ee80f5370727f485a5ce916"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_floral.png"
+hash = "5ee724e26dbf0ad6b9cf33685b82f7a0c9215b124ea1a3173fed8cd793e78ff0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_mason.png"
+hash = "df8c87a553e85734689fb50acb6865e7870aa292beff16476586a38b1c284391"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_prismarine.png"
+hash = "d3f470662f1858793dabb5204ea5d3005fdeef19402940e1819ff770b0153c9a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_rural.png"
+hash = "ff1cd8293625b998e3116a2341b2a160a4812970729b8ed4b14e4bcb59286ba7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_sakura.png"
+hash = "4ae7b6ee4fe580403edc9f437739f3eacacad89141c9b3ec7896b5306e398c66"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_siberian.png"
+hash = "3106c0ba68b3ff1d1c0a0b3ce289aaf9a353d29290230c3752b992e13f040264"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_tudor.png"
+hash = "752c9981e6355949f0eed9cc1426324d3ee099714986e8648ae7f5df26834acd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/large_shed_vibrantown.png"
+hash = "2d866d4fe60ca42dfa6c3971c7df4bb6d30ef68c57ecbd87683d7d6162134dee"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/librarian_basic.png"
+hash = "5abb99c6d3efbf824b8548b5f8148562b7889b90e6a0478d847b3fc3141bcb4e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/librarian_pineconetown.png"
+hash = "9f617907372dceb3145de74f1338265147701a09f65656bb2b656e0126c5ee2b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/librarian_rural.png"
+hash = "b84f5a10de66a7bad0587210586f43c9d2558738b2d0f3e98d112399bdaebf1d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/market_basic.png"
+hash = "0f4fb224a9ebe64186cb7387a438a469986246083e4c662ba1ea44fb91774205"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/market_pineconetown.png"
+hash = "106d85677fb7831cbb8c388abfcac9218a3fcb0b121b070a40fcc8a9f90b72fe"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/market_rural.png"
+hash = "a8fb96fed648d6ccccaa61cc126a3dafdc11dfb1ef005e157209f81028a3ff4c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_alpine.png"
+hash = "ff9f404eb9d40e32ccf79f21415ba51e5298b30b19e0b8f31e4311337a5155be"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_arid.png"
+hash = "e0cf5835a146bdb5ad5a0d4001d9b3975bb042493bbfd8eef0af912c8dddc1f1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_bamboo.png"
+hash = "c5182b75e375ac81bd76a877c5e62c925c001decc93303aa13d9789c194a31fb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_basic.png"
+hash = "833e2d5fa46383f87d153b00d4b0f4e6dce4c7c2501c2d1ce79b7a44a460f18c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_bavarian.png"
+hash = "2f1dd422c7a5728ab40d81ea714f28a070bc8fb48c3122d136aad2da818bed94"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_cavern.png"
+hash = "d2fa06a8050670d423cc3d73b212936af55114b5f318ac6500cf5a556d930a36"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_cherry.png"
+hash = "d43abe6fe8ec00655f757b268237aeaac35732c7e582f212b6b4feb1ff30064b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_entrana.png"
+hash = "27fea8b0f0a3abe7fefccd52887ec37cd80e39f446b98e3819f56c206a59810c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_floral.png"
+hash = "2f479d03c221fac9c895a1dfdb037204e39ed0312a7da9cd58a8bf47d58d3a3a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_mason.png"
+hash = "203df9a9ff9d4be0c233a0d35a9df82cfa3a389ffc631c97eeca7da95a00e69f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_prismarine.png"
+hash = "8829e199bbbf97f7cf3fa687f68b019eb3e5218b1a787c0372c70cbea686a598"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_rural.png"
+hash = "dfeb1444acce6c5419e6a4e11c9490c6f4ae80f613a515380273ff32236f8f4b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_sakura.png"
+hash = "5f11e1e3d2b7fedbfb8a0de24d987ef244d9001fafdcf2aa5fd90d088ef6dac4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_siberian.png"
+hash = "1b9d6a0434f16b9008540240e47a41661c6038d490b5de9ff4f68499cee2ea0c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_tudor.png"
+hash = "87cbb20f6d5abd3dac70d63418c1f6f521d5b426c0cc1732e1f5e1d4547f66fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shed_vibrantown.png"
+hash = "36ff82b6bb3732bcb58ab230d88c100e7d8095edaedb4da75f8acb219d06735e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shepherd_basic.png"
+hash = "766bb43b478b3a4c571f0ba847920964a9eb043c5458f66f5f12a712b2000439"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shepherd_pineconetown.png"
+hash = "e56dc2135fc9e153a8facedd6ed9cb1bbe18cf0b60a4e4cce9413dc2179d4fad"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/shepherd_rural.png"
+hash = "f8c02c23ec32d744641fa0c8cef0d04ab4ae2c64c2e40fe5d887a376cc2ea9be"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/trader_basic.png"
+hash = "31c77b5b5d4c766f023bf6a5b2b1718f032a8dcae0684075f610e4122204c39b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/trader_pineconetown.png"
+hash = "e11cf6e473e771f72b5c5bf142ae70524ecc41e40f088d6f7b53761b7d87e495"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/trader_rural.png"
+hash = "71af6e0c4e8e23fe37bf1b8fd4791be72fea12acf83bca982cd88f3466247d54"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/witch_basic.png"
+hash = "4b5b09f8437a6d0f30d63b979a948500c527ac0f81d1387fc5932861a66d1108"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/witch_pineconetown.png"
+hash = "655c8f251f9de3d3ba009394a4495607e3f73dd2fcefe06413a7a204f63a34cb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/house/witch_rural.png"
+hash = "07149ebb8783868ff000677a506e1b2697102fa88d90069c1acac49d52f6bd90"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/ancient_cog.png"
 hash = "39725c6ef2e9e9b93a0a315664aaa6ff09a57a40fe1bc5327714a997da412006"
 
@@ -12640,6 +13581,46 @@ hash = "1b69d138cac5630d2dab0e0dde8f68e4fa4626d0969d8081d3b08c7daba4252f"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/animal_cracker.png"
 hash = "bc8f1fa399a89ec4b0c5886ad7b2b982180ef3918b4a4649ee2522e6b631115b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/badge_blaine.png"
+hash = "9af95753a3cbb4b815a49757644822bfeb01ef418b9952202cd277056cdf4864"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/badge_box.png"
+hash = "6251857560c8411c931f7eb7db815d39fa302852f963aede4e900b103109c801"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/badge_brock.png"
+hash = "d7bc2f9c0551d57b0f5bf8010947074520c1851849711932d0fc0a1c15af2da4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/badge_cynthia.png"
+hash = "b3355ecd1d5f508fbee7f63d73d2da67c0a348df26bc33b737c7dadf502f62bf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/badge_erika.png"
+hash = "d200e031749a7603d8293d7a1dedc7062817839b4ededc79886bd81d5d309566"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/badge_giovanni.png"
+hash = "39f223967bf5e0ae408c321200f1ac00426708c6dba18522b7aeaa7c95053e70"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/badge_koga.png"
+hash = "0c89a5506e12024b35eca9c4d953cc244950a1732484a5a539b68663fa338665"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/badge_misty.png"
+hash = "cc8e5939993e5255c84b6fbfc6dbc3f8400f13a2bf4e3692cf38237cabe3c5a8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/badge_sabrina.png"
+hash = "d7fa764408f18f755fcec824ebd0827c996ba2eb55d42c767b42888c92e217b8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/badge_surge.png"
+hash = "c8c46413bef424cb3f492124f71025e8e59b6017a831ddad105dbfd8d885ee05"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/black_opal.png"
@@ -12662,12 +13643,24 @@ file = "kubejs/assets/kubejs/textures/item/book_fish.png"
 hash = "205b19a03fcef685d73b0abf97b356ccd7f502b14fbda09fdda5cb9fbef67f91"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/book_gems.png"
+hash = "333da00a03918bd7f4c58ff2e44a51b07b84c4b2d2dc0291ec807b75922bebea"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/book_hopper.png"
+hash = "3ffc498b9b7c4e775b7284d4c5733cd86014b514e2d903a4927eb929a5ca9f24"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/book_loot.png"
 hash = "eb99c57ab3f1b2466654d75669a9a91fe75bfc8dff551bf7b0f921f0228aa343"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/book_melee.png"
 hash = "f6162699bcc4a6c001297e57bbef5dff642ba484accfb2fd9453f0c81e6ad2e9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/book_name.png"
+hash = "df46a05a1a96a95a9978932186f6c429d8c2c02d95b76a395fae846f40041e06"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/book_of_stars.png"
@@ -12678,12 +13671,44 @@ file = "kubejs/assets/kubejs/textures/item/book_ore.png"
 hash = "481323f2d0311749c9cf1a149cc3ce99c539dd581927dfaeb72a318997e2335b"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/book_pat.png"
+hash = "f3345c9ff92dca2d3bf476d51638af1d004288bd19c5002fb2e64681958f44a4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/book_pickle.png"
+hash = "3fe742b703d71aac257cf975bf5522e21035d6a309f50f956140fe59cdc4b8db"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/book_pokemon.png"
 hash = "e17785a7b74826ba1a4434845dae4e7357000875b50222aa06d5c1d96bda22b0"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/book_pond.png"
 hash = "035b9796a7e213795a150f528d2ad996e4c9db9b0c75056e69b290cd2d0c4d85"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/book_ranch.png"
+hash = "24d056758c1f2dd587d2fe790a22364a8057fb08760e05b4e4669e69b8877c0d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/book_red.png"
+hash = "5363504b059afae79907fb6114a0bc5e1e2b72661455793e935c81279a4b9c4b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/book_roe.png"
+hash = "8a7cb9021cdea8b605230af79a0f4ba8edf98dd00037a1bcb353aa3919e2bce3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/book_shinydex.png"
+hash = "340f59703e17c728729ffd20d1735624608115184f908bd1f64b2ae3af91f46d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/book_soil.png"
+hash = "2ad5b8bda6633c4b4949fee69b7b918de8f54f2c1cf94fe5ecf2c40aaf1d087f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/book_syrup.png"
+hash = "624c6ee1441a00bab48909ffa0c84c82001ca5678af4d35c8baade5493f758c2"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/book_wood.png"
@@ -12712,6 +13737,42 @@ hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/friendship_necklace.png"
 hash = "2b1c53270b39e4ff8451502f17c9f37da5a2afd7d82c14c293c31e1d953f12a6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/gym_letter_blaine.png"
+hash = "0ce69ace21c352319d7014d8f9d20d0b70a91d479163980f11201576dfc08cf0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/gym_letter_brock.png"
+hash = "74c7ecfcf66cee5817d4ad1db19fe2a8c89a20e9be849667c434301ecde00ab6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/gym_letter_cynthia.png"
+hash = "061ce8ef0a4c5c1f866bf2fc46350ab10f75e7edba1980a27ff30b629f83af94"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/gym_letter_erika.png"
+hash = "29f5646cd550f090d897d184264f2fefbe3df49aaa34ab4e95f705fc34c0cadd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/gym_letter_giovanni.png"
+hash = "98e859436e071187d7d27866f7746727c5b555d5b112980d04920f8460b0c525"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/gym_letter_koga.png"
+hash = "1066a46e19c56de2cc2a7791cdb68e15bd5de36dc5ee9ba663636df4d1b1096e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/gym_letter_misty.png"
+hash = "386f526791faa9c8b8651d0b59ad2af3ec7a6956d7d9f052e5179832a415b431"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/gym_letter_sabrina.png"
+hash = "251a9a979987acfe4ac14d789add5ea75ac013c3aca835c23c32f32c71e1f830"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/gym_letter_surge.png"
+hash = "394b9002c5637a684cab5f0fce7e3b18cf0778ec3562afa0a225c635259fe0f4"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/iridium_ingot.png"
@@ -14514,6 +15575,10 @@ file = "kubejs/assets/kubejs/textures/item/merchant_ticket_book.png"
 hash = "4ddddf142582fdb0b68575b4c9ab5495e7ce167feca115f6582c020a1e0f65a2"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/merchant_ticket_carpenter.png"
+hash = "7d12db09130e9be337200aba3de7b1581fdba0c015ef3cc487570f96986f8aa8"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/merchant_ticket_general.png"
 hash = "5f74b626653bb254f5426b494f6c5898b0b3a149377cb700bbd0e6814b97eefc"
 
@@ -14532,6 +15597,10 @@ hash = "2d9fb7e47d00715e2ec4c67babb19db3e1844b8a18c45855b93aab14bef39b99"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/prismatic_coin.png"
 hash = "646dd4f6b823117ca6c8a588accc1c055e200e6c7bd2f43a0f953c48719f2cff"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/prize_ticket.png"
+hash = "6cd722dd9bf39d5dfecf93774c9dc7756b6e391bb616f49e3657b3ef3bc01149"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/raw_iridium.png"
@@ -14578,6 +15647,62 @@ file = "kubejs/assets/kubejs/textures/item/tiny_gnome.png"
 hash = "2c872c9a8d3bde70eb9ed68d0014ef6588844154962f7df1af8eb1f537be48bc"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/title_angler.png"
+hash = "d5b72a7eb4db9ee966a254e5eb169551fb54ddd105ca4184b6309a8cd1867dfe"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/title_berry.png"
+hash = "6f483c7c004bede12bc042be971d3403c8663721971c75066c3c7b122d24e6ff"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/title_champion.png"
+hash = "7f037c56a0fadb94da97953c61e28eb79b32b7be1c118cada034e32e74ddd2b0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/title_miner.png"
+hash = "ae71627bcc63292745e1683ae570eaa0b3158032f9b5eb2e1796309778f28a15"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/title_ranch.png"
+hash = "7bb473631b743529dbb1bd7fea7f5ffdd9ac6ad1d325d995f6b19a58de1dea93"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/title_sprout.png"
+hash = "0ffaa4c91ae85b69219cfe081ac1e5d0cf1d76f3af74d4abdc9822e2c6036d22"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/title_star.png"
+hash = "27deb3b2aad4d6778dcd0a96d3f4580923036027a35558cbb80fc81edef6c414"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/title_tower.png"
+hash = "a8efd9885a3ef6e38d080de332fb8e78dfc0182b53af5d17c817028c03ff487b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trail_heart.png"
+hash = "cd1f5505d3687d007f34f849c1096d6ab77014e585e143ba858a600b42c45999"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trail_note.png"
+hash = "c9bbd582f82c035e905f1317353ac8a1a0866588ac585260e4d94b1d736ba2f3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trail_petal.png"
+hash = "1b302c866378139560578ef07875a2f374f4efc08e03045856e48f410a268935"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trail_rainbow.png"
+hash = "84e1ca7b99b3c5587bd2f07295b562fae0f590ceb05bbd5df0a7bd8d12e1df95"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trail_snow.png"
+hash = "25df3ea4c897f70e4d369bc680222317c5be4d4166970013c806fd30bf4cd313"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trail_star.png"
+hash = "331046853a2d1887def0b3f7a883d41c062d25f260ee931adb42035fcdbe56ad"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/valley_medal.png"
 hash = "bf5444c34b7752647c0fcab479e55274caa7406e180103e5eeb23b3d5a7b228c"
 
@@ -14606,6 +15731,10 @@ file = "kubejs/assets/netherdepthsupgrade/lang/ko_kr.json"
 hash = "eace576f92e8a6ce531f5187c9daaae74c61d320c79719f5a6516cb0315b8eb9"
 
 [[files]]
+file = "kubejs/assets/portable_blueprints/lang/ko_kr.json"
+hash = "6482f3127b1679a3c3459c80fa16a6bc12f8fdfe0864bf975dcecfa815529856"
+
+[[files]]
 file = "kubejs/assets/puffish_skills/lang/ko_kr.json"
 hash = "5fc3a2079d1e9e813013857ec198e9790c8ee655d4eb986fa984c8aaff9a59bf"
 
@@ -14616,6 +15745,46 @@ hash = "62c15d77a424f1378f8f13545dd2ff6af76b385dfcf460ac5a1c6fc075950f58"
 [[files]]
 file = "kubejs/assets/railways/lang/ko_kr.json"
 hash = "fe84b5baa8ec07048c3b7f049f9f2c2d7bdeb67263774806b4c1aee939254e3d"
+
+[[files]]
+file = "kubejs/assets/rctmod/lang/ko_kr.json"
+hash = "a62cbbb6448b1785f1705b49d143035c6593544f9035e0e7c6c9609d1946d66d"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/cv_blaine.png"
+hash = "5560b939c2cd731fff78249bf4b377f9b18c8031846d49fdcd7cdbd41516409d"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/cv_brock.png"
+hash = "d47a1259766073cba691e2d92ffa41d7069c787842e0b6f1a85a7fe13de8baff"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/cv_cynthia.png"
+hash = "79555b051b16fcb85ae79ae7312d0c6733e6cab413023a9cdc3ae1e855c4876c"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/cv_erika.png"
+hash = "677b3b4bfab5056a64590f619516a349ca335e3cace07a7879fd9afb21f68c6c"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/cv_giovanni.png"
+hash = "bf4aa7d9bb113bbcaf9b7d441d1412c48531c7cfadf43d15eb3525f142e28bb7"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/cv_koga.png"
+hash = "df9cf9c61b65a42f24d3c42e796892ccb9108bc731dfa398768885cd08b10d8a"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/cv_misty.png"
+hash = "937e874fd85bb200f66f2f850bb6d296c9e47c36035af18fd8fccbfee2f33eec"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/cv_sabrina.png"
+hash = "ede80db5425c929c2ac9e8f6e1e52abe3e22c777c226ea836ab44ef8d2a5321b"
+
+[[files]]
+file = "kubejs/assets/rctmod/textures/trainers/single/cv_surge.png"
+hash = "44602ae13176b249a18fa2d54d970dbba978333427892e539bb04dcc24cd2f02"
 
 [[files]]
 file = "kubejs/assets/ribbits/lang/ko_kr.json"
@@ -14699,7 +15868,7 @@ hash = "7c40f9fa27cab142c65c2226fcad663cc657fcd5f79931ec53b482280edeac1e"
 
 [[files]]
 file = "kubejs/client_scripts/books.js"
-hash = "816f63ddbd099af8f346e6c39d166e8d70ef6c065726467f975b79452c191fc3"
+hash = "21de8ac9a168b6b6bfc80120c829afc8793de655265963980386f04a01d75713"
 
 [[files]]
 file = "kubejs/client_scripts/machines.js"
@@ -14714,8 +15883,12 @@ file = "kubejs/client_scripts/pond.js"
 hash = "e897847d4d108d72d2d9a4b2528ac401a73c67e9e8962293eb9a8db763aa7596"
 
 [[files]]
+file = "kubejs/client_scripts/prizes.js"
+hash = "ddd22928d868e94bd1cd0e9d0ed1d71bd6545c94611036fc0ecfb29bbcd10ff2"
+
+[[files]]
 file = "kubejs/client_scripts/shipping_bin.js"
-hash = "cc43904b3821bd1e367aec91306c2aa21af129fc57d8064cabec0a48f69b7260"
+hash = "2464cd504eefceebe5c237750e39e160f6a0cdf24386639e09ac070661ecba51"
 
 [[files]]
 file = "kubejs/client_scripts/skills.js"
@@ -14728,6 +15901,10 @@ hash = "3787a9117b2b8191e5dd821add21ba1b2cacc90432beea34aea92d2efcc65e53"
 [[files]]
 file = "kubejs/client_scripts/tooltip_frames.js"
 hash = "533e710ac95d36099d76e283a533204ae68c05ebe30d41747f08a751864dc303"
+
+[[files]]
+file = "kubejs/client_scripts/tower.js"
+hash = "d4bc462f7a6697caafb06f97ff99b528e26ade5ab86fcc144c11501cb18e3ccc"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -15102,8 +16279,48 @@ file = "kubejs/data/dialog/dialogs/cv_book_intro.json"
 hash = "1fe90c738de5810694ad68ba9c52db27ea5fd58c8d5f36ae341f03d3ae4043ce"
 
 [[files]]
+file = "kubejs/data/dialog/dialogs/cv_carpenter_intro.json"
+hash = "b43d4239f1f8a50c443f10edc0e8bb65322316de2fb28da68b5c74cb3523b780"
+
+[[files]]
 file = "kubejs/data/dialog/dialogs/cv_general_intro.json"
-hash = "126d336bd46006cd706f0ef5cc4a8dfad292bf93b4c33d4515f757fe40dd7293"
+hash = "d12fb71ee6b4839c512ed0a00ec7e850f7cbf63bbfa911b84be9bca5ceefe2a3"
+
+[[files]]
+file = "kubejs/data/dialog/dialogs/cv_letter_blaine.json"
+hash = "93c2fa6b745d7a94191dd9d0360125d2a6e45fbc2ab01418602c33efb7b291b6"
+
+[[files]]
+file = "kubejs/data/dialog/dialogs/cv_letter_brock.json"
+hash = "305ba297a5e61b183e4e1ccd5df45d9577df27a27acbc34cb0ff5d221920c6c2"
+
+[[files]]
+file = "kubejs/data/dialog/dialogs/cv_letter_cynthia.json"
+hash = "34f8decd60118805d52db4313ad49e6bf5aaea3cc54506c79134fa4e352cf91d"
+
+[[files]]
+file = "kubejs/data/dialog/dialogs/cv_letter_erika.json"
+hash = "5ce57115a5da794c561b6e1451049d4eb84935e853ddd06ddb70a4f6835fab78"
+
+[[files]]
+file = "kubejs/data/dialog/dialogs/cv_letter_giovanni.json"
+hash = "ab2f05c6b2850a6759163afda9690ea5e300da1d8c889d2271ead4ac81cdbd8c"
+
+[[files]]
+file = "kubejs/data/dialog/dialogs/cv_letter_koga.json"
+hash = "659924749cb6bea2c2326cdd9e8f0e72bf907fec30764315e90cce7305caa2d9"
+
+[[files]]
+file = "kubejs/data/dialog/dialogs/cv_letter_misty.json"
+hash = "b4b1df7502b1e463323daa2a88af129c4fafc16ee8f382fbf412f1d9e7783a21"
+
+[[files]]
+file = "kubejs/data/dialog/dialogs/cv_letter_sabrina.json"
+hash = "315a0c43bb4c06a546b5c22621e92b9a03746b3d8e11beff9c2ae1ab61b08ba2"
+
+[[files]]
+file = "kubejs/data/dialog/dialogs/cv_letter_surge.json"
+hash = "e737e91b8c6b071a60cb534aa9673f8d6589b894cc2b21eb9dfe6e7cba2ae7fd"
 
 [[files]]
 file = "kubejs/data/dialog/dialogs/cv_pokemon_intro.json"
@@ -15187,11 +16404,11 @@ hash = "5d2284aea0d5f6371a1a72a2d5e6f614a159424df0dc5cc51d2024f1d4ad48be"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/adventuring/connections.json"
-hash = "e784d121952c0f8c4bc17148f0f0c9e028f80c64e7c82a6c387c4086c494238a"
+hash = "859e37f8b74b3f6d42e1cd1e3eb7b88ea9cc1305c1bb544161443ae8576996e5"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/adventuring/definitions.json"
-hash = "9ebfaf669ad78e2813f0a6e44693e0fb97664ac737a6a278693a2df0a7e9d1c9"
+hash = "310416655cc036da78d035fd83bc2cf122b60338f966795ac23383843c27fa12"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/adventuring/experience.json"
@@ -15199,7 +16416,7 @@ hash = "d3ea4106f1b7f969f5444d6100416ab24b56e38f60f368d6bbc207bde8d32968"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/adventuring/skills.json"
-hash = "525eb9bddf0c2ef443eba9a2de1fa2748a49b0fa6bca8124ccd2664a5a10ae26"
+hash = "7cafde4ee47b3fbeefcd57ab6d76c5e73ef1b01d57921757046c9adadb72874c"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/books/category.json"
@@ -15211,11 +16428,11 @@ hash = "095a48e588e43e251ae50c978d3fffd3a19e057318c05a814951b8abc976c879"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/books/definitions.json"
-hash = "be56fdf41fcb194234ab79668db05d3c4cfffa8925558acdd2845a33a1a2d5b5"
+hash = "15964726c7d9b9c07a324c32ef7708b796400d80c25c119dd842b7ea58af1e99"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/books/skills.json"
-hash = "5cd8774d9c53fe251cda1bb85d32244c2144ae810b7824b2ba65043cbb7f413d"
+hash = "7f257fe054de801254e8e4efeeba3264b249fc654cc827bc9be28acea04c4965"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/farming/category.json"
@@ -15223,11 +16440,11 @@ hash = "f253f8aa8d23e192b293af91b367d720e3519929ba06dbd1d4d68d8d4003c9d1"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/farming/connections.json"
-hash = "d387891017d892b2a11f95512edec435b8bd9295cc14f8dcdc57a6f1410e1a7e"
+hash = "8cb353d06e49e83c8f01f8e9f69da1a2955e6ba9bf2d150bb80bc5bae5393433"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/farming/definitions.json"
-hash = "90c5aa1197e1e04a791e2c468819b7c5ec1a9afbfb0626cd94cf53d71baddf56"
+hash = "764834c8276192b4c71ced20a6d99874c3a831ba8fbea7508eee1438c2cfe639"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/farming/experience.json"
@@ -15235,7 +16452,7 @@ hash = "6885c03fb2e7e7754944a7318b4b6c62f0c164ed91bf89239ff27b988fa26a65"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/farming/skills.json"
-hash = "2be2ea9f403fd01d70c4026141c548c6357c71b3f3fe47043bfa48af67bec683"
+hash = "d7375bf28559c0cfb5d6e7152a4df6b9fde26a14661a985ada947b9e8fd5d2d2"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/fishing/category.json"
@@ -15278,16 +16495,36 @@ file = "kubejs/data/kubejs/puffish_skills/categories/husbandry/skills.json"
 hash = "c53354e3823fe4b69436266d183299bd3a7ed88e2abfa563290f7bcbf94fddbf"
 
 [[files]]
+file = "kubejs/data/kubejs/puffish_skills/categories/mastery/category.json"
+hash = "7387c6de72dab8ce8eef314e2e00b153b8d1210d225126dfbb432d2381c9307e"
+
+[[files]]
+file = "kubejs/data/kubejs/puffish_skills/categories/mastery/connections.json"
+hash = "095a48e588e43e251ae50c978d3fffd3a19e057318c05a814951b8abc976c879"
+
+[[files]]
+file = "kubejs/data/kubejs/puffish_skills/categories/mastery/definitions.json"
+hash = "d100aec84998552d70faf97b5492b0fc946b57f3b4f1dd60c5f4cce03027ceec"
+
+[[files]]
+file = "kubejs/data/kubejs/puffish_skills/categories/mastery/experience.json"
+hash = "b885e352bb314db480a2ec25db3356f431eaa1db2e3cee017e077729efa5749f"
+
+[[files]]
+file = "kubejs/data/kubejs/puffish_skills/categories/mastery/skills.json"
+hash = "3290d05808ced2211d35ab28c0b270015ac53a00cb50ce0488d01ce04876ba15"
+
+[[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/mining/category.json"
 hash = "368ecaed2c77290557e56c176f2a3c025cce78cbbe3e1e5f916d56a09f64ca10"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/mining/connections.json"
-hash = "39dcc067d8acecd27fe5dc79be01bb8c2e789defc41f72a4357b435565d0b489"
+hash = "cb411b1ae9843b75defd46ef02c78d85596617a62a9913f0b3d67a130c954c91"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/mining/definitions.json"
-hash = "bacf536ee4b2ced4de0691c1b82ae21d41df577d1633b8bad5d91c4381ab7415"
+hash = "390ab57f9d915be33e81e92afe360a4cf1ab84558251c91ee444f971330eecc0"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/mining/experience.json"
@@ -15295,7 +16532,7 @@ hash = "6885c03fb2e7e7754944a7318b4b6c62f0c164ed91bf89239ff27b988fa26a65"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/mining/skills.json"
-hash = "526fc7627e0622f151ac2958bd289f8f3a8afe3dd71238414b00552b02d7a3ec"
+hash = "69bf4f85b74cbc55fb38a65ea6058dea77e90a8b12e4fd4f3ece3e39e701c891"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/pokemon/category.json"
@@ -15303,11 +16540,11 @@ hash = "bef9bbd00394197d0dc2cc3346678feb0e0aea9019b526d20632f3ea00a6db87"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/pokemon/connections.json"
-hash = "8242917edc1cc28411831710f2a597ec9b3c01deffeda9c4b3e456e096ce3174"
+hash = "db26003a6c1d0e159a03ad11b6cd665e56b5265a19c63a5a88b618f830327480"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/pokemon/definitions.json"
-hash = "0ad356dc8520720e4b113639d5e253e32465469d3d9d987c1a0cfdd2cc57c801"
+hash = "9b8668464e287ded1cd31910bd2754aa97cb4b3101c9b1bff6c44103b43c49d3"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/pokemon/experience.json"
@@ -15315,11 +16552,15 @@ hash = "6885c03fb2e7e7754944a7318b4b6c62f0c164ed91bf89239ff27b988fa26a65"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/categories/pokemon/skills.json"
-hash = "620b6d4dc5cdb3d23826bec2e11c1ea6db2139a4bc1031685ed42546813b852d"
+hash = "37e4ef8037c95d5f90428a13e3a8607d83c096757124bf1ddaf0da843acb6e21"
 
 [[files]]
 file = "kubejs/data/kubejs/puffish_skills/config.json"
-hash = "02ce9c4c39884a899859cc1b709b83161371b39abb460778b3844c9e0a938ba2"
+hash = "a9291fb40abfe47cc2d8e985a3d5f8627308f74d0f2a4dfb7dff00172b375ed2"
+
+[[files]]
+file = "kubejs/data/kubejs/structure/league.nbt"
+hash = "7a6de1f323a93c84d70a61a5091d2c49bdcee1d09fe69509c3f07f5877d9b2af"
 
 [[files]]
 file = "kubejs/data/kubejs/tags/worldgen/biome/is_skull_cavern.json"
@@ -15526,6 +16767,746 @@ file = "kubejs/data/minecraft/tags/block/moss_replaceable.json"
 hash = "282a98d13a9c979bed64be9c3f2ff9e3571b67b980283109cf967e7e71b9b9f1"
 
 [[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_all_battleground.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_all_champion.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_all_elite_four.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_all_light_of_ruin.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_all_normal.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_all_rival.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_all_team_galactic.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_all_team_rocket.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_all_team_shadow.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_any.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_battleground_alice.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_battleground_benjamin.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_battleground_big_mo.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_battleground_borrius.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_battleground_mel.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_battleground_mirskle.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_battleground_tessy.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_battleground_vega.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_boss_giovanni_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_boss_giovanni_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_boss_giovanni_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_boss_zeph_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_boss_zeph_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_champion_cynthia_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_champion_cynthia_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_champion_cynthia_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_champion_jax.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_champion_terry.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_commander_jupiter_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_commander_mars_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_commander_mars_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_commander_mars_jupiter.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_commander_saturn_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_commander_saturn_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_aaron_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_aaron_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_aaron_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_agatha.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_arabella.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_bertha_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_bertha_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_bertha_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_borrius.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_bruno.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_elias.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_flint_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_flint_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_flint_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_kanto.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_lance.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_lorelei.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_lucian_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_lucian_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_lucian_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_moleman.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_elite_four_penny.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_byron_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_byron_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_candice_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_candice_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_fantina_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_fantina_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_gardenia_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_gardenia_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_maylene_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_maylene_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_roark_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_roark_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_volkner_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_volkner_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_wake_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_gym_leader_wake_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_alice.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_benjamin.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_big_mo.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_blaine.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_brock.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_clair.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_erika.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_galavan.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_giovanni.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_koga.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_lt_surge.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_mel.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_mirskle.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_misty.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_sabrina.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_tessy.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_leader_vega.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_light_of_ruin_admin_ivory_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_light_of_ruin_aklove_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_light_of_ruin_aklove_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_light_of_ruin_aklove_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_light_of_ruin_vega.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_pokemon_trainer_cedric_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_pokemon_trainer_cedric_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_pokemon_trainer_cedric_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_pokemon_trainer_cedric_4.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rival_terry_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rival_terry_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rival_terry_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rival_terry_4.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rival_wayne_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rival_wayne_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rival_wayne_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rival_wayne_4.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rocket_admin_archer_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rocket_admin_archer_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rocket_admin_archer_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rocket_admin_archer_4.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rocket_admin_archer_and_ariana.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rocket_admin_ariana_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rocket_admin_ariana_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_rocket_admin_ariana_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_shadow_admin_ivory_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_shadow_admin_ivory_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_shadow_admin_ivory_grunt.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_shadow_admin_marlon_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_shadow_admin_marlon_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_shadow_admin_marlon_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_shadow_admin_marlon_grunt.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_sucessor_maxima.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_team_galactic_boss_cyrus_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_team_galactic_boss_cyrus_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_title_defense_borrius.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_title_defense_jax.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_title_defense_marlon.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_title_defense_milo.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_title_defense_rival_wayne.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_title_defense_solenk.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_title_defense_zeph.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_trainer_blue.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_trainer_brendan_1.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_trainer_brendan_2.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_trainer_brendan_3.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_trainer_may.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/defeat_trainer_red.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/kill_any.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/advancement/trainers/zoom_graph.json"
+hash = "110e8c3faad5048c322bb483c755686f52b69a318ba0f98643660fc4669b0e55"
+
+[[files]]
+file = "kubejs/data/rctmod/dialogs/trainers/single/cv_blaine.json"
+hash = "dfd94dea8662d25b7e40aa0ddedc17c69d51fd780e5daeafac24337d9177a82a"
+
+[[files]]
+file = "kubejs/data/rctmod/dialogs/trainers/single/cv_brock.json"
+hash = "4eae91992a08bcc695a2f3cff1e27e609f6e9c5e2618d5e4b38f6dd74807297b"
+
+[[files]]
+file = "kubejs/data/rctmod/dialogs/trainers/single/cv_cynthia.json"
+hash = "18107f6ace716c3292287778d4e474519e3513f7e918bd87edef8e63170c4335"
+
+[[files]]
+file = "kubejs/data/rctmod/dialogs/trainers/single/cv_erika.json"
+hash = "c6bdf21da2e94a9cc48e759306c38b1f812aecccdaf634c70cb3db04e1d7239a"
+
+[[files]]
+file = "kubejs/data/rctmod/dialogs/trainers/single/cv_giovanni.json"
+hash = "cf539177355aadd1af8301075b1f3e5f89e560df53b36dc5b287de23d7f84c82"
+
+[[files]]
+file = "kubejs/data/rctmod/dialogs/trainers/single/cv_koga.json"
+hash = "48c517a1bbccb8ebd4384fdfc09f1bf01b44f3b23f6f030f587cd27b2ba22a2b"
+
+[[files]]
+file = "kubejs/data/rctmod/dialogs/trainers/single/cv_misty.json"
+hash = "0f0ef1e00706d8d3dfe3dc858402c2b305a9fdd2eecf17cd72284a1a1879e353"
+
+[[files]]
+file = "kubejs/data/rctmod/dialogs/trainers/single/cv_sabrina.json"
+hash = "3bf418d5b5710c3e131f5497189bfa1bad217618de01f929d5f6eb3750803f45"
+
+[[files]]
+file = "kubejs/data/rctmod/dialogs/trainers/single/cv_surge.json"
+hash = "8b72bf8a2e6297ce0afea969b69a93307f1c45bfea40f2547568dbf9acbdccd7"
+
+[[files]]
+file = "kubejs/data/rctmod/loot_table/trainers/single/cv_blaine.json"
+hash = "dc39d3f66ca3b1e4729c4ad5d4a131488ac48c27028536b4a7310c5c343f443a"
+
+[[files]]
+file = "kubejs/data/rctmod/loot_table/trainers/single/cv_brock.json"
+hash = "dc39d3f66ca3b1e4729c4ad5d4a131488ac48c27028536b4a7310c5c343f443a"
+
+[[files]]
+file = "kubejs/data/rctmod/loot_table/trainers/single/cv_cynthia.json"
+hash = "dc39d3f66ca3b1e4729c4ad5d4a131488ac48c27028536b4a7310c5c343f443a"
+
+[[files]]
+file = "kubejs/data/rctmod/loot_table/trainers/single/cv_erika.json"
+hash = "dc39d3f66ca3b1e4729c4ad5d4a131488ac48c27028536b4a7310c5c343f443a"
+
+[[files]]
+file = "kubejs/data/rctmod/loot_table/trainers/single/cv_giovanni.json"
+hash = "dc39d3f66ca3b1e4729c4ad5d4a131488ac48c27028536b4a7310c5c343f443a"
+
+[[files]]
+file = "kubejs/data/rctmod/loot_table/trainers/single/cv_koga.json"
+hash = "dc39d3f66ca3b1e4729c4ad5d4a131488ac48c27028536b4a7310c5c343f443a"
+
+[[files]]
+file = "kubejs/data/rctmod/loot_table/trainers/single/cv_misty.json"
+hash = "dc39d3f66ca3b1e4729c4ad5d4a131488ac48c27028536b4a7310c5c343f443a"
+
+[[files]]
+file = "kubejs/data/rctmod/loot_table/trainers/single/cv_sabrina.json"
+hash = "dc39d3f66ca3b1e4729c4ad5d4a131488ac48c27028536b4a7310c5c343f443a"
+
+[[files]]
+file = "kubejs/data/rctmod/loot_table/trainers/single/cv_surge.json"
+hash = "dc39d3f66ca3b1e4729c4ad5d4a131488ac48c27028536b4a7310c5c343f443a"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/cv_blaine.json"
+hash = "e25a4c3efacc8f17df80c2f2f688b8e3da8a76472081467b0d1e1de654cc439f"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/cv_brock.json"
+hash = "d2a7ac5535dc50192156ba5833ae6874c658c7d5eea4587becc93e98bc8a1935"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/cv_cynthia.json"
+hash = "79c80a3896be09233b207795bfa334bdf305e4f72af58ae74b4b6431d18b5813"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/cv_erika.json"
+hash = "e2feb282f9b9d40717b0692a1f551f1b0553d2b24221909b621b83719163601c"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/cv_giovanni.json"
+hash = "b2d16dade04960ce8bb90167e4244e419e8d6e2ac4f32202ba5ee324666a2461"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/cv_koga.json"
+hash = "48f68ab0d12669194ea594ba2e6522ebf201e2d4dd2aefd2fd6440122c66cba3"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/cv_misty.json"
+hash = "5eb5de72d22d5b907dee70f96a52ab3860aa9e56461671beb9af2c933e11dcb2"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/cv_sabrina.json"
+hash = "a7e919be7fc03a354bc9d8e5428c1d3f4bc03b422821f27af0bff024365d82f1"
+
+[[files]]
+file = "kubejs/data/rctmod/mobs/trainers/single/cv_surge.json"
+hash = "e5c1c527ca0bad905a124e383e763ad27734bd0ad2a10cf1bafefc2ec06091c9"
+
+[[files]]
+file = "kubejs/data/rctmod/series/cobblevalley.json"
+hash = "03c6a9ee64f08488fafa0bd6fe81fe697c0964bb197690cdbcded5a5719645be"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_blaine.json"
+hash = "a13a3cb603e1db3db4958376a9c3a8149a91238b341a199db5cdd91e2d51311c"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_brock.json"
+hash = "75ed9c190cc121d0acaf16405100e4d243d5cc94d693c99dd418fb084d7e7fbb"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_cynthia.json"
+hash = "b1877ea6042683c23ec13ba9e12a580322c407c43b2a130ddf57ca9486a9f1a0"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_erika.json"
+hash = "8bfd1f92efaa9a1d90f6d9232ddd74e3691fd967891bf2a5b765f541c29f4301"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_giovanni.json"
+hash = "20099d31019d60d030803aaf6a44f21d15d53dd76dc24b239ef7c498088dd1e6"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_koga.json"
+hash = "863bb51de458631e34fed97d4bc479675ef79e3813e6ad31313fe9bb81ceac6c"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_misty.json"
+hash = "cfdaf01a5c2c74062e0b2025c0ff0127da5b5df194c494eed6e09728745f9ec3"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_sabrina.json"
+hash = "4db314184e70dce9e66512398858bcfe80bf5f008a75fc770e26554000c51c4c"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_surge.json"
+hash = "d3d8d11eeb83353014f3ea60c9774a760ef19e743dd5e59c6929dc706bde385b"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_t_blaine.json"
+hash = "2f8b9e2264f911a7f96ea53af06777706c6576ebdfefe7ca8f50697e20124c35"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_t_brock.json"
+hash = "ca8e84da5fad50eee44c76f8b912016a389a11e430b7c9b73cded194ed429447"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_t_cynthia.json"
+hash = "66308c01889089bb496d40ae9725af86983bf1a0a40944b48d559ed504da191d"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_t_erika.json"
+hash = "09f6f87270e035d52b817bd0358f9fdaa3b201df31e040d8425e36e70f52f45b"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_t_giovanni.json"
+hash = "b25a46a7300736ae80d5d9993ef905f349aacebb5d3c3bb9a7d5972743fa0290"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_t_koga.json"
+hash = "313ead2c91c987c5c35508bce8bc1155eeca2e1440365de747136bfcf7da2dec"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_t_misty.json"
+hash = "ddebd6a531e1268d86383ee073912d763edef156bfb49794f3119c4d8ea57580"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_t_sabrina.json"
+hash = "ce4c587a88b67ebbd3bc8260d830c5e251d7efe115cb4911aad57974076d010d"
+
+[[files]]
+file = "kubejs/data/rctmod/trainers/cv_t_surge.json"
+hash = "6977d4dd493091e41f02fa728ce82570c9c131bcae218d9342bc94110574b4ca"
+
+[[files]]
 file = "kubejs/data/sereneseasons/tags/worldgen/biome/infertile_biomes.json"
 hash = "7eb590265169e677920c2728192f97e66559b3dc15bb6383916c8be247cacfe9"
 
@@ -15558,12 +17539,52 @@ file = "kubejs/data/snuffles/tags/item/snuffle_food.json"
 hash = "2ff8df0b4e84a6797521f812f1042a6f6f0d32264f80e5cc4c060e2c1819244f"
 
 [[files]]
+file = "kubejs/data/society_trading/selectors/cv_carpenter.json"
+hash = "c52284bc0ec69f55ccdefff6a6af7820045a6b7716a3eaf3546c0b312065995e"
+
+[[files]]
 file = "kubejs/data/society_trading/shops/book.json"
-hash = "ed0df87b73e8858149cd26ab82be66c4a419c1df9fb040c811c70c88bec76c0a"
+hash = "22627ad7d51423810c049325b49923c577e119dbd404a7b057db505e77c15dce"
+
+[[files]]
+file = "kubejs/data/society_trading/shops/cv_house_barn.json"
+hash = "18cb0eb04d55987f9e4bcd8d5957177605c5859a63e7800de3ba5714e2aa90c6"
+
+[[files]]
+file = "kubejs/data/society_trading/shops/cv_house_coop.json"
+hash = "064533476e622ed73f633ad237708bef4364d93e55cd97999a969c2db89b9101"
+
+[[files]]
+file = "kubejs/data/society_trading/shops/cv_house_deluxe_barn.json"
+hash = "2db8fcfb4c87b3f19de6e6effe7cc531b6b503a9b5d27202d6f56d1749236c81"
+
+[[files]]
+file = "kubejs/data/society_trading/shops/cv_house_greenhouse.json"
+hash = "84831eddca495ccfddd75847811c18979479f2fa0ac5fcc038a2683c79f4d820"
+
+[[files]]
+file = "kubejs/data/society_trading/shops/cv_house_gym.json"
+hash = "9921edb175077b847f71e9d1f1780968f13bc3d5049af54814cf152a117e9f96"
+
+[[files]]
+file = "kubejs/data/society_trading/shops/cv_house_home.json"
+hash = "0bcdc419062d01c10046362ae0187d5d31ba9a62b94093ac491b6163d13000d7"
+
+[[files]]
+file = "kubejs/data/society_trading/shops/cv_house_large_shed.json"
+hash = "1b947c4d8c5e737d26218ce7bbc78c65c17f323d818446aba5adc14b9b01036e"
+
+[[files]]
+file = "kubejs/data/society_trading/shops/cv_house_shed.json"
+hash = "323cbfb8b06675f6e6ae1b4b9c045a419577d928d17d7ff4d682ac572efc5a97"
+
+[[files]]
+file = "kubejs/data/society_trading/shops/cv_house_town.json"
+hash = "1c5a08c5b7b734ef9c87ed72c292533cac8d3435b51954fa6f077818084fb2cf"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/general.json"
-hash = "eff5f7db45314ea16295ae7e325037c83ab4f9fdc57f3de8d726e6f566c79fa1"
+hash = "d20391fdc89df298ccd3bba78c4d930cff3c54e7a76b80cf040842f19fceb105"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/pokemon.json"
@@ -15602,6 +17623,18 @@ file = "kubejs/data/unusualfishmod/loot_table/entities/trumpet_squid.json"
 hash = "6ebfa3f6216f9f5cece18976eab2ae6205ba4f49edeeb838e2221568dec19d95"
 
 [[files]]
+file = "kubejs/gym_credits.txt"
+hash = "daf3a4f93614e834d88ddc48b50436d4a4b1ad0b1f8d1ee3113ac403e8c4390e"
+
+[[files]]
+file = "kubejs/house_LICENSE_GPL3.txt"
+hash = "6e576912875427b7c73f098a6e63c22baad552d92ed3866fe4a36bf05ffe0bbb"
+
+[[files]]
+file = "kubejs/house_credits.txt"
+hash = "b47bd983f1aed29ad9f108aadbacdaa484d38d89f43cd6c880006c1ff387503e"
+
+[[files]]
 file = "kubejs/korean_LICENSE_GPL3.txt"
 hash = "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
 
@@ -15615,11 +17648,11 @@ hash = "4649a5ae0770d1bae0171813e94750046a9f935bd73f24c329bb8b2f170ecd93"
 
 [[files]]
 file = "kubejs/server_scripts/animals.js"
-hash = "d7d6d513cc389cc3ba54f5f81d6d0e76dde70b73ad7fad3098b444a2bce6b6be"
+hash = "65d211a2363fe18f2676f4cf5e30271c99270f4c14a7cbb7c7d39ca7c7861edd"
 
 [[files]]
 file = "kubejs/server_scripts/automation.js"
-hash = "99cd24527d16f25609fff03b732f0f9788698b7d7d79d70c7c39d3c055627ff4"
+hash = "87b555da7814c16a0d152c19bc8003fdf38b1f5a4255e343b1cd2a3a20f08883"
 
 [[files]]
 file = "kubejs/server_scripts/balloon.js"
@@ -15630,16 +17663,24 @@ file = "kubejs/server_scripts/books.js"
 hash = "cb262917cc0bfa64ceda72da0f44de52da3e808a83f085e292ae54794a9c79af"
 
 [[files]]
+file = "kubejs/server_scripts/cosmetics.js"
+hash = "8451a32bb56d45b91f791059fa42d8c707af6991d5d17ca4094f9f2d9e7247fb"
+
+[[files]]
 file = "kubejs/server_scripts/create_addons.js"
 hash = "43f2fd0451d5fcdd58dd9a74618c6830e0d8b07fbd4cf8d691972ac153f20057"
 
 [[files]]
+file = "kubejs/server_scripts/gym.js"
+hash = "044b4beeb6a935273a3294700861d69977d35b42353fe11c6f4cc30fc74ebfaa"
+
+[[files]]
 file = "kubejs/server_scripts/machines.js"
-hash = "aff83f6e22210831d8fd232d6d4e5548401bc1acbfa18ae44f1688b09cec273c"
+hash = "1978a6d23636286c13ae17b95029b618204926a7f11d651d8f179f7b731fc97e"
 
 [[files]]
 file = "kubejs/server_scripts/merchants.js"
-hash = "d698a9b8036c4bab9b39acf30ca2d26f1ed862480eabc9d3f6251cbc82ca3638"
+hash = "9a802f4be8b12ad478c0f47539162918cac2d93e107a6a4d0b982fa802ed7d29"
 
 [[files]]
 file = "kubejs/server_scripts/peaceful_surface.js"
@@ -15650,20 +17691,28 @@ file = "kubejs/server_scripts/pond.js"
 hash = "c275ebb7e5d2bd0d22740753eae42be3e83591407cb2030b7e65ce69be6b1559"
 
 [[files]]
+file = "kubejs/server_scripts/prizes.js"
+hash = "6ac9881d2f79f126e3a9cfaad93cd686b2e27c0d5ccda8f290fdab4197023443"
+
+[[files]]
 file = "kubejs/server_scripts/quest_book.js"
 hash = "0f6a9b23935f1ed20d0b2e61a29d10f7b8411c951b57896efdff6a4564593f7f"
 
 [[files]]
 file = "kubejs/server_scripts/shipping_bin.js"
-hash = "9c3cd769a8b07074429873e729c2bbe00d338fe5eb064a4eeadb564c1d402ec8"
+hash = "87c666a249075589f84df82b819126e2ad4878e4904c736b559fbe8d0f3a224a"
 
 [[files]]
 file = "kubejs/server_scripts/skills.js"
-hash = "205b8d31db94aac20be944f68e532836b9a3dac3ebd8ca4b2fdc0b228c2da633"
+hash = "d628d3222e9f46efd94cc709427cc5b2b660c265d605b22b49b051af52b5dc1a"
 
 [[files]]
 file = "kubejs/server_scripts/skull_mine.js"
-hash = "04aeeef9f3e357a70e12875e12e0ad45293b50cbe2bf4a1df2e82775589afe31"
+hash = "f0e22fa35ee9b7429360d288ac2605a639f1855844447c18cd4e875ec30b1c13"
+
+[[files]]
+file = "kubejs/server_scripts/tower.js"
+hash = "d49b6174d4f68d2ccef6c3b2614d1499bc6c8b74b38ab8611ea08901309c1da6"
 
 [[files]]
 file = "kubejs/startup_scripts/animals.js"
@@ -15675,11 +17724,23 @@ hash = "14494dfb8c2d06f229303b74b4582045558ee62bef225f15434994d1a2ca4dc5"
 
 [[files]]
 file = "kubejs/startup_scripts/books.js"
-hash = "d720be62c00b4ad221c84234c46e7c14ff2eb445dba6047224ec329ab725203e"
+hash = "ddea2e6fbe2f9ac8da3815b78b093980711aa872eda12364ea9135f078a89499"
+
+[[files]]
+file = "kubejs/startup_scripts/cosmetics.js"
+hash = "e4702d5e20813a48ea8fa5041ce83f002b435da1f10ce49d4b685e0f5bc001b4"
 
 [[files]]
 file = "kubejs/startup_scripts/farm.js"
 hash = "82de864255141d4fdc1138fb9bc8b974f66fdddef6d6fbaf4fa68a8decd382e6"
+
+[[files]]
+file = "kubejs/startup_scripts/gym.js"
+hash = "2e744323f4736a650695a38e2a9ca0dd9dce1ed197381f84f05a34902a658990"
+
+[[files]]
+file = "kubejs/startup_scripts/gym_data.js"
+hash = "b12b6ec44fb84a6cff644a37dfb61496d6c2fa0b2f9a0124e19319aeb025a442"
 
 [[files]]
 file = "kubejs/startup_scripts/machines.js"
@@ -15695,7 +17756,7 @@ hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
 file = "kubejs/startup_scripts/merchants.js"
-hash = "e88712bb72408c27f3eb56b5dba6ddaffbe775bd6c1135a539f2786186c11a20"
+hash = "1b76408ce684ed800b9118f4c33c9bc18a75c3a1e2d260a56d01d51fc9ca5890"
 
 [[files]]
 file = "kubejs/startup_scripts/mine_bonus.js"
@@ -15714,6 +17775,10 @@ file = "kubejs/startup_scripts/pond_data.js"
 hash = "1c04903232e1114cca4b6595c585f05ea7475f8892324b9da7594c6a10070036"
 
 [[files]]
+file = "kubejs/startup_scripts/prizes.js"
+hash = "37baeb27c03fca538a1c228699ed58c0571dbfcad7589e04dc845a237f7ce371"
+
+[[files]]
 file = "kubejs/startup_scripts/recall_fix.js"
 hash = "fea45a6972c1a701b551516fcdf4dc6586bcd2ccce7798d1072406bc6254704c"
 
@@ -15727,15 +17792,23 @@ hash = "6b9a8c13339c0fc8b9e7df911c29bff9f805017668d1094b89dbb4465a8410a0"
 
 [[files]]
 file = "kubejs/startup_scripts/skill_effects.js"
-hash = "9c5f70c5368c2fc7e74e8c2512bb96e2deceb5242838df587b46869745517897"
+hash = "0795cb6c718abc6a39b6f3428d1f401249e750e710921e45cd27543b9b37849d"
 
 [[files]]
 file = "kubejs/startup_scripts/skills.js"
-hash = "d17b88c255ce283c946365606ad6e42fe6e164c20096e6ae06201d5b9180f974"
+hash = "4be890b1c2a4c2172a51cf24cc4f2a628ef7bb41985466c7b7cb003939319c38"
 
 [[files]]
 file = "kubejs/startup_scripts/skull_mine.js"
 hash = "b74f0f1b9326b1b8021c7b3c8fd0d5e8e9dc833053a6a70ca635bce7a9580991"
+
+[[files]]
+file = "kubejs/startup_scripts/tower.js"
+hash = "e3c9ea268d8a618d641c7e6ed1087c24fcdf682fe3a19b4bfabc43682139f48d"
+
+[[files]]
+file = "kubejs/startup_scripts/tower_data.js"
+hash = "e19419bb3ee2ad77f67cf665c73808c916eb967e23eda69b90c73ef32d723b34"
 
 [[files]]
 file = "mods/additional-attributes.pw.toml"
@@ -15936,6 +18009,11 @@ hash = "503569d1bccf50d580e517550e8f66574d881deac197f30fedb0a18ebb5d3ff4"
 metafile = true
 
 [[files]]
+file = "mods/cobblefurnies.pw.toml"
+hash = "6beb1d27bf94f370291a868c5c5470eb6aaab5f9990ce5d66f3eba0ea4a3fec8"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-fight-or-flight-reborn.pw.toml"
 hash = "06fcafcc6991a8758ee4e11ce9b5d009c9bab9241486fd06d601c182311901ea"
 metafile = true
@@ -16055,6 +18133,10 @@ hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
 metafile = true
 
 [[files]]
+file = "mods/cvlook-1.0.0.jar"
+hash = "978c1a4a197addfc45e54a8ad1b933c4f7832bab842d4323a048243d3a116d5d"
+
+[[files]]
 file = "mods/daily-weather.pw.toml"
 hash = "ea2be22c7a5f60ab63bfe5e93d18bcf87a5c4491ab88e41f825e38feab80b058"
 metafile = true
@@ -16062,6 +18144,11 @@ metafile = true
 [[files]]
 file = "mods/data-anchor.pw.toml"
 hash = "d025359648bc99d4eec57a159fe07ba3638c519a7b568b414041fe15fb196066"
+metafile = true
+
+[[files]]
+file = "mods/decorative-blocks-reborn.pw.toml"
+hash = "6b33a7af77a80a7591e0bf90ada30f2fcce498c4e9c459d0a34dfdf726a49b36"
 metafile = true
 
 [[files]]
@@ -16580,6 +18667,11 @@ hash = "d4e16723a495a6bd8d21c8acd74b5a36cda500d0ef587a7b18b8cad90a5651a0"
 metafile = true
 
 [[files]]
+file = "mods/portable-blueprints.pw.toml"
+hash = "b53df874db18f7f7a087ea2a69cc25f57bf92a91b54e62517675dbaa55729e93"
+metafile = true
+
+[[files]]
 file = "mods/presence-footsteps.pw.toml"
 hash = "db8bb03838eab44aed234bf2e978bf1421c19bb91975471497a49a0be253b3f1"
 metafile = true
@@ -16602,6 +18694,16 @@ metafile = true
 [[files]]
 file = "mods/quark.pw.toml"
 hash = "d132ec4799c929466c439349bdbbefcda8fcd75cc2f67c430b87a604ccbcfa42"
+metafile = true
+
+[[files]]
+file = "mods/rctapi.pw.toml"
+hash = "4ac89f2474b142c47025cce9795bd459e47a2c403c1290cea4e5ac7287652815"
+metafile = true
+
+[[files]]
+file = "mods/rctmod.pw.toml"
+hash = "6e7c889a77e6b8fdee92bc90be6a2d0bd902250ea23ac9122c3d538abb6080af"
 metafile = true
 
 [[files]]
@@ -16687,6 +18789,11 @@ metafile = true
 [[files]]
 file = "mods/small-ships.pw.toml"
 hash = "921d02a072ec9644b1557eece1a090f0be59fae479e652b1ba9c5cd16afba8f7"
+metafile = true
+
+[[files]]
+file = "mods/smoothplayeranimations.pw.toml"
+hash = "f45ea4ec9c5cfabc8757c8e00f85537dbc27d67f0a83d2e62879b9453e262e7d"
 metafile = true
 
 [[files]]

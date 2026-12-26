@@ -124,8 +124,8 @@
 				item: { count: 1, id: "minecraft:wheat" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["15C0F923EC4FE46F"]
@@ -144,8 +144,8 @@
 				item: { count: 1, id: "kubejs:shipping_bin" }
 				type: "item"
 			}]
-			x: 7.5d
-			y: 0.0d
+			x: 1.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["5E903400A584018E"]
@@ -164,7 +164,7 @@
 				item: { count: 1, id: "numismatics:spur" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 3.0d
 			y: 1.5d
 		}
 		{
@@ -185,7 +185,7 @@
 				id: "66F9A4D30A58D0B5"
 				type: "advancement"
 			}]
-			x: 1.5d
+			x: 4.5d
 			y: 1.5d
 		}
 	]

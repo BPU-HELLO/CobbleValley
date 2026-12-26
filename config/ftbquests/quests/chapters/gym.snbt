@@ -1,0 +1,173 @@
+{
+	id: "4B7AC07FD120F64B"
+	group: ""
+	order_index: 13
+	filename: "gym"
+	icon: { count: 1, id: "kubejs:badge_brock" }
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5A3A843CCD84914B"
+			x: 0d
+			y: 0d
+			icon: { count: 1, id: "kubejs:gym_letter_brock" }
+			dependencies: ["25B9F1FC6DED0FE4"]
+			tasks: [{ id: "7D6A855AF56471DB", type: "checkmark" }]
+			rewards: [{ id: "783972B6ED2FCBD6", type: "item", item: { count: 1, id: "kubejs:gym_letter_brock" } }]
+		}
+		{
+			id: "6D4B13919A5F6013"
+			x: 2d
+			y: 0d
+			icon: { count: 1, id: "kubejs:badge_brock" }
+			dependencies: ["5A3A843CCD84914B"]
+			tasks: [{ id: "6AE7925A76ABF06E", type: "gamestage", stage: "cv_badge_brock" }]
+			rewards: [{ id: "2B03B00476440B33", type: "choice", table_id: 2571168506075833232L }]
+		}
+		{
+			id: "0663F540CB165E49"
+			x: 5d
+			y: 0d
+			icon: { count: 1, id: "kubejs:gym_letter_misty" }
+			dependencies: ["5B23633BA622534D", "6D4B13919A5F6013"]
+			tasks: [{ id: "64586D1A7FB59099", type: "checkmark" }]
+			rewards: [{ id: "0FC79D53A51F3BE5", type: "item", item: { count: 1, id: "kubejs:gym_letter_misty" } }]
+		}
+		{
+			id: "7A0564F08778E235"
+			x: 7d
+			y: 0d
+			icon: { count: 1, id: "kubejs:badge_misty" }
+			dependencies: ["0663F540CB165E49"]
+			tasks: [{ id: "783D3E2CB06B99F8", type: "gamestage", stage: "cv_badge_misty" }]
+			rewards: [{ id: "06E7B691B2A14301", type: "choice", table_id: 2571168506075833232L }]
+		}
+		{
+			id: "288C6EA858C9FD70"
+			x: 0d
+			y: 2d
+			icon: { count: 1, id: "kubejs:gym_letter_surge" }
+			dependencies: ["48CCC225467E5EA2", "7A0564F08778E235"]
+			tasks: [{ id: "1352FEDFA370EBD4", type: "checkmark" }]
+			rewards: [{ id: "5CA2C0A7F3CE57F2", type: "item", item: { count: 1, id: "kubejs:gym_letter_surge" } }]
+		}
+		{
+			id: "557C330F20887AF7"
+			x: 2d
+			y: 2d
+			icon: { count: 1, id: "kubejs:badge_surge" }
+			dependencies: ["288C6EA858C9FD70"]
+			tasks: [{ id: "36A5756D56915A59", type: "gamestage", stage: "cv_badge_surge" }]
+			rewards: [{ id: "2CC0AA7419225D88", type: "choice", table_id: 2571168506075833232L }]
+		}
+		{
+			id: "1A55956E1ADD0989"
+			x: 5d
+			y: 2d
+			icon: { count: 1, id: "kubejs:gym_letter_erika" }
+			dependencies: ["468A20450E7968D4", "557C330F20887AF7"]
+			tasks: [{ id: "735ADB5910971793", type: "checkmark" }]
+			rewards: [{ id: "0CB510011DA19DA2", type: "item", item: { count: 1, id: "kubejs:gym_letter_erika" } }]
+		}
+		{
+			id: "50CC6F9497479A88"
+			x: 7d
+			y: 2d
+			icon: { count: 1, id: "kubejs:badge_erika" }
+			dependencies: ["1A55956E1ADD0989"]
+			tasks: [{ id: "2D6158B9EA77E851", type: "gamestage", stage: "cv_badge_erika" }]
+			rewards: [{ id: "29B94C4D196ED46E", type: "choice", table_id: 2571168506075833232L }]
+		}
+		{
+			id: "3CBD572A553D9072"
+			x: 0d
+			y: 4d
+			icon: { count: 1, id: "kubejs:gym_letter_koga" }
+			dependencies: ["0E6FF00749BACB61", "50CC6F9497479A88"]
+			tasks: [{ id: "2D4621F7A20F12CC", type: "checkmark" }]
+			rewards: [{ id: "35604D9E8DE292BB", type: "item", item: { count: 1, id: "kubejs:gym_letter_koga" } }]
+		}
+		{
+			id: "7E4605E7E05EFB58"
+			x: 2d
+			y: 4d
+			icon: { count: 1, id: "kubejs:badge_koga" }
+			dependencies: ["3CBD572A553D9072"]
+			tasks: [{ id: "18C13B86D7DC5274", type: "gamestage", stage: "cv_badge_koga" }]
+			rewards: [{ id: "1FC3C88012EB3673", type: "choice", table_id: 2571168506075833232L }]
+		}
+		{
+			id: "21024FFC0056F7A9"
+			x: 5d
+			y: 4d
+			icon: { count: 1, id: "kubejs:gym_letter_sabrina" }
+			dependencies: ["3432C97CE05B9D9D", "7E4605E7E05EFB58"]
+			tasks: [{ id: "07807755A3B0AEE4", type: "checkmark" }]
+			rewards: [{ id: "5E6C95A4D0A84FC3", type: "item", item: { count: 1, id: "kubejs:gym_letter_sabrina" } }]
+		}
+		{
+			id: "36E927501BDCB30C"
+			x: 7d
+			y: 4d
+			icon: { count: 1, id: "kubejs:badge_sabrina" }
+			dependencies: ["21024FFC0056F7A9"]
+			tasks: [{ id: "4A6413900201488B", type: "gamestage", stage: "cv_badge_sabrina" }]
+			rewards: [{ id: "69BF47071D708D2E", type: "choice", table_id: 2571168506075833232L }]
+		}
+		{
+			id: "02A8F8ABFDD7D452"
+			x: 0d
+			y: 6d
+			icon: { count: 1, id: "kubejs:gym_letter_blaine" }
+			dependencies: ["2DFF06D8F28DECA1", "36E927501BDCB30C"]
+			tasks: [{ id: "504C3CB6BC5AE404", type: "checkmark" }]
+			rewards: [{ id: "2803230592223A7E", type: "item", item: { count: 1, id: "kubejs:gym_letter_blaine" } }]
+		}
+		{
+			id: "3BB7CA7FDB4303D1"
+			x: 2d
+			y: 6d
+			icon: { count: 1, id: "kubejs:badge_blaine" }
+			dependencies: ["02A8F8ABFDD7D452"]
+			tasks: [{ id: "3EDE9CA334AE1A73", type: "gamestage", stage: "cv_badge_blaine" }]
+			rewards: [{ id: "3D8DFCBCA72AD2C7", type: "choice", table_id: 2571168506075833232L }]
+		}
+		{
+			id: "76CE47E439EC4E83"
+			x: 5d
+			y: 6d
+			icon: { count: 1, id: "kubejs:gym_letter_giovanni" }
+			dependencies: ["1013681C99C0D5DE", "3BB7CA7FDB4303D1"]
+			tasks: [{ id: "754BC13A8420DD0F", type: "checkmark" }]
+			rewards: [{ id: "66F4CA3988976E6C", type: "item", item: { count: 1, id: "kubejs:gym_letter_giovanni" } }]
+		}
+		{
+			id: "2584D6E3E9E65EC0"
+			x: 7d
+			y: 6d
+			icon: { count: 1, id: "kubejs:badge_giovanni" }
+			dependencies: ["76CE47E439EC4E83"]
+			tasks: [{ id: "2C468826DA5C6A40", type: "gamestage", stage: "cv_badge_giovanni" }]
+			rewards: [{ id: "2414A2B4AF7CE11E", type: "choice", table_id: 2571168506075833232L }]
+		}
+		{
+			id: "351A8EE51107AB06"
+			x: 2.5d
+			y: 8.5d
+			icon: { count: 1, id: "kubejs:gym_letter_cynthia" }
+			dependencies: ["2584D6E3E9E65EC0"]
+			tasks: [{ id: "5E945774128D9D95", type: "checkmark" }]
+			rewards: [{ id: "627CAC1604AF2B72", type: "item", item: { count: 1, id: "kubejs:gym_letter_cynthia" } }]
+		}
+		{
+			id: "470038D36D538D36"
+			x: 4.5d
+			y: 8.5d
+			icon: { count: 1, id: "kubejs:badge_cynthia" }
+			dependencies: ["351A8EE51107AB06"]
+			tasks: [{ id: "556977F166539B59", type: "gamestage", stage: "cv_badge_cynthia" }]
+			rewards: [{ id: "776D7B53BEE23B0F", type: "random", table_id: 81779189394383980L }, { id: "37935D752EBFF896", type: "random", table_id: 81779189394383980L }]
+		}
+	]
+}

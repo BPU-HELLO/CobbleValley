@@ -1,0 +1,38 @@
+{
+ "ma_farming": {
+  "definition": "ma_farming",
+  "x": -160,
+  "y": 0,
+  "root": true
+ },
+ "ma_husbandry": {
+  "definition": "ma_husbandry",
+  "x": -96,
+  "y": 0,
+  "root": true
+ },
+ "ma_mining": {
+  "definition": "ma_mining",
+  "x": -32,
+  "y": 0,
+  "root": true
+ },
+ "ma_fishing": {
+  "definition": "ma_fishing",
+  "x": 32,
+  "y": 0,
+  "root": true
+ },
+ "ma_adventuring": {
+  "definition": "ma_adventuring",
+  "x": 96,
+  "y": 0,
+  "root": true
+ },
+ "ma_pokemon": {
+  "definition": "ma_pokemon",
+  "x": 160,
+  "y": 0,
+  "root": true
+ }
+}

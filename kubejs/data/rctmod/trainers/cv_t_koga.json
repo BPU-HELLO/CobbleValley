@@ -1,0 +1,141 @@
+{
+ "name": "관장 독수",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.05
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 0
+ },
+ "bag": [],
+ "team": [
+  {
+   "species": "skuntank",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "toxic",
+    "dig",
+    "suckerpunch",
+    "explosion"
+   ],
+   "ability": "aftermath",
+   "gender": "MALE"
+  },
+  {
+   "species": "toxicroak",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "swagger",
+    "xscissor",
+    "crosschop",
+    "gunkshot"
+   ],
+   "ability": "dryskin",
+   "gender": "MALE"
+  },
+  {
+   "species": "weezing",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "sludgebomb",
+    "painsplit",
+    "flamethrower",
+    "willowisp"
+   ],
+   "ability": "levitate",
+   "gender": "MALE",
+   "heldItem": [
+    "cobblemon:leftovers"
+   ]
+  },
+  {
+   "species": "muk",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "minimize",
+    "screech",
+    "swagger",
+    "toxic"
+   ],
+   "ability": "stickyhold",
+   "gender": "MALE",
+   "heldItem": [
+    "cobblemon:black_sludge"
+   ]
+  },
+  {
+   "species": "venomoth",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "batonpass",
+    "doubleteam",
+    "silverwind",
+    "psychic"
+   ],
+   "ability": "tintedlens",
+   "gender": "MALE"
+  },
+  {
+   "species": "crobat",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "fly",
+    "crosspoison",
+    "meanlook",
+    "toxic"
+   ],
+   "ability": "innerfocus",
+   "gender": "MALE"
+  }
+ ]
+}

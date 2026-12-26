@@ -1,0 +1,92 @@
+{
+ "name": "관장 독수",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.15
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 2
+ },
+ "bag": [
+  {
+   "item": "cobblemon:super_potion",
+   "quantity": 1
+  }
+ ],
+ "team": [
+  {
+   "species": "koffing",
+   "level": 37,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "tackle",
+    "smog",
+    "sludge",
+    "smokescreen"
+   ]
+  },
+  {
+   "species": "muk",
+   "level": 39,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "disable",
+    "poisongas",
+    "minimize",
+    "sludge"
+   ]
+  },
+  {
+   "species": "koffing",
+   "level": 37,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "tackle",
+    "smog",
+    "sludge",
+    "smokescreen"
+   ]
+  },
+  {
+   "species": "weezing",
+   "level": 43,
+   "ivs": {
+    "hp": 15,
+    "atk": 15,
+    "def": 15,
+    "spa": 15,
+    "spd": 15,
+    "spe": 15
+   },
+   "moveset": [
+    "smog",
+    "sludge",
+    "toxic",
+    "selfdestruct"
+   ]
+  }
+ ]
+}

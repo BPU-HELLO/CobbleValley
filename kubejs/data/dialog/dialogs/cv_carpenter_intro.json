@@ -1,0 +1,65 @@
+{
+ "id": "cv_carpenter_intro",
+ "title": "토비",
+ "description": "첫인사",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "토비"
+   },
+   "text": [
+    {
+     "text": "어이, 반갑다 @i! 난 토비, 집 짓는 게 천직인 목수야."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_carpenter.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "토비"
+   },
+   "text": [
+    {
+     "text": "나한테 도면을 사서 빈 땅에 대고 쓰면 집 한 채가 뚝딱 올라가. 재료는 도면값에 다 들어 있어."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_carpenter.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "speaker": {
+    "text": "토비"
+   },
+   "text": [
+    {
+     "text": "헛간도 온실도 마녀의 집도 있으니까, 그림 보고 마음에 드는 걸로 골라 봐."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_carpenter.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

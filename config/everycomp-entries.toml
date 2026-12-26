@@ -171,6 +171,12 @@
 		[entries.wood_type.twigs]
 			table = true
 
+		[entries.wood_type.decorative_blocks]
+			beam = true
+			support = true
+			seat = true
+			palisade = true
+
 		[entries.leaves_type.quark]
 			hedge = true
 			leaf_carpet = true

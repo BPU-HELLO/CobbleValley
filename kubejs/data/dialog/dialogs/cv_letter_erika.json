@@ -1,0 +1,46 @@
+{
+ "id": "cv_letter_erika",
+ "title": "민화",
+ "description": "도전장",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "민화"
+   },
+   "text": [
+    {
+     "text": "안녕하세요, @i 님. 풀 타입 관장 민화예요. 정성껏 기른 포도로 술을 빚으신다고 들었어요. 향기가 여기까지 오네요."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_erika.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "민화"
+   },
+   "text": [
+    {
+     "text": "저도 꽃과 풀을 돌보며 지낸답니다. 체육관에서 만나면 제 포켓몬들을 소개해 드릴게요."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_erika.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

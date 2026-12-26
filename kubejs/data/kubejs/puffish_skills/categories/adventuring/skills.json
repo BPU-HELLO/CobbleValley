@@ -142,5 +142,17 @@
   "x": 352,
   "y": 128,
   "root": false
+ },
+ "ad_a6": {
+  "definition": "ad_a6",
+  "x": 32,
+  "y": -160,
+  "root": false
+ },
+ "ad_b6": {
+  "definition": "ad_b6",
+  "x": 32,
+  "y": 160,
+  "root": false
  }
 }

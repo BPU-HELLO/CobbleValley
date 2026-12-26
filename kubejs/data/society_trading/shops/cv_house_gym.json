@@ -1,0 +1,180 @@
+{
+ "shop_id": "cv_house_gym",
+ "name": "체육관",
+ "appearance": {
+  "texture": "dialog:textures/portraits/cv_carpenter",
+  "display_type": "image"
+ },
+ "hidden_from_selector": true,
+ "hidden_from_auto_trader": true,
+ "trades": [
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"웅 체육관\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:26,nome:\"웅 체육관\",owner:\"worn\",owner_name:\"JayOnline\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"웅 체육관 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_gym_brock",
+   "stage_required": "cv_letter_brock",
+   "unlock_description": "웅 관장의 도전장을 받으면 살 수 있어요",
+   "image": "kubejs:textures/gui/house/gym_brock",
+   "image_description": "웅 체육관 (25×26칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"이슬 체육관\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:26,nome:\"이슬 체육관\",owner:\"worn\",owner_name:\"JayOnline\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"이슬 체육관 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_gym_misty",
+   "stage_required": "cv_letter_misty",
+   "unlock_description": "이슬 관장의 도전장을 받으면 살 수 있어요",
+   "image": "kubejs:textures/gui/house/gym_misty",
+   "image_description": "이슬 체육관 (25×26칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"마티스 체육관\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:26,nome:\"마티스 체육관\",owner:\"worn\",owner_name:\"JayOnline\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"마티스 체육관 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_gym_surge",
+   "stage_required": "cv_letter_surge",
+   "unlock_description": "마티스 관장의 도전장을 받으면 살 수 있어요",
+   "image": "kubejs:textures/gui/house/gym_surge",
+   "image_description": "마티스 체육관 (25×26칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"민화 체육관\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:26,nome:\"민화 체육관\",owner:\"worn\",owner_name:\"JayOnline\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"민화 체육관 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_gym_erika",
+   "stage_required": "cv_letter_erika",
+   "unlock_description": "민화 관장의 도전장을 받으면 살 수 있어요",
+   "image": "kubejs:textures/gui/house/gym_erika",
+   "image_description": "민화 체육관 (25×26칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"독수 체육관\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:26,nome:\"독수 체육관\",owner:\"worn\",owner_name:\"JayOnline\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"독수 체육관 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_gym_koga",
+   "stage_required": "cv_letter_koga",
+   "unlock_description": "독수 관장의 도전장을 받으면 살 수 있어요",
+   "image": "kubejs:textures/gui/house/gym_koga",
+   "image_description": "독수 체육관 (25×26칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"초련 체육관\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:26,nome:\"초련 체육관\",owner:\"worn\",owner_name:\"JayOnline\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"초련 체육관 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_gym_sabrina",
+   "stage_required": "cv_letter_sabrina",
+   "unlock_description": "초련 관장의 도전장을 받으면 살 수 있어요",
+   "image": "kubejs:textures/gui/house/gym_sabrina",
+   "image_description": "초련 체육관 (25×26칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"강연 체육관\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:26,nome:\"강연 체육관\",owner:\"worn\",owner_name:\"JayOnline\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"강연 체육관 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_gym_blaine",
+   "stage_required": "cv_letter_blaine",
+   "unlock_description": "강연 관장의 도전장을 받으면 살 수 있어요",
+   "image": "kubejs:textures/gui/house/gym_blaine",
+   "image_description": "강연 체육관 (25×26칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 3
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"비주기 체육관\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:25,lunghezzaZ:26,nome:\"비주기 체육관\",owner:\"worn\",owner_name:\"JayOnline\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"비주기 체육관 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 12288,
+   "trade_id": "cv_house_gym_giovanni",
+   "stage_required": "cv_letter_giovanni",
+   "unlock_description": "비주기 관장의 도전장을 받으면 살 수 있어요",
+   "image": "kubejs:textures/gui/house/gym_giovanni",
+   "image_description": "비주기 체육관 (25×26칸)"
+  }
+ ]
+}

@@ -249,5 +249,280 @@
     }
    }
   ]
+ },
+ "bo_pickle": {
+  "title": "절임의 비밀",
+  "description": "절임통으로 만든 과일·채소 절임 출하 가격 +100%\n책 상인: 20썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_pickle"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_pickle",
+     "lock_command": "kubejs stages remove @s cv_sk_book_pickle"
+    }
+   }
+  ]
+ },
+ "bo_syrup": {
+  "title": "시럽 이야기",
+  "description": "수액 채취기에서 직접 꺼내면 두 배로 나와요.\n책 상인: 12썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_syrup"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_syrup",
+     "lock_command": "kubejs stages remove @s cv_sk_book_syrup"
+    }
+   }
+  ]
+ },
+ "bo_pat": {
+  "title": "쓰다듬기 백과",
+  "description": "동물을 쓰다듬을 때 오르는 호감도가 1.5배예요.\n책 상인: 8썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_pat"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_pat",
+     "lock_command": "kubejs stages remove @s cv_sk_book_pat"
+    }
+   }
+  ]
+ },
+ "bo_name": {
+  "title": "이름 짓는 법",
+  "description": "이름표를 처음 달아 주면 호감도가 1칸 올라요.\n책 상인: 4썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_name"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_name",
+     "lock_command": "kubejs stages remove @s cv_sk_book_name"
+    }
+   }
+  ]
+ },
+ "bo_hopper": {
+  "title": "장인 호퍼 설명서",
+  "description": "장인 호퍼가 25% 확률로 레드스톤을 안 써요.\n책 상인: 4썬",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_hopper"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_hopper",
+     "lock_command": "kubejs stages remove @s cv_sk_book_hopper"
+    }
+   }
+  ]
+ },
+ "bo_soil": {
+  "title": "땅의 품질",
+  "description": "작물에 붙은 별의 가격 보너스가 두 배예요.\n책 상인: 24썬 (농사 마스터리 필요)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_soil"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_soil",
+     "lock_command": "kubejs stages remove @s cv_sk_book_soil"
+    }
+   }
+  ]
+ },
+ "bo_ranch": {
+  "title": "목장의 하루",
+  "description": "우유와 동물 특산물이 20% 확률로 하나 더 나와요.\n책 상인: 24썬 (목축 마스터리 필요)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_ranch"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_ranch",
+     "lock_command": "kubejs stages remove @s cv_sk_book_ranch"
+    }
+   }
+  ]
+ },
+ "bo_gems": {
+  "title": "보석 감정법",
+  "description": "광물·보석 출하 가격 +25%\n(채광 스킬과 함께 적용돼요)\n책 상인: 24썬 (채광 마스터리 필요)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_gems"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_gems",
+     "lock_command": "kubejs stages remove @s cv_sk_book_gems"
+    }
+   }
+  ]
+ },
+ "bo_roe": {
+  "title": "어란 미식 수첩",
+  "description": "어란과 숙성 어란 출하 가격 +50%\n책 상인: 24썬 (낚시 마스터리 필요)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_roe"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_roe",
+     "lock_command": "kubejs stages remove @s cv_sk_book_roe"
+    }
+   }
+  ]
+ },
+ "bo_red": {
+  "title": "적과 흑",
+  "description": "보물 상자에서 스킬과 마스터리로 얻는 물건이 두 배예요.\n책 상인: 24썬 (탐험 마스터리 필요)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_red"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_red",
+     "lock_command": "kubejs stages remove @s cv_sk_book_red"
+    }
+   }
+  ]
+ },
+ "bo_shinydex": {
+  "title": "반짝이는 별 도감",
+  "description": "포켓몬을 잡으면 5% 확률로 이상한사탕을 얻어요.\n책 상인: 24썬 (포켓몬 마스터리 필요)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "kubejs:book_shinydex"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_book_shinydex",
+     "lock_command": "kubejs stages remove @s cv_sk_book_shinydex"
+    }
+   }
+  ]
  }
 }

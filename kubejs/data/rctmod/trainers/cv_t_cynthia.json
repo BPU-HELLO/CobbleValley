@@ -1,0 +1,147 @@
+{
+ "name": "챔피언 난천",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.05
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 0
+ },
+ "bag": [],
+ "team": [
+  {
+   "species": "garchomp",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "outrage",
+    "earthquake",
+    "stoneedge",
+    "swordsdance"
+   ],
+   "ability": "sandveil",
+   "heldItem": [
+    "cobblemon:focus_sash"
+   ]
+  },
+  {
+   "species": "spiritomb",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "painsplit",
+    "willowisp",
+    "protect",
+    "suckerpunch"
+   ],
+   "ability": "pressure",
+   "heldItem": [
+    "cobblemon:rocky_helmet"
+   ]
+  },
+  {
+   "species": "togekiss",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "airslash",
+    "aurasphere",
+    "grassknot",
+    "shadowball"
+   ],
+   "ability": "serenegrace",
+   "heldItem": [
+    "cobblemon:leftovers"
+   ]
+  },
+  {
+   "species": "lucario",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "closecombat",
+    "stoneedge",
+    "extremespeed",
+    "darkpulse"
+   ],
+   "ability": "innerfocus",
+   "heldItem": [
+    "cobblemon:life_orb"
+   ]
+  },
+  {
+   "species": "roserade",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "leafstorm",
+    "shadowball",
+    "sludgebomb",
+    "sleeppowder"
+   ],
+   "ability": "naturalcure",
+   "heldItem": [
+    "cobblemon:white_herb"
+   ]
+  },
+  {
+   "species": "glaceon",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "icebeam",
+    "signalbeam",
+    "shadowball",
+    "waterpulse"
+   ],
+   "ability": "snowcloak",
+   "heldItem": [
+    "cobblemon:choice_scarf"
+   ]
+  }
+ ]
+}

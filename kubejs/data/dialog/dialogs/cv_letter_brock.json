@@ -1,0 +1,46 @@
+{
+ "id": "cv_letter_brock",
+ "title": "웅",
+ "description": "도전장",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "웅"
+   },
+   "text": [
+    {
+     "text": "@i, 반가워. 바위 타입 관장 웅이야. 네가 직접 돌을 골라내고 밭을 일궜다면서? 단단한 땅을 아는 사람이라면 겨뤄 보고 싶어."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_brock.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "웅"
+   },
+   "text": [
+    {
+     "text": "체육관 도면을 같이 보낼게. 마음에 드는 빈 땅에 짓고, 가운데 단을 눌러서 나를 불러 줘."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_brock.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "name": "관장 비주기",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.05
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 0
+ },
+ "bag": [],
+ "team": [
+  {
+   "species": "rhyperior",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "hammerarm",
+    "rockblast",
+    "icepunch",
+    "earthquake"
+   ],
+   "ability": "solidrock",
+   "heldItem": [
+    "cobblemon:life_orb"
+   ]
+  },
+  {
+   "species": "garchomp",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "brickbreak",
+    "outrage",
+    "earthquake",
+    "rockslide"
+   ],
+   "ability": "sandveil",
+   "heldItem": [
+    "cobblemon:choice_scarf"
+   ]
+  },
+  {
+   "species": "nidoking",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "flamethrower",
+    "icebeam",
+    "earthpower",
+    "thunderbolt"
+   ],
+   "ability": "poisonpoint",
+   "gender": "MALE",
+   "heldItem": [
+    "cobblemon:choice_specs"
+   ]
+  },
+  {
+   "species": "gliscor",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "firefang",
+    "acrobatics",
+    "earthquake",
+    "tailwind"
+   ],
+   "ability": "sandveil",
+   "heldItem": [
+    "cobblemon:flying_gem"
+   ]
+  },
+  {
+   "species": "krookodile",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "superpower",
+    "firefang",
+    "earthquake",
+    "grassknot"
+   ],
+   "ability": "intimidate",
+   "heldItem": [
+    "cobblemon:expert_belt"
+   ]
+  },
+  {
+   "species": "hippowdon",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "earthquake",
+    "icefang",
+    "crunch",
+    "stoneedge"
+   ],
+   "ability": "sandstream",
+   "heldItem": [
+    "cobblemon:quick_claw"
+   ]
+  }
+ ]
+}

@@ -611,5 +611,30 @@
     }
    }
   ]
+ },
+ "mi_a6": {
+  "title": "발굴자",
+  "description": "광석을 캐면 3% 확률로 진화의 돌이 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "cobblemon:fire_stone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_excavate",
+     "lock_command": "kubejs stages remove @s cv_sk_excavate"
+    }
+   }
+  ]
  }
 }

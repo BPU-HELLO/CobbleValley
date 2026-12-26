@@ -52,7 +52,7 @@ const anBig = (h, mood) => Math.random() < (mood + h * 10) / 256
 
 function anQ(pl, h) { if (h >= 5) cvQ(pl, 'cv_a_h5'); if (h >= 10) cvQ(pl, 'cv_a_h10') }
 function anPet(pl, t, d, s, day, name) {
-  let h = anHearts(d), first = !d.contains('met'), up = (t.isBaby() ? 20 : 10) * (d.getBoolean('bribe') ? 2 : 1)
+  let h = anHearts(d), first = !d.contains('met'), up = (t.isBaby() ? 20 : 10) * (d.getBoolean('bribe') ? 2 : 1) * (global.skHas(pl, 'book_pat') ? 1.5 : 1)
   d.putInt('pet', day); d.putBoolean('met', true)
   if (s.hungry) up = -15; else if (s.cramp) up = -25
   d.putInt('aff', Math.max(0, Math.min(1075, d.getInt('aff') + up)))
@@ -66,6 +66,7 @@ function anPet(pl, t, d, s, day, name) {
   let want = Math.min(200, now * 4)
   if (t.getMaxHealth() < want) { t.getAttribute('minecraft:generic.max_health').setBaseValue(want); t.setHealth(want) }
   if (up < 0) return
+  if (global.skHas(pl, 'ms_husbandry') && Math.random() < 0.01) { pl.give('kubejs:animal_cracker'); pl.tell(Text.of([name, ' 동물 과자를 물어 왔어요!']).gold()) }
   let gift = global.PETS[String(t.type)]
   if (gift && now >= 10 && !d.getBoolean('gift')) {
     d.putBoolean('gift', true); let g = gift[Math.floor(Math.random() * gift.length)]
@@ -83,18 +84,22 @@ function anPet(pl, t, d, s, day, name) {
   }
 }
 // 특산물: 하루에 한 번
+const anMore = (pl) => (global.skHas(pl, 'book_ranch') && Math.random() < 0.2 ? 1 : 0) // 책 '목장의 하루'
 function anSpecial(pl, t, d, s, day) {
   let h = anHearts(d), a = global.ANIMALS[String(t.type)]
   if (!a.gifts || t.isBaby() || s.hungry || day <= d.getInt('spec')) return
   d.putInt('spec', day)
   if (s.mood < 64 && Math.random() > s.mood / 64) return
+  let got = false
   a.gifts.forEach((g) => {
     if (h < g[3] || Math.random() >= g[2]) return
     let id = Array.isArray(g[0]) ? g[0][Math.floor(Math.random() * g[0].length)] : g[0]
     if (id.indexOf('large_') > 0 && !anBig(h, s.mood)) return
-    anGive(pl, id, g[1] * (d.getBoolean('cracker') ? 2 : 1) * (id == 'kubejs:truffle' && global.skHas(pl, 'triple') ? 3 : 1), g[4] ? anQuality(h, s.mood) : 0)
+    anGive(pl, id, g[1] * (d.getBoolean('cracker') ? 2 : 1) * (id == 'kubejs:truffle' && global.skHas(pl, 'triple') ? 3 : 1) + anMore(pl), g[4] ? anQuality(h, s.mood) : 0)
+    got = true
     global.skXp(pl, 'husbandry', 30); anSound(t, 'minecraft:entity.item.pickup', 1.2)
   })
+  if (got && global.skHas(pl, 'reap') && Math.random() < 0.05) { pl.give('quark:diamond_heart'); anSay(pl, Text.gold('다이아몬드 심장을 얻었어요!')) }
 }
 // 우정의 목걸이: 10칸이면 하루 한 번 10%로 귀한 선물 (목걸이를 쓸 수 있는 사람이 쓰다듬을 때)
 function anNeck(pl, t, d, day, name) {
@@ -120,7 +125,7 @@ function anShear(pl, t, d, s, day) {
 function anDoMilk(pl, t, d, s, day) {
   let h = anHearts(d), m = anMilk(t)
   d.putInt('milk', day)
-  anGive(pl, h > 5 && anBig(h, s.mood) ? m[1] : m[0], (global.skHas(pl, 'shepherd') ? 2 : 1) * (d.getBoolean('cracker') ? 2 : 1), anQuality(h, s.mood))
+  anGive(pl, h > 5 && anBig(h, s.mood) ? m[1] : m[0], (global.skHas(pl, 'shepherd') ? 2 : 1) * (d.getBoolean('cracker') ? 2 : 1) + anMore(pl), anQuality(h, s.mood))
 }
 // 동물에게 쓰는 물건. 썼으면 true (안내만 해도 true 라서 다른 일은 안 일어나요)
 function anItem(pl, t, d, s, day, it, name) {
@@ -144,6 +149,10 @@ function anItem(pl, t, d, s, day, it, name) {
     if (h < 10) return no('호감도 10칸이 되면 걸어 줄 수 있어요')
     if (d.getBoolean('clock')) { d.putBoolean('clock', false); pl.give('create:precision_mechanism') }
     d.putBoolean('bff', true); return yes('우정의 목걸이를 걸었어요', true)
+  }
+  if (id == 'minecraft:name_tag' && it.get('minecraft:custom_name') && global.skHas(pl, 'book_name') && !d.getBoolean('named')) { // 이름은 원래대로 붙게 false
+    d.putBoolean('named', true); love(); anSay(pl, Text.gold([name, ' 이름이 마음에 드나 봐요! 호감도가 1칸 올랐어요'])); anFx(t, 'heart', 6)
+    return false
   }
   if (id == 'numismatics:crown' && global.skHas(pl, 'bribery') && !d.getBoolean('bribe')) { d.putBoolean('bribe', true); love(); return yes('기분이 좋아졌어요. 이제 두 배로 빨리 친해져요', true) }
   if (id == 'create:precision_mechanism' && global.skHas(pl, 'clockwork') && !d.getBoolean('clock')) {
@@ -202,6 +211,7 @@ ItemEvents.entityInteracted((event) => {
   pl.server.scheduleInTicks(1, () => { // 양동이가 정말 찼을 때만 (다른 모드의 젖 짜기도 포함)
     if (!pl.isCreative() && pl.inventory.countItem(id) >= had) return
     done()
+    if (!fake && anMore(pl)) anGive(pl, m[0], 1, anQuality(h, s.mood))
     if (!fake && h > 5 && anBig(h, s.mood)) anGive(pl, m[1], two, anQuality(h, s.mood)) // 친하면 큰 우유를 덤으로
   })
 })

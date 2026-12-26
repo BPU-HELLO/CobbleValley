@@ -613,5 +613,55 @@
     }
    }
   ]
+ },
+ "ad_a6": {
+  "title": "아티팩트 사냥꾼",
+  "description": "보물 상자를 처음 열면 5% 확률로 유물이 나와요.",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "relics:reflective_necklace"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_artifact",
+     "lock_command": "kubejs stages remove @s cv_sk_artifact"
+    }
+   }
+  ]
+ },
+ "ad_b6": {
+  "title": "드래곤슬레이어",
+  "description": "최대 체력이 50보다 큰 몬스터와 보스에게 주는 피해 +25%",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:dragon_breath"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_dragon",
+     "lock_command": "kubejs stages remove @s cv_sk_dragon"
+    }
+   }
+  ]
  }
 }

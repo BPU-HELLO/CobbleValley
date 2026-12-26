@@ -1,0 +1,33 @@
+﻿코블 밸리 - 건물 도면 출처와 라이선스
+======================================
+
+목수 상인 토비가 파는 건물 도면(139개)은 마인크래프트 모드팩
+"Society: Sunlit Valley" (만든이: Chakyl 외)의 건물 파일을 바탕으로 만들었습니다.
+
+  원본: https://github.com/Chakyl/society-sunlit-valley
+  기준 커밋: 8d0acf039778cfaa212fc27a64a6316e5bcdcec9
+  라이선스: GNU General Public License v3.0 (같은 폴더의 LICENSE-society-sunlit-valley.txt)
+
+바꾼 점 (2026-12-25, 코블 밸리)
+  - 마인크래프트 1.21.1에서 읽을 수 있게 형식을 바꿨습니다.
+  - 우리 팩에 없는 블록(약 2.4%)을 비슷한 블록이나 가구로 바꿨습니다.
+  - 상자 속 물건, 표지판 글씨 같은 저장 내용은 뺐습니다.
+  - 상점에 나오는 건물 그림은 위 건물 파일을 직접 그려서 만들었습니다.
+바뀐 건물 파일과 그 그림도 GPL-3.0을 따릅니다. 아무 보증 없이 제공됩니다.
+
+건물을 지은 사람들
+  - AndieCherries: Prismarine Barn, Prismarine Deluxe Barn, Prismarine Farmhouse, Prismarine Large Shed, Prismarine Shed
+  - aviahime: Bamboo Barn, Bamboo Coop, Bamboo Deluxe Barn, Bamboo Farmhouse, Bamboo Large Shed, Bamboo Shed
+  - beawitchd: Pineconetown Banker Home, Pineconetown Blacksmith Home, Pineconetown Carpenter Home, Pineconetown Fisher Home, Pineconetown Librarian Home, Pineconetown Market Home, Pineconetown Shepherd Home, Pineconetown Trader Home, Pineconetown Witch Home
+  - Chakyl: Basic Librarian Home, Basic Trader Home, Basic Witch Home, Cherry Barn, Cherry Deluxe Barn, Cherry Farmhouse, Cherry Large Shed, Cherry Shed, Siberian Deluxe Barn, Siberian Farmhouse, Siberian Large Shed, Siberian Shed, Tudor Farmhouse
+  - charlotte.b: Alpine Coop, Cherry Coop, Entrana Coop, Prismarine Coop, Siberian Coop, Tudor Coop
+  - Duy Luong: Rural Banker Home, Rural Barn, Rural Blacksmith Home, Rural Carpenter Home, Rural Coop, Rural Deluxe Barn, Rural Farmhouse, Rural Fisher Home, Rural Greenhouse, Rural Large Shed, Rural Librarian Home, Rural Market Home, Rural Shed, Rural Shepherd Home, Rural Trader Home, Rural Witch Home, Vibrantown Barn, Vibrantown Coop, Vibrantown Deluxe Barn, Vibrantown Farmhouse, Vibrantown Greenhouse, Vibrantown Large Shed, Vibrantown Shed
+  - EeveeBeby: Basic Carpenter Home, Basic Coop, Basic Farmhouse, Basic Greenhouse, Basic Market Home, Basic Shepherd Home, Sakura Barn, Sakura Coop, Sakura Deluxe Barn, Sakura Farmhouse, Sakura Greenhouse, Sakura Large Shed, Sakura Shed, Siberian Barn
+  - EeveeBeby & Chakyl: Basic Barn, Basic Deluxe Barn, Basic Large Shed, Basic Shed
+  - Howester84: Bavarian Barn, Bavarian Coop, Bavarian Deluxe Barn, Bavarian Farmhouse, Bavarian Greenhouse, Bavarian Large Shed, Bavarian Shed
+  - Kanlamari: Alpine Greenhouse, Arid Greenhouse, Bamboo Greenhouse, Basic Banker Home, Basic Blacksmith Home, Cherry Greenhouse, Entrana Barn, Entrana Deluxe Barn, Entrana Farmhouse, Entrana Greenhouse, Entrana Large Shed, Entrana Shed, Mason Barn, Mason Coop, Mason Deluxe Barn, Mason Farmhouse, Mason Greenhouse, Mason Large Shed, Mason Shed, Prismarine Greenhouse, Siberian Greenhouse, Tudor Barn, Tudor Deluxe Barn, Tudor Greenhouse, Tudor Large Shed, Tudor Shed
+  - Krewella: Alpine Barn, Alpine Deluxe Barn, Alpine Farmhouse, Alpine Large Shed, Alpine Shed
+  - Malcureos: Cavern Barn, Cavern Coop, Cavern Deluxe Barn, Cavern Farmhouse, Cavern Greenhouse, Cavern Large Shed, Cavern Shed
+  - Nyxzerria: Basic Fisher Home
+  - Saphichu: Arid Barn, Arid Coop, Arid Deluxe Barn, Arid Farmhouse, Arid Large Shed, Arid Shed
+  - SianaTheSavage: Floral Barn, Floral Coop, Floral Deluxe Barn, Floral Farmhouse, Floral Greenhouse, Floral Large Shed, Floral Shed

@@ -1,0 +1,149 @@
+{
+ "name": "챔피언 난천",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.15
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 4
+ },
+ "bag": [
+  {
+   "item": "cobblemon:hyper_potion",
+   "quantity": 2
+  }
+ ],
+ "team": [
+  {
+   "species": "spiritomb",
+   "level": 61,
+   "ivs": {
+    "hp": 20,
+    "atk": 20,
+    "def": 20,
+    "spa": 20,
+    "spd": 20,
+    "spe": 20
+   },
+   "moveset": [
+    "darkpulse",
+    "psychic",
+    "silverwind",
+    "embargo"
+   ],
+   "gender": "FEMALE",
+   "ability": "pressure",
+   "nature": "jolly"
+  },
+  {
+   "species": "roserade",
+   "level": 60,
+   "ivs": {
+    "hp": 20,
+    "atk": 20,
+    "def": 20,
+    "spa": 20,
+    "spd": 20,
+    "spe": 20
+   },
+   "moveset": [
+    "energyball",
+    "sludgebomb",
+    "shadowball",
+    "extrasensory"
+   ],
+   "gender": "FEMALE",
+   "ability": "naturalcure",
+   "nature": "impish"
+  },
+  {
+   "species": "gastrodon",
+   "level": 60,
+   "ivs": {
+    "hp": 20,
+    "atk": 20,
+    "def": 20,
+    "spa": 20,
+    "spd": 20,
+    "spe": 20
+   },
+   "moveset": [
+    "muddywater",
+    "earthquake",
+    "stoneedge",
+    "sludgebomb"
+   ],
+   "gender": "FEMALE",
+   "ability": "stickyhold",
+   "nature": "calm"
+  },
+  {
+   "species": "lucario",
+   "level": 63,
+   "ivs": {
+    "hp": 20,
+    "atk": 20,
+    "def": 20,
+    "spa": 20,
+    "spd": 20,
+    "spe": 20
+   },
+   "moveset": [
+    "aurasphere",
+    "dragonpulse",
+    "psychic",
+    "earthquake"
+   ],
+   "gender": "MALE",
+   "ability": "steadfast",
+   "nature": "timid"
+  },
+  {
+   "species": "milotic",
+   "level": 63,
+   "ivs": {
+    "hp": 20,
+    "atk": 20,
+    "def": 20,
+    "spa": 20,
+    "spd": 20,
+    "spe": 20
+   },
+   "moveset": [
+    "surf",
+    "icebeam",
+    "mirrorcoat",
+    "aquaring"
+   ],
+   "gender": "FEMALE",
+   "ability": "marvelscale",
+   "nature": "sassy"
+  },
+  {
+   "species": "garchomp",
+   "level": 66,
+   "ivs": {
+    "hp": 20,
+    "atk": 20,
+    "def": 20,
+    "spa": 20,
+    "spd": 20,
+    "spe": 20
+   },
+   "moveset": [
+    "dragonrush",
+    "earthquake",
+    "brickbreak",
+    "gigaimpact"
+   ],
+   "gender": "FEMALE",
+   "ability": "sandveil",
+   "nature": "timid",
+   "heldItem": [
+    "sitrus_berry"
+   ]
+  }
+ ]
+}

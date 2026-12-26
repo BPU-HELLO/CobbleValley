@@ -1,0 +1,46 @@
+{
+ "id": "cv_letter_cynthia",
+ "title": "난천",
+ "description": "도전장",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "난천"
+   },
+   "text": [
+    {
+     "text": "@i, 여덟 배지를 모두 모았구나. 나는 챔피언 난천이야. 오래된 이야기를 찾아다니다가 이 밸리까지 왔어."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_cynthia.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "난천"
+   },
+   "text": [
+    {
+     "text": "땅을 일구고, 동물을 돌보고, 포켓몬과 함께 걸어온 네 이야기가 궁금해. 단을 놓고 불러 줘. 온 힘을 다할게."
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_cynthia.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

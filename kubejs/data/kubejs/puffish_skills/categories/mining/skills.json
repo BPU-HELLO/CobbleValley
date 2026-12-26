@@ -142,5 +142,11 @@
   "x": 352,
   "y": 128,
   "root": false
+ },
+ "mi_a6": {
+  "definition": "mi_a6",
+  "x": 32,
+  "y": -160,
+  "root": false
  }
 }

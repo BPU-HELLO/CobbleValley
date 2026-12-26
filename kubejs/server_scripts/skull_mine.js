@@ -162,15 +162,18 @@ EntityEvents.spawned((event) => {
 ServerEvents.recipes((event) => {
   event.smelting('kubejs:iridium_ingot', 'kubejs:raw_iridium').xp(1)
   event.blasting('kubejs:iridium_ingot', 'kubejs:raw_iridium').xp(1)
+  for (let c of [['sun', 'crown', 8], ['crown', 'cog', 8], ['cog', 'sprocket', 4], ['sprocket', 'bevel', 2], ['bevel', 'spur', 8]]) event.shapeless(`${c[2]}x numismatics:${c[1]}`, ['numismatics:' + c[0]]) // 작은 동전으로 나누기
   event.shapeless('8x numismatics:sun', ['numismatics:neptunium_coin'])
   event.shapeless('numismatics:neptunium_coin', ['8x numismatics:sun'])
   event.shapeless('8x numismatics:neptunium_coin', ['numismatics:ancient_coin'])
   event.shapeless('numismatics:ancient_coin', ['8x numismatics:neptunium_coin'])
   event.shapeless('64x numismatics:ancient_coin', ['numismatics:prismatic_coin'])
 })
-// 고대 동전 64개는 조합 칸에 안 들어가서, 들고 우클릭하면 무지갯빛 동전이 돼요
-ItemEvents.rightClicked('numismatics:ancient_coin', (event) => {
+// 동전 64개를 들고 우클릭하면 값이 같은 윗동전으로 (조합 칸에는 64개가 안 들어가서). [윗동전, 개수]
+const SM_UP = { 'numismatics:spur': ['numismatics:cog', 1], 'numismatics:bevel': ['numismatics:crown', 1], 'numismatics:sprocket': ['numismatics:crown', 2], 'numismatics:cog': ['numismatics:sun', 1], 'numismatics:crown': ['numismatics:neptunium_coin', 1], 'numismatics:sun': ['numismatics:ancient_coin', 1], 'numismatics:neptunium_coin': ['numismatics:ancient_coin', 8], 'numismatics:ancient_coin': ['numismatics:prismatic_coin', 1] }
+ItemEvents.rightClicked(Object.keys(SM_UP), (event) => {
   if (event.item.count < 64) return
+  let up = SM_UP[String(event.item.id)]
   event.item.count = 0
-  event.player.give('numismatics:prismatic_coin')
+  event.player.give(Item.of(up[0], up[1]))
 })

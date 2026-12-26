@@ -1,0 +1,316 @@
+{
+ "shop_id": "cv_house_coop",
+ "name": "닭장",
+ "appearance": {
+  "texture": "dialog:textures/portraits/cv_carpenter",
+  "display_type": "image"
+ },
+ "hidden_from_selector": true,
+ "hidden_from_auto_trader": true,
+ "trades": [
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:7,blueprint_name:\"기본 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:12,lunghezzaZ:10,nome:\"기본 닭장\",owner:\"worn\",owner_name:\"EeveeBeby\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"기본 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_basic",
+   "image": "kubejs:textures/gui/house/coop_basic",
+   "image_description": "기본 닭장 (12×10칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"알프스 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:16,lunghezzaZ:17,nome:\"알프스 닭장\",owner:\"worn\",owner_name:\"charlotte.b\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"알프스 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_alpine",
+   "image": "kubejs:textures/gui/house/coop_alpine",
+   "image_description": "알프스 닭장 (16×17칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:5,blueprint_name:\"사막 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:14,lunghezzaZ:13,nome:\"사막 닭장\",owner:\"worn\",owner_name:\"Saphichu\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"사막 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_arid",
+   "image": "kubejs:textures/gui/house/coop_arid",
+   "image_description": "사막 닭장 (14×13칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:10,blueprint_name:\"대나무 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:12,lunghezzaZ:14,nome:\"대나무 닭장\",owner:\"worn\",owner_name:\"aviahime\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"대나무 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_bamboo",
+   "image": "kubejs:textures/gui/house/coop_bamboo",
+   "image_description": "대나무 닭장 (12×14칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:12,blueprint_name:\"바이에른 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:11,lunghezzaZ:17,nome:\"바이에른 닭장\",owner:\"worn\",owner_name:\"Howester84\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"바이에른 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_bavarian",
+   "image": "kubejs:textures/gui/house/coop_bavarian",
+   "image_description": "바이에른 닭장 (11×17칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:8,blueprint_name:\"동굴 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:16,lunghezzaZ:16,nome:\"동굴 닭장\",owner:\"worn\",owner_name:\"Malcureos\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"동굴 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_cavern",
+   "image": "kubejs:textures/gui/house/coop_cavern",
+   "image_description": "동굴 닭장 (16×16칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:9,blueprint_name:\"벚꽃 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:11,lunghezzaZ:13,nome:\"벚꽃 닭장\",owner:\"worn\",owner_name:\"charlotte.b\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"벚꽃 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_cherry",
+   "image": "kubejs:textures/gui/house/coop_cherry",
+   "image_description": "벚꽃 닭장 (11×13칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"엔트라나 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:22,lunghezzaZ:17,nome:\"엔트라나 닭장\",owner:\"worn\",owner_name:\"charlotte.b\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"엔트라나 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_entrana",
+   "image": "kubejs:textures/gui/house/coop_entrana",
+   "image_description": "엔트라나 닭장 (22×17칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:13,blueprint_name:\"플로럴 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:15,lunghezzaZ:17,nome:\"플로럴 닭장\",owner:\"worn\",owner_name:\"SianaTheSavage\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"플로럴 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_floral",
+   "image": "kubejs:textures/gui/house/coop_floral",
+   "image_description": "플로럴 닭장 (15×17칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:10,blueprint_name:\"석공의 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:17,lunghezzaZ:11,nome:\"석공의 닭장\",owner:\"worn\",owner_name:\"Kanlamari\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"석공의 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_mason",
+   "image": "kubejs:textures/gui/house/coop_mason",
+   "image_description": "석공의 닭장 (17×11칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:9,blueprint_name:\"프리즈마린 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:15,lunghezzaZ:16,nome:\"프리즈마린 닭장\",owner:\"worn\",owner_name:\"charlotte.b\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"프리즈마린 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_prismarine",
+   "image": "kubejs:textures/gui/house/coop_prismarine",
+   "image_description": "프리즈마린 닭장 (15×16칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:5,blueprint_name:\"전원 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:16,lunghezzaZ:8,nome:\"전원 닭장\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"전원 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_rural",
+   "image": "kubejs:textures/gui/house/coop_rural",
+   "image_description": "전원 닭장 (16×8칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:9,blueprint_name:\"꽃놀이 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:14,lunghezzaZ:13,nome:\"꽃놀이 닭장\",owner:\"worn\",owner_name:\"EeveeBeby\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"꽃놀이 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_sakura",
+   "image": "kubejs:textures/gui/house/coop_sakura",
+   "image_description": "꽃놀이 닭장 (14×13칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:6,blueprint_name:\"시베리아 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:12,lunghezzaZ:10,nome:\"시베리아 닭장\",owner:\"worn\",owner_name:\"charlotte.b\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"시베리아 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_siberian",
+   "image": "kubejs:textures/gui/house/coop_siberian",
+   "image_description": "시베리아 닭장 (12×10칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:9,blueprint_name:\"튜더 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:9,lunghezzaZ:14,nome:\"튜더 닭장\",owner:\"worn\",owner_name:\"charlotte.b\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"튜더 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_tudor",
+   "image": "kubejs:textures/gui/house/coop_tudor",
+   "image_description": "튜더 닭장 (9×14칸)"
+  },
+  {
+   "request": {
+    "id": "numismatics:sun",
+    "count": 2
+   },
+   "offer": {
+    "id": "portable_blueprints:worn_blueprint",
+    "count": 1,
+    "components": {
+     "minecraft:custom_data": "{allow_nbt:1,worn_set:1b,altezza:8,blueprint_name:\"무지개마을 닭장\",buildAnyway:0b,free_build:1b,inventari_blocco_selezionati:\"\",lunghezzaX:10,lunghezzaZ:10,nome:\"무지개마을 닭장\",owner:\"worn\",owner_name:\"Duy Luong\",remaining_uses:1,rotateValue:0s,skipObstructionBlock:0b,visualizeBuild:1b}",
+     "minecraft:max_stack_size": 1,
+     "minecraft:custom_name": "{\"text\": \"무지개마을 닭장 도면\", \"color\": \"gold\", \"italic\": false}"
+    }
+   },
+   "numismatics_cost": 8192,
+   "trade_id": "cv_house_coop_vibrantown",
+   "image": "kubejs:textures/gui/house/coop_vibrantown",
+   "image_description": "무지개마을 닭장 (10×10칸)"
+  }
+ ]
+}

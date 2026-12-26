@@ -1,0 +1,147 @@
+{
+ "name": "관장 민화",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.05
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 0
+ },
+ "bag": [],
+ "team": [
+  {
+   "species": "vileplume",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "petaldance",
+    "sleeppowder",
+    "sunnyday",
+    "moonlight"
+   ],
+   "ability": "chlorophyll",
+   "heldItem": [
+    "cobblemon:grass_gem"
+   ]
+  },
+  {
+   "species": "venusaur",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "synthesis",
+    "lightscreen",
+    "petaldance",
+    "toxic"
+   ],
+   "ability": "overgrow",
+   "heldItem": [
+    "cobblemon:sitrus_berry"
+   ]
+  },
+  {
+   "species": "victreebel",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "suckerpunch",
+    "leafblade",
+    "swordsdance",
+    "reflect"
+   ],
+   "ability": "chlorophyll",
+   "heldItem": [
+    "cobblemon:salac_berry"
+   ]
+  },
+  {
+   "species": "exeggutor",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "psyshock",
+    "solarbeam",
+    "hypnosis",
+    "sunnyday"
+   ],
+   "ability": "chlorophyll",
+   "heldItem": [
+    "cobblemon:tanga_berry"
+   ]
+  },
+  {
+   "species": "tangrowth",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "swordsdance",
+    "earthquake",
+    "rockslide",
+    "powerwhip"
+   ],
+   "ability": "leafguard",
+   "heldItem": [
+    "cobblemon:liechi_berry"
+   ]
+  },
+  {
+   "species": "bellossom",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "sunnyday",
+    "drainpunch",
+    "swordsdance",
+    "leafblade"
+   ],
+   "ability": "chlorophyll",
+   "heldItem": [
+    "cobblemon:fighting_gem"
+   ]
+  }
+ ]
+}

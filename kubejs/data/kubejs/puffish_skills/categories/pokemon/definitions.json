@@ -610,5 +610,30 @@
     }
    }
   ]
+ },
+ "po_b6": {
+  "title": "이로치 사냥꾼",
+  "description": "야생 이로치 포켓몬이 나올 확률 +50%\n(포켓몬 마스터리와 더해져요)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "cobblemon:shiny_stone"
+   }
+  },
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:command",
+    "data": {
+     "unlock_command": "kubejs stages add @s cv_sk_shiny",
+     "lock_command": "kubejs stages remove @s cv_sk_shiny"
+    }
+   }
+  ]
  }
 }

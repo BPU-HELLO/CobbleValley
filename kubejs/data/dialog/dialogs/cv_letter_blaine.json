@@ -1,0 +1,46 @@
+{
+ "id": "cv_letter_blaine",
+ "title": "강연",
+ "description": "도전장",
+ "start": "0",
+ "entries": [
+  {
+   "id": "0",
+   "speaker": {
+    "text": "강연"
+   },
+   "text": [
+    {
+     "text": "우오오! @i! 불꽃 타입 관장 강연이다! 해골 광산 깊은 곳까지 내려갔다지? 용암보다 뜨거운 녀석이로군!"
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_blaine.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  },
+  {
+   "id": "1",
+   "speaker": {
+    "text": "강연"
+   },
+   "text": [
+    {
+     "text": "여기서 퀴즈! 용암보다 더 뜨거운 것은? 정답은 이 몸의 불꽃! 체육관을 짓고 확인해 보게!"
+    }
+   ],
+   "portraits": [
+    {
+     "path": "cv_gym_blaine.png",
+     "position": "INLINE",
+     "brightness": 1.0,
+     "animationType": "NONE"
+    }
+   ]
+  }
+ ]
+}

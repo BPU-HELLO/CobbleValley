@@ -1,0 +1,87 @@
+{
+ "on_battle_start": [
+  {
+   "translatable": "dialogs.cv.33"
+  }
+ ],
+ "on_battle_lost": [
+  {
+   "translatable": "dialogs.cv.34"
+  }
+ ],
+ "on_battle_won": [
+  {
+   "translatable": "dialogs.cv.35"
+  }
+ ],
+ "trainer_lost": [
+  {
+   "translatable": "dialogs.cv.36"
+  }
+ ],
+ "trainer_won": [
+  {
+   "translatable": "dialogs.cv.35"
+  }
+ ],
+ "on_cooldown": [
+  {
+   "translatable": "dialogs.cv.5"
+  }
+ ],
+ "over_level_cap": [
+  {
+   "translatable": "dialogs.cv.6"
+  }
+ ],
+ "low_level_cap": [
+  {
+   "translatable": "dialogs.cv.7"
+  }
+ ],
+ "missing_pokemon": [
+  {
+   "translatable": "dialogs.cv.8"
+  }
+ ],
+ "missing_required_trainer": [
+  {
+   "translatable": "dialogs.cv.32"
+  }
+ ],
+ "missing_required_trainer_leader": [
+  {
+   "translatable": "dialogs.cv.32"
+  }
+ ],
+ "missing_required_trainer_champ": [
+  {
+   "translatable": "dialogs.cv.32"
+  }
+ ],
+ "player_busy": [
+  {
+   "translatable": "dialogs.cv.9"
+  }
+ ],
+ "trainer_busy": [
+  {
+   "translatable": "dialogs.cv.10"
+  }
+ ],
+ "wrong_series": [
+  {
+   "translatable": "dialogs.cv.0"
+  }
+ ],
+ "missing_required_series": [
+  {
+   "translatable": "dialogs.cv.0"
+  }
+ ],
+ "unknown_reason": [
+  {
+   "translatable": "dialogs.cv.11"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "name": "관장 마티스",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.05
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 0
+ },
+ "bag": [],
+ "team": [
+  {
+   "species": "raichu",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "thunderwave",
+    "thunderbolt",
+    "focusblast",
+    "signalbeam"
+   ],
+   "ability": "static",
+   "heldItem": [
+    "cobblemon:electric_gem"
+   ]
+  },
+  {
+   "species": "electrode",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "raindance",
+    "mirrorcoat",
+    "magnetrise",
+    "thunder"
+   ],
+   "ability": "static",
+   "heldItem": [
+    "cobblemon:lum_berry"
+   ]
+  },
+  {
+   "species": "magnezone",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "discharge",
+    "flashcannon",
+    "barrier",
+    "signalbeam"
+   ],
+   "ability": "sturdy",
+   "heldItem": [
+    "cobblemon:air_balloon"
+   ]
+  },
+  {
+   "species": "electivire",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "wildcharge",
+    "lowkick",
+    "rocktomb",
+    "firepunch"
+   ],
+   "ability": "motordrive",
+   "heldItem": [
+    "cobblemon:liechi_berry"
+   ]
+  },
+  {
+   "species": "jolteon",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "raindance",
+    "shadowball",
+    "thunder",
+    "signalbeam"
+   ],
+   "ability": "voltabsorb",
+   "heldItem": [
+    "cobblemon:shuca_berry"
+   ]
+  },
+  {
+   "species": "ampharos",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "charge",
+    "discharge",
+    "cottonguard",
+    "powergem"
+   ],
+   "ability": "static",
+   "heldItem": [
+    "cobblemon:petaya_berry"
+   ]
+  }
+ ]
+}

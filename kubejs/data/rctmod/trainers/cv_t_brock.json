@@ -1,0 +1,147 @@
+{
+ "name": "관장 웅",
+ "ai": {
+  "type": "rct",
+  "data": {
+   "maxSelectMargin": 0.05
+  }
+ },
+ "battleRules": {
+  "maxItemUses": 0
+ },
+ "bag": [],
+ "team": [
+  {
+   "species": "onix",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "stoneedge",
+    "earthquake",
+    "ironhead",
+    "sandstorm"
+   ],
+   "ability": "sturdy",
+   "heldItem": [
+    "cobblemon:eviolite"
+   ]
+  },
+  {
+   "species": "golem",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "stoneedge",
+    "earthquake",
+    "rockpolish",
+    "suckerpunch"
+   ],
+   "ability": "sturdy",
+   "heldItem": [
+    "cobblemon:lum_berry"
+   ]
+  },
+  {
+   "species": "kabutops",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "waterfall",
+    "rockslide",
+    "xscissor",
+    "swordsdance"
+   ],
+   "ability": "swiftswim",
+   "heldItem": [
+    "cobblemon:focus_sash"
+   ]
+  },
+  {
+   "species": "tyranitar",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "stoneedge",
+    "payback",
+    "thunderpunch",
+    "icepunch"
+   ],
+   "ability": "sandstream",
+   "heldItem": [
+    "cobblemon:chople_berry"
+   ]
+  },
+  {
+   "species": "aerodactyl",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "rockslide",
+    "earthquake",
+    "firefang",
+    "icefang"
+   ],
+   "ability": "pressure",
+   "heldItem": [
+    "cobblemon:choice_scarf"
+   ]
+  },
+  {
+   "species": "rhyperior",
+   "level": 50,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spa": 31,
+    "spd": 31,
+    "spe": 31
+   },
+   "moveset": [
+    "earthquake",
+    "stoneedge",
+    "megahorn",
+    "avalanche"
+   ],
+   "ability": "solidrock",
+   "heldItem": [
+    "cobblemon:expert_belt"
+   ]
+  }
+ ]
+}

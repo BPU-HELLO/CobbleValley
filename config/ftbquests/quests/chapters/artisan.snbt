@@ -7,7 +7,7 @@
 		id: "kubejs:preserves_jar"
 	}
 	id: "2B33C9D01AB47084"
-	images: [ ]
+	images: [{ x: 4.0d, y: -2.2d, width: 4.0d, height: 1.0d, rotation: 0.0d, image: "kubejs:textures/gui/quest/title_artisan.png" }]
 	order_index: 8
 	quest_links: [ ]
 	quests: [

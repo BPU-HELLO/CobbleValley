@@ -31,11 +31,27 @@ global.twStaff = (level, o) => {
   level.getEntitiesWithin(AABB.of(x - 4, y - 2, z - 4, x + 5, y + 4, z + 5)).forEach((e) => { if (e.tags.contains('cv_tw_desk')) here = true })
   if (!here) level.server.runCommandSilent(`execute in ${level.dimension} run summon easy_npc:humanoid ${x + 1.5} ${y} ${z + 1.6} ${global.CV_TW.staff}`)
 }
+// 순위와 퀘스트 표시. 순위는 월드에 적어서 접속 안 한 사람도 보여요 (예전 기록은 접수대 창을 열 때 올라가요)
+global.twMark = (pl, s) => {
+  let all = pl.server.persistentData.getCompound('cvTowerRank'), id = String(pl.uuid), r = all.getCompound(id), best = s.getInt('best'), c = s.getInt('clears')
+  if (best > 0) { r.putString('name', pl.username); r.putInt('best', best); r.putInt('clears', c); all.put(id, r); pl.server.persistentData.put('cvTowerRank', all) }
+  ;[['cv_tw_start', s.getInt('on') || best > 0], ['cv_tw_5', best >= 5], ['cv_tw_clear', c >= 1], ['cv_tw_clear5', c >= 5]].forEach((q) => { if (q[1] && !pl.stages.has(q[0])) pl.stages.add(q[0]) })
+}
+// 창에 보여 줄 네 줄: 완주, 최고 기록 순서. 내가 네 줄 밖이면 마지막 줄이 나예요. 한 줄 = 순위|이름|최고|완주|나인지
+global.twRank = (pl) => {
+  let all = pl.server.persistentData.getCompound('cvTowerRank'), me = String(pl.uuid), l = []
+  all.getAllKeys().forEach((k) => { let r = all.getCompound(k); l.push({ id: String(k), n: String(r.getString('name')), b: r.getInt('best'), c: r.getInt('clears') }) })
+  l.sort((a, b) => b.c - a.c || b.b - a.b || (a.n < b.n ? -1 : 1))
+  let i = l.findIndex((r) => r.id == me), show = l.map((r, j) => j).filter((j) => j < 4)
+  if (i > 3) show[3] = i
+  return show.map((j) => [j + 1, l[j].n, l[j].b, l[j].c, j == i ? 1 : 0].join('|')).join(',')
+}
 global.twOpen = (pl, o) => {
   if (!pl.stages.has('cv_badge_cynthia')) { pl.tell(Text.gold('배틀타워예요. 챔피언 난천을 이긴 사람만 도전할 수 있어요.')); return }
   let s = global.twLoad(pl), day = global.gymDay(pl) + 1
   global.CV_TW_DESK[String(pl.uuid)] = o
-  pl.sendData('cv_tower', { n: s.getInt('n'), on: s.getInt('on'), best: s.getInt('best'), clears: s.getInt('clears'), got: global.CV_TW.floors.filter((f) => s.getInt('d' + f.n) == day).map((f) => f.n).join(',') })
+  global.twMark(pl, s)
+  pl.sendData('cv_tower', { rank: global.twRank(pl), n: s.getInt('n'), on: s.getInt('on'), best: s.getInt('best'), clears: s.getInt('clears'), got: global.CV_TW.floors.filter((f) => s.getInt('d' + f.n) == day).map((f) => f.n).join(',') })
 }
 // 창에서 누른 단추. 접수대를 연 사람이 그 탑에 있을 때만 받아요
 global.twPress = (pl, a) => {
@@ -83,6 +99,7 @@ global.twStart = (pl, o) => {
   if (global.twBattle(pl)) { pl.tell(Text.red('지금은 배틀 중이에요.')); return }
   if (other) { pl.tell(Text.red(`지금은 ${other.username} 님이 도전하고 있어요. 끝나면 다시 와 주세요.`)); return }
   if (!s.getInt('on')) { s.putInt('on', 1); s.putInt('n', 0); global.twSave(pl, s) }
+  global.twMark(pl, s)
   global.CV_TW_USE[o.key] = String(pl.uuid)
   global.twGo(pl, o)
 }
@@ -148,6 +165,7 @@ global.twEnd = (pl, battle, won) => {
   if (gift) s.putInt('d' + f.n, day)
   if (end) { s.putInt('on', 0); s.putInt('n', 0); s.putInt('clears', s.getInt('clears') + 1) }
   global.twSave(pl, s)
+  global.twMark(pl, s)
   global.twSay(pl, k, global.CV_TW.say[k].lose)
   if (gift) pl.tell(Text.green(`${f.n == 6 ? '꼭대기' : f.n + '층'} 보상: ${global.twGive(pl, f.rw)}`))
   if (!end) return true

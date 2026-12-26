@@ -7,7 +7,7 @@
 		id: "kubejs:skull_teleporter"
 	}
 	id: "4569302862940D6D"
-	images: [ ]
+	images: [{ x: 3.75d, y: -1.2d, width: 4.0d, height: 1.0d, rotation: 0.0d, image: "kubejs:textures/gui/quest/title_mine.png" }]
 	order_index: 11
 	quest_links: [ ]
 	quests: [

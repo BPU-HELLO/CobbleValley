@@ -7,7 +7,7 @@
 		id: "kubejs:animal_feed"
 	}
 	id: "17367554DE40C5E1"
-	images: [ ]
+	images: [{ x: 3.75d, y: -1.2d, width: 4.0d, height: 1.0d, rotation: 0.0d, image: "kubejs:textures/gui/quest/title_animal.png" }]
 	order_index: 10
 	quest_links: [ ]
 	quests: [

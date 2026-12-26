@@ -644,5 +644,6 @@
  "dialogs.cv.51": "오늘은 유적을 둘러보고 올게. 내일 다시 겨루자.",
  "block.kubejs.tower_desk": "배틀타워 접수대",
  "block.kubejs.tower_stand": "배틀타워 관장의 단",
- "item.kubejs.title_tower": "칭호: 탑의 주인"
+ "item.kubejs.title_tower": "칭호: 탑의 주인",
+ "block.kubejs.village_board": "마을 게시판"
 }

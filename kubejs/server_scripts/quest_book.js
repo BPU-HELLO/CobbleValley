@@ -1,6 +1,8 @@
 // 처음 들어온 사람에게 퀘스트북을 한 번 줘요 (우클릭하면 퀘스트 창이 열려요)
 PlayerEvents.loggedIn((event) => {
   let pl = event.player
+  // 들어오자마자 보내면 불러오는 동안 글이 사라져서 10초 뒤에 알려요
+  if (!pl.stages.has('cv_help')) event.server.scheduleInTicks(200, () => { pl.stages.add('cv_help'); pl.tell(Text.gold('I 를 누르면 그림 도움말이 나와요.')) })
   if (pl.stages.has('cv_quest_book')) return
   pl.stages.add('cv_quest_book')
   if (pl.inventory.countItem('ftbquests:book') == 0) pl.give('ftbquests:book')

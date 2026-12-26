@@ -21,6 +21,18 @@
   },
   {
    "request": {
+    "id": "numismatics:crown",
+    "count": 1
+   },
+   "offer": {
+    "id": "kubejs:village_board",
+    "count": 1
+   },
+   "numismatics_cost": 512,
+   "trade_id": "cv_general_village_board"
+  },
+  {
+   "request": {
     "id": "numismatics:cog",
     "count": 3
    },

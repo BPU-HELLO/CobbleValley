@@ -7,7 +7,7 @@
 		id: "farm_and_charm:feeding_trough"
 	}
 	id: "0E4CDAF604D267F3"
-	images: [ ]
+	images: [{ x: 3.75d, y: -1.2d, width: 4.0d, height: 1.0d, rotation: 0.0d, image: "kubejs:textures/gui/quest/title_ranch.png" }]
 	order_index: 5
 	quest_links: [ ]
 	quests: [

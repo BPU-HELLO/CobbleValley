@@ -7,7 +7,7 @@
 		id: "minecraft:oak_sapling"
 	}
 	id: "04419A67BF95302F"
-	images: [ ]
+	images: [{ x: 0.0d, y: -1.45d, width: 4.0d, height: 1.0d, rotation: 0.0d, image: "kubejs:textures/gui/quest/title_start.png" }]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -27,8 +27,8 @@
 				item: { count: 1, id: "minecraft:crafting_table" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -2.25d
+			y: -0.25d
 		}
 		{
 			dependencies: ["4AD1584BCD4DDA3F"]
@@ -47,8 +47,8 @@
 				item: { count: 1, id: "minecraft:chest" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 0.0d
+			x: -0.75d
+			y: -0.25d
 		}
 		{
 			dependencies: ["2F249F8CBE888B87"]
@@ -83,8 +83,8 @@
 				time_min: 0L
 				type: "cobblemon_tasks:cobblemon_task"
 			}]
-			x: 3.0d
-			y: 0.0d
+			x: 0.75d
+			y: -0.25d
 		}
 		{
 			dependencies: ["162105F1319726EC"]
@@ -103,8 +103,8 @@
 				item: { count: 1, id: "minecraft:wooden_hoe" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 0.0d
+			x: 2.25d
+			y: -0.25d
 		}
 		{
 			dependencies: ["3640EB97C79E3A94"]
@@ -124,8 +124,8 @@
 				item: { count: 1, id: "minecraft:wheat" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 1.5d
+			x: -2.25d
+			y: 1.25d
 		}
 		{
 			dependencies: ["15C0F923EC4FE46F"]
@@ -144,8 +144,8 @@
 				item: { count: 1, id: "kubejs:shipping_bin" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 1.5d
+			x: -0.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["5E903400A584018E"]
@@ -164,8 +164,8 @@
 				item: { count: 1, id: "numismatics:spur" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 1.5d
+			x: 0.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["1B9B892AF0257728"]
@@ -185,8 +185,8 @@
 				id: "66F9A4D30A58D0B5"
 				type: "advancement"
 			}]
-			x: 4.5d
-			y: 1.5d
+			x: 2.25d
+			y: 1.25d
 		}
 	]
 }

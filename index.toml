@@ -157,7 +157,7 @@ preserve = true
 
 [[files]]
 file = "config/bountiful/errors.log"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "50ae1042c321e03ae7acb0acb42c3f416f632f24ea69160d40c5c963db258ae8"
 
 [[files]]
 file = "config/brewery-common.toml"
@@ -10200,7 +10200,7 @@ preserve = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "859219e7745d73fb52b892d93591a3f36e0ddfa856045890a73dcd4f9bb5c953"
+hash = "74e46e25f633bbca68d799c108650374911a89bcbc8dac6a4d7ed68c3b640122"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -10590,124 +10590,103 @@ preserve = true
 
 [[files]]
 file = "config/ftbquests/quests/chapters/animal.snbt"
-hash = "be35636701c4e1399c864360512d71767b85e8e00bf56333da23f45821182624"
-preserve = true
+hash = "44004c9a556192f5d864dc7bc6d66767eccb65cc72a8fcac63a954386ef66a7e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/artisan.snbt"
-hash = "d0e370c08244ae66cd298a518000a3ba7d7b7cb850a47232f2ea159d423e433f"
-preserve = true
+hash = "e7c3ca039fae6dfc846f73cb849eda3eb4023f4cfe1246e04a426cad097db986"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/auto.snbt"
-hash = "40346e6102b1273e525746c3b946a4e3a3ea5f441005758030d69c28a5cf9368"
-preserve = true
+hash = "fe730cc0ced6681c3cf25340c8a4f6dcc1c0334f548d85f8e0480a239532a6ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/barn.snbt"
-hash = "c79a9b8a20b19dd0f282a57cc1781342bcb95828f73f8b52a6ed7a6715612357"
-preserve = true
+hash = "efd73906a957def375186540e26efb1454dac0dd47b94204f70ebb46c970993b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cellar.snbt"
-hash = "9da570d11eb6fa34115ab2ecc7817a587ea5b3c42cb2a308e941e9c4d6249f56"
-preserve = true
+hash = "fe90bf0d37abe705f973fb70900f70d751cf21801dfb3aa2d249753d5dcb90d6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cook.snbt"
-hash = "847eec78f3a04899e5245b2a77b96f8d6072cd9c9caed8ce322cea15d144dd17"
-preserve = true
+hash = "54aaa3ee5806f1c19d6ab60eba8d4c998ffae7736bc1b61cd6cd37c67441a42a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "38b81c87d05761edf35e4bf9363a03fbcec9373340b1edb7eabb025809b1a127"
-preserve = true
+hash = "d734c4e0f9dbfbf877932894598eee0c40db98bf9a81e76a9afb90fa3d449c62"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/farm.snbt"
-hash = "8097172e4b276991fcff784d2e704ac637e39ae8b9cf6c163ced8d95cde40cce"
-preserve = true
+hash = "8bbf84683325668000d1546162395d07568eef8aef7b1d5d1ea61c58ab137291"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/gym.snbt"
-hash = "4b95f5765a1d36eb8cfff92f63a9d3a1b13db87de54ae5b1e236b703829bd964"
+hash = "e9b19e00752b920fc3bbef514f08e765412e7a68526ff1bad859a6c463e8b656"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
-hash = "56118c3ea8643df9c3829cb084050fc33037e0ced958eb1397f05e2150746990"
-preserve = true
+hash = "9a20641c58b63ecc0322ee115f9209b1830f7ca7e5de560bc55d493ee5b29c04"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lab.snbt"
-hash = "b8d725b7177111d62a8f10a00a40f483e8c613853d371c3b4a900b80e3216d43"
-preserve = true
+hash = "5b13ecf0b1197181302df4873bd4ad7b3ea9756f09f8e9814c3d4696b130856b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mine.snbt"
-hash = "2f68c21ff78889b471e70fe6f89a9cd1c776a3e1f81cbaecaead24fd1f429b0c"
-preserve = true
+hash = "4780e579e44b244c2debe343e919b83594b580dc0ca646ead47d02002e991b19"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/money.snbt"
-hash = "d560b51132c546a9634f93077f7d15aec64f712686edabece3fad9e08d9d792d"
-preserve = true
+hash = "5e2973e33d099756910a6df2701009a071e762898bb7772b27af6fbaf7d913bd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pantry.snbt"
-hash = "ad91b133d10f570a78680d1c70445db7ace91b55c4b51bbfa4ab9e9a3b11ba79"
-preserve = true
+hash = "9d16763f072e770b8bdef9235ccd7b500e52fefdc054de618ec0c6d0f03dd633"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/perfect.snbt"
-hash = "59fb936c697e4bd81c776eb48d23d79cc45986d2b989b0dcecb6be2b293cc43c"
-preserve = true
+hash = "879553c3adc70c639adbcf546731ce615bc9ea0aa81f6cc42bb69ffa4565b990"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pokemon.snbt"
-hash = "c2b36a266687133f3a781c07fc49fed039fc2097490881ac2620aab2eae454b1"
-preserve = true
+hash = "d38bd719e9a3e3c96754cf07fbd27b79d15e1e4d36aa1447f56d15f30320ed44"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pond.snbt"
-hash = "4c8e4254f0b6dfef93ad86a9226a466e52b52ca1afac408b2b414023fac87c30"
-preserve = true
+hash = "fbc539fb3ac9fdde4775733dbb04c85c86a1ef8cad2b21c6f64deb7d3f90f264"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ranch.snbt"
-hash = "1efc1ac9d7ec7ed9b9e5fa11fb2c08e4fe199f915757a9442e9df9080cf8edeb"
-preserve = true
+hash = "89dce129a8d5006b638bc1942b0a1d075e5d22c0dcf2bc1f4aae31c12c8cb6c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
-hash = "3506abd783454e4c794014fd39e2736bc286d81255fd30f1d8aced04cb21b926"
+hash = "6082d333e60a4209810cba73376bb1e6cbb6ec93b2c1463a9165bc45eda52149"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/vault.snbt"
-hash = "a348ee34c055e43028a8f28a27b499143cd4b4145e0ae840410e19bb9b71fc9d"
-preserve = true
+hash = "1fce63e74e20bc675a14ecb98e758535f2b6da2148748f57e01e4b5a99957ea8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wine.snbt"
-hash = "b563473366bf20e0b20d61a14bbb4270fe03a291b00b3e3d207bc3698e0a0cff"
-preserve = true
+hash = "91857c450e9055adb456193587097fc5b7d2e80d7da1f103392e69d49c11435a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/workshop.snbt"
-hash = "fda08bf876e4dd3bc3909c6b83d1ce5c915dab6b88899651016cbe444045fa0e"
-preserve = true
+hash = "dd5860a2a8b9173cd5656de8ce3ff3e9dc3ed1d92cc9168c346b9aa65a9ecb52"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "5c9c058dd7074f1bd6c5f9b7241968288a384a08f97b8a960cdebf817ac4c7a8"
-preserve = true
+hash = "e4715791214e7e85c2c6a913f05e3e851314fc970f145b7b51e96ff82953d55a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "116652458c9697f577e319875029ed137daf133927887ccaf90b205709f82f0c"
+hash = "8a63418fc6257608cebb35ffcd9d41c55e9238199566391bef0928fffbf2c42f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/ko_kr.snbt"
-hash = "116652458c9697f577e319875029ed137daf133927887ccaf90b205709f82f0c"
+hash = "8a63418fc6257608cebb35ffcd9d41c55e9238199566391bef0928fffbf2c42f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/cooking.snbt"
@@ -11935,8 +11914,24 @@ file = "kubejs/assets/fightorflight/lang/ko_kr.json"
 hash = "907db6c73624528d41bf10ca3e61e521aac8923e23cb495bf870feee12bca900"
 
 [[files]]
+file = "kubejs/assets/ftbquests/ftb_quests_theme.txt"
+hash = "5f85a9b7617344016fe6fca56444bdd78141852f557c0719e196925e171426c9"
+
+[[files]]
 file = "kubejs/assets/ftbquests/lang/ko_kr.json"
 hash = "d6b5b48595ed00cb8ede48c4fc9aa163bc8b8d475a0eed45d47df716a6c6bab3"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/valley/background.png"
+hash = "3028a3c1214070bd7200b80643449c199b74e61a9243a57481061e7fca67bb35"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/valley/outline.png"
+hash = "0bcb9b2eb93b9809ec982db3fef1dff7e1834d8d9b6bdccfe68f97aed6e65368"
+
+[[files]]
+file = "kubejs/assets/ftbquests/textures/shapes/valley/shape.png"
+hash = "35c0e6dc92721af13c2dec59236d72376fbdfcf086f0c09a9e33412682ba47d0"
 
 [[files]]
 file = "kubejs/assets/furniture/lang/ko_kr.json"
@@ -12087,12 +12082,16 @@ file = "kubejs/assets/kubejs/blockstates/tower_stand.json"
 hash = "deef63b29c6c7c45f395983d6e6ffd9d10b7469ceb5473fe69b5c8052b3f532d"
 
 [[files]]
+file = "kubejs/assets/kubejs/blockstates/village_board.json"
+hash = "d5de1c84a6a8876e11d2d8d637fa221fc85fff5b33f1afde1cfd7c3bcb5b9758"
+
+[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "a9271512818ebead0ddf01d1dc04d539ac988f18ea79998b9b883263b3a82cc2"
+hash = "6fa94006d8fc434ab18e497b1a1f955ce333e9be9ecd0ea434f8baab4bb4d458"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ko_kr.json"
-hash = "675f98043a1af65b43386149ae9704723d424a79d0a27ffe0f5594dad70090f3"
+hash = "59e5bd37c6a9d0b5c97184060152fb64442c21a3ab746bf64d623b4d7205ad2e"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/blackstone_boulder.json"
@@ -12395,6 +12394,10 @@ file = "kubejs/assets/kubejs/models/block/tower_stand.json"
 hash = "7a28c867cd1e359cac2b3d5b930df47f6d36c4c42394789229e4371a740c86b8"
 
 [[files]]
+file = "kubejs/assets/kubejs/models/block/village_board.json"
+hash = "2202e84de5c3f676448a0db523c6a1536588dd88dabdfc3b4f416b97e36ea92a"
+
+[[files]]
 file = "kubejs/assets/kubejs/models/item/aging_cask.json"
 hash = "bbad92a990f59d9c0e2d3822ae59691125c975594159d2b50b94a4ba901e6a9c"
 
@@ -12577,6 +12580,10 @@ hash = "c94c03ae6824ebff75fe38cab20c3a28a9ca7cb1bcd7edec0b685c78a4818240"
 [[files]]
 file = "kubejs/assets/kubejs/models/item/tower_stand.json"
 hash = "8554b4093d39870921db4be43dce3f5deb96e5a22106bb271d361ed287bd4e97"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/village_board.json"
+hash = "4c25330d5b67882bde3200dfcf4a8d4664a4ff12152f5a6dee492901cc29e0a3"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
@@ -12977,6 +12984,102 @@ hash = "a852670105f3f139ad19408281c94060a032491e5f31161bebb8a31da216e508"
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/tower_w.png"
 hash = "abfff98f84bf40a25ae42e486a61f413ffdb69309aa33f99e9f98c486b4d04a7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/village_board.png"
+hash = "84cf1ebe6a608eda4d232b30ebabad24a71a89bc91bf6183bb11d893a8925bf0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/animal.png"
+hash = "1c7f23ab3433fbacd5cd30eda7cf59ce4d1c6b543eeac4ecded359798c5d43b7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/ask.png"
+hash = "04cf2e1970d09b21471f8fb41b5ba51dda5fda26945300e1e6a4875a68be8ac9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/bin.png"
+hash = "d396f571a536bfd72ac418cec2d2c359e4675b8cd2c7d0f5cb6c5d4d2da72f4f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/board.png"
+hash = "d7a8347c9b3f3b814a0c2d79604c71a68a3d486296eceff2c827d75a2e4d42d8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/chart.png"
+hash = "fcbb54a3950a6234354bb4e0d55bb3c52338888c1c0d643b798c27701db25a4b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/farm.png"
+hash = "0edd0ee16babdf44b78be755c48992b2f2f35930cd80ce60355a632bfd0eadf5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/gym.png"
+hash = "65e375d4f18be53cb5c914e021ff81ea6598a59ad8d0df6e78350253c657fb84"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/letter.png"
+hash = "4c69e2e8452466f61ea2a2fdbb99721834994df33130e0c2bcec9c0a4c3e5da1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/machdone.png"
+hash = "dd23aa39132fcfbe2741b999284f72e3d451ae085b71dc6d7fea8ae0c0df71f1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/machine.png"
+hash = "2ab0e632ee0649c6de396354ceaf9d67e4666b992b202f4541844575a0097f88"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/merchant.png"
+hash = "ee41e781b74e5305d73847a9d45ad5808948e756e15ca31ec442c20624386540"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/pc.png"
+hash = "d47e40d749e744f3270ac369548a7e69121025a85e2f1bd4593d39cd6fb82e86"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/preset.png"
+hash = "5439dc62f3bc9876047379425546f4b401ac0f697ebdbec909cfb0ad8bc53abf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/quest.png"
+hash = "cd0a9f156e9b82e4f35833d98f929484376cc5d84e64c563048b016aef463ff7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/questlist.png"
+hash = "09d8a35e385a8e7cdf4790ed88cb2b0ec92e605ac9031115cd8acce468da26f0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/questview.png"
+hash = "df10998e9f9163944375eed334110e4d2c1ea02e848c0bcaac88d57605c56dad"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/season.png"
+hash = "37f529439f3d44883848643b9f2c6cb48b63cf4e39f9baa239cc66fb5cc2c554"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/starter.png"
+hash = "69a31e106b692ef57381a5399ea66866dbf078b124ec02edea113b4ff3a6f164"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/ticket.png"
+hash = "17dfbd45635f5097e16fdc714f83c22b19f1d265cc466feb31c1dad9c0ba82df"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/tower.png"
+hash = "5bd3b87b614701013765555f2da511f46b20644452e14caa618748ee9b28649c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/towerwin.png"
+hash = "8a9dcac5ce93538a28d8469bfaa00bd00d6299269f1fa2b8f8466c2cdaf9cc7b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/trough.png"
+hash = "1e01a8fde1c5979b90a853c62a32b031b333996db2947a52c4af66a79133039d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/help/water.png"
+hash = "f991f3a3c79d35720180d8158c736d2c23fc4affe510a62e17fd9464058aea3f"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/gui/house/banker_basic.png"
@@ -13565,6 +13668,138 @@ hash = "655c8f251f9de3d3ba009394a4495607e3f73dd2fcefe06413a7a204f63a34cb"
 [[files]]
 file = "kubejs/assets/kubejs/textures/gui/house/witch_rural.png"
 hash = "07149ebb8783868ff000677a506e1b2697102fa88d90069c1acac49d52f6bd90"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/bg_field.png"
+hash = "0502fec0177f318e3d7fa081be06363feb7ec4bb3e6b0b4b16ca4d66d6cf60c7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/bg_gym.png"
+hash = "a75b10d5d3b19b50714153108cac616b8c2d39fc0252a3d89c92646d3493d36c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/bg_hall.png"
+hash = "a9898bb47bfa205d4749cf2bc1ab3083ac2ca65c4cce12c01c5e9733a91d2d9a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/bg_kitchen.png"
+hash = "56fcd550d186b57efff8011b12411945a19535e4d155dd384e5c322d05088ada"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/bg_mine.png"
+hash = "b45c25c8f6aafc125b11ef1fdcdd0a2a87b2a1d635d64f19664adfe532d609c5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/bg_ranch.png"
+hash = "705361801b7c3a6bf2c2b6ff9c240de4a17d47fcf66eab0cfbd8e679026409d1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/bg_wild.png"
+hash = "140c5f9fff36468c771ced6929bce4cbac64d0d0ebad1572376f531adc058d5d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/bg_work.png"
+hash = "ab72ea439e78be0d0b7c9a730602c9f8f383d4ccb364bcc90dad6c5a1b5851f3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/line.png"
+hash = "4f58e5656b1300af30b5a98e8c00316215fd44684150f0aef66cc88c5eb9b972"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/page.png"
+hash = "c73d681a4b50b4e7b939802375958d59d4d634fe7927d01fe33c9fe0df41c534"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/side.png"
+hash = "37ef598d0aa79be1fd2dc8dbe39634c4681a9daad222735c5fb0c6bfe9eaa1ec"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_animal.png"
+hash = "dea746f3f60bbc4c10610df8fd07f5f07eadd7b4f3964100eb52e77ddd3f1a8e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_artisan.png"
+hash = "a6eb8520162da6d724f950a97f1171001dcea4df96c9dc77dd0dc8bcb2c3b3a9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_auto.png"
+hash = "5bd740343078412c61b004b240f06e4ebb4ce3dbf5f6d8029cd415a2f4daeebe"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_barn.png"
+hash = "2f99ff6332ef3d2c7778c0d26a5ef986a6d8acab529022e73b7730363a8277eb"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_cellar.png"
+hash = "284b94bd22508ad3b18cfd1afd2f7ef7068d281fc2c5423afe9939c58ff70654"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_cook.png"
+hash = "b9946a8efc9e8ea20ef2e49f981ab28b788b094fb3a22add7b51e0fe6111a3cc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_create.png"
+hash = "f785e860d292001bf62b5ffb5ec9452d8e4e91f0589dd52b9d81c429a7f8b183"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_farm.png"
+hash = "02f3d4e5d1d6aea2f85ac3232d61ddb8f3785ff5e66a46335e2bf61c8d32bff0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_gym.png"
+hash = "d7a048af02141b750fa4d74e95d91832a8b1cb8f7689562a350736e05362e61e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_kitchen.png"
+hash = "1090c0239e42352318f69ee2463aa8c57f0687aadb96e64574adc2c44dc2095e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_lab.png"
+hash = "d8749c83e62313113c25a208ede93d6e73b59750c61999f49493531bd392d06b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_mine.png"
+hash = "e19dbfae0d3913197d3783242171f54afac8679695138affa968af8cc01efd34"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_money.png"
+hash = "a34423b408f0d4dc9fc0f8e13b088f98942ebab9fe3287fb58175aae33882fdf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_pantry.png"
+hash = "f57801f30a525d51242dae45b7337ab91bd8a7eff9bd81c6233841193df97638"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_perfect.png"
+hash = "956364c13fa8650e142831eedcd042e7ced8456f4e81bfc97dd4b1ae5b65a703"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_pokemon.png"
+hash = "c26840eb19e12c96f9709176819d56781de41df8e92b9411b6bc94c5cf4f871c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_pond.png"
+hash = "f724247308b352774cfce54c339255068c29f8013c995b27f4eee7de760083b0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_ranch.png"
+hash = "5b556603c919e4639f5624e44d7d1b9a998f524e05a0a20d786158cbcbbb0f3d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_start.png"
+hash = "646d98a2f7722e2d2ec9fd1aa422777a2f769adec9607f60aed1e40b5005c842"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_vault.png"
+hash = "b9e62fa2f3870597b2bbde02a62da1b116dafca371c4e49df189ac7f191a17f3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_wine.png"
+hash = "30a14d4cff7e25d6c52da4ac7531e592f7dbb8468c677ac29760fd7d14292278"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/quest/title_workshop.png"
+hash = "87fa34746d7f2ca109d25aa6eafa994d4e3f3a9d4f49e670d66233f80a826ee4"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/ancient_cog.png"
@@ -15867,8 +16102,16 @@ file = "kubejs/client_scripts/automation.js"
 hash = "7c40f9fa27cab142c65c2226fcad663cc657fcd5f79931ec53b482280edeac1e"
 
 [[files]]
+file = "kubejs/client_scripts/battle_chart.js"
+hash = "8e323265ed36c683d281c95f1ce27dec98630150478af692e8a9c9be11959734"
+
+[[files]]
 file = "kubejs/client_scripts/books.js"
 hash = "21de8ac9a168b6b6bfc80120c829afc8793de655265963980386f04a01d75713"
+
+[[files]]
+file = "kubejs/client_scripts/help.js"
+hash = "a97f16d357582d3384bf7febb33514774053d71a375fab0f3d28637ac35fbb4a"
 
 [[files]]
 file = "kubejs/client_scripts/machines.js"
@@ -15881,6 +16124,10 @@ hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 [[files]]
 file = "kubejs/client_scripts/pond.js"
 hash = "e897847d4d108d72d2d9a4b2528ac401a73c67e9e8962293eb9a8db763aa7596"
+
+[[files]]
+file = "kubejs/client_scripts/preset.js"
+hash = "039b776981d54b11ceecefe2f4d2f3776c8a87b52b7c8235ce41446f19c0a4d6"
 
 [[files]]
 file = "kubejs/client_scripts/prizes.js"
@@ -15904,7 +16151,11 @@ hash = "533e710ac95d36099d76e283a533204ae68c05ebe30d41747f08a751864dc303"
 
 [[files]]
 file = "kubejs/client_scripts/tower.js"
-hash = "d4bc462f7a6697caafb06f97ff99b528e26ade5ab86fcc144c11501cb18e3ccc"
+hash = "3080cc8b1f027fb384e00f4e7ff85f9ff292baede7b34bc495ab65e5e802eda7"
+
+[[files]]
+file = "kubejs/client_scripts/village.js"
+hash = "b8f2ea098740cf83ad0797a9e340a02b2f89910d431e60cb17759b527548f74c"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -17584,7 +17835,7 @@ hash = "1c5a08c5b7b734ef9c87ed72c292533cac8d3435b51954fa6f077818084fb2cf"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/general.json"
-hash = "d20391fdc89df298ccd3bba78c4d930cff3c54e7a76b80cf040842f19fceb105"
+hash = "8a032a5ed3bd77a3f6e683ea1690e906b1204582a34978dc7dd807f69e1c27ef"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/pokemon.json"
@@ -17691,12 +17942,16 @@ file = "kubejs/server_scripts/pond.js"
 hash = "c275ebb7e5d2bd0d22740753eae42be3e83591407cb2030b7e65ce69be6b1559"
 
 [[files]]
+file = "kubejs/server_scripts/preset.js"
+hash = "c797ba79eb328e63a7818c21f9524198afafac2486c34d6331b33758858b3ed3"
+
+[[files]]
 file = "kubejs/server_scripts/prizes.js"
 hash = "6ac9881d2f79f126e3a9cfaad93cd686b2e27c0d5ccda8f290fdab4197023443"
 
 [[files]]
 file = "kubejs/server_scripts/quest_book.js"
-hash = "0f6a9b23935f1ed20d0b2e61a29d10f7b8411c951b57896efdff6a4564593f7f"
+hash = "db0d9bca2b75bec351da58bb1b9073e9f2d01c5e3cc55616988e4f3fca486377"
 
 [[files]]
 file = "kubejs/server_scripts/shipping_bin.js"
@@ -17715,12 +17970,20 @@ file = "kubejs/server_scripts/tower.js"
 hash = "d49b6174d4f68d2ccef6c3b2614d1499bc6c8b74b38ab8611ea08901309c1da6"
 
 [[files]]
+file = "kubejs/server_scripts/village.js"
+hash = "d91ad4e25ebf09eae5f92a2f8f8b63425003763fb4ecada0bfa5dba49f8e3d2c"
+
+[[files]]
 file = "kubejs/startup_scripts/animals.js"
 hash = "f9a683d2b63eb38b109879e64a0404e8503df3e3b76733e821f67efcb811e4b1"
 
 [[files]]
 file = "kubejs/startup_scripts/automation.js"
 hash = "14494dfb8c2d06f229303b74b4582045558ee62bef225f15434994d1a2ca4dc5"
+
+[[files]]
+file = "kubejs/startup_scripts/battle_chart.js"
+hash = "5231052946f2589fb781192a07e35b96fc15a08d6e13f0d8c3db85adad1e5047"
 
 [[files]]
 file = "kubejs/startup_scripts/books.js"
@@ -17804,11 +18067,15 @@ hash = "b74f0f1b9326b1b8021c7b3c8fd0d5e8e9dc833053a6a70ca635bce7a9580991"
 
 [[files]]
 file = "kubejs/startup_scripts/tower.js"
-hash = "e3c9ea268d8a618d641c7e6ed1087c24fcdf682fe3a19b4bfabc43682139f48d"
+hash = "cce88ab59d5b4d08aa0812a5d3908bf0fc6db513172578cc5f9c433b1a75c754"
 
 [[files]]
 file = "kubejs/startup_scripts/tower_data.js"
 hash = "e19419bb3ee2ad77f67cf665c73808c916eb967e23eda69b90c73ef32d723b34"
+
+[[files]]
+file = "kubejs/startup_scripts/village.js"
+hash = "34bc02a3d5d9d61978466026a63906dff6d6c8b74028880dffa9c0d8c37849c0"
 
 [[files]]
 file = "mods/additional-attributes.pw.toml"

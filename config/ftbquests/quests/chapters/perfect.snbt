@@ -7,7 +7,7 @@
 		id: "kubejs:valley_medal"
 	}
 	id: "3DA86C8BCFEB4860"
-	images: [ ]
+	images: [{ x: 0.0d, y: -1.2d, width: 4.0d, height: 1.0d, rotation: 0.0d, image: "kubejs:textures/gui/quest/title_perfect.png" }]
 	order_index: 7
 	quest_links: [ ]
 	quests: [{

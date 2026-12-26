@@ -1,0 +1,107 @@
+// 퀘스트창 꾸미기. 장마다 배경은 맨 아래 [장 번호] 에서 바꿔요
+[*]
+background: kubejs:textures/gui/quest/bg_field.png
+chapter_panel_background: part:kubejs:textures/gui/quest/side.png; pos=0,0,64,64; corner=8; texture_w=64; texture_h=64
+quest_view_background: part:kubejs:textures/gui/quest/page.png; pos=0,0,64,64; corner=8; texture_w=64; texture_h=64
+quest_view_title: #FFE0A0
+tasks_text_color: #9BE07A
+rewards_text_color: #FFC878
+widget_border: #7A4A28
+quest_completed_color: #FF5CB84A
+quest_started_color: #FFF0B040
+quest_not_started_color: #FFFFF0CC
+quest_locked_color: #FF9A8468
+dependency_line_texture: kubejs:textures/gui/quest/line.png
+dependency_line_completed_color: #4E9A3C
+dependency_line_uncompleted_color: #C08A5A36
+dependency_line_unavailable_color: #A08A6A4A
+
+// 1장. 시작하기
+[04419A67BF95302F]
+background: kubejs:textures/gui/quest/bg_field.png
+
+// 2장. 농사와 계절
+[72CB4F5CBDBEB00A]
+background: kubejs:textures/gui/quest/bg_field.png
+
+// 3장. 요리와 가공
+[1C79C6D6E5BFB356]
+background: kubejs:textures/gui/quest/bg_kitchen.png
+
+// 4장. 포켓몬
+[3881DCBBD3B16E97]
+background: kubejs:textures/gui/quest/bg_wild.png
+
+// 5장. 돈과 출하
+[12FD162559F0C729]
+background: kubejs:textures/gui/quest/bg_field.png
+
+// 6장. 목장
+[0E4CDAF604D267F3]
+background: kubejs:textures/gui/quest/bg_ranch.png
+
+// 7장. 와인 양조
+[1DBCFD4296131D70]
+background: kubejs:textures/gui/quest/bg_kitchen.png
+
+// 8장. Create 기초
+[132DDCE7377C61BE]
+background: kubejs:textures/gui/quest/bg_work.png
+
+// 9장. 장인 기계
+[2B33C9D01AB47084]
+background: kubejs:textures/gui/quest/bg_work.png
+
+// 10장. 물고기 연못
+[2C17924131427EF7]
+background: kubejs:textures/gui/quest/bg_ranch.png
+
+// 11장. 동물 친구
+[17367554DE40C5E1]
+background: kubejs:textures/gui/quest/bg_ranch.png
+
+// 12장. 해골 광산
+[4569302862940D6D]
+background: kubejs:textures/gui/quest/bg_mine.png
+dependency_line_uncompleted_color: #FFE8C090
+dependency_line_unavailable_color: #FFC8B4DC
+
+// 13장. 자동 기계
+[6616268AE2934F0C]
+background: kubejs:textures/gui/quest/bg_work.png
+
+// 14장. 체육관
+[4B7AC07FD120F64B]
+background: kubejs:textures/gui/quest/bg_gym.png
+
+// 식료품 저장실
+[137EB00F4C8CD0C8]
+background: kubejs:textures/gui/quest/bg_hall.png
+
+// 부엌
+[1D3467B4CD24621E]
+background: kubejs:textures/gui/quest/bg_hall.png
+
+// 와인 저장고
+[095D16AA440BCEE4]
+background: kubejs:textures/gui/quest/bg_hall.png
+
+// 목장
+[48B55C138C9202DE]
+background: kubejs:textures/gui/quest/bg_hall.png
+
+// 포켓몬 연구실
+[69599ABBAEE46280]
+background: kubejs:textures/gui/quest/bg_hall.png
+
+// 장인의 방
+[7D956271FC998317]
+background: kubejs:textures/gui/quest/bg_hall.png
+
+// 금고
+[4577BB4E1C0D591F]
+background: kubejs:textures/gui/quest/bg_hall.png
+
+// 완벽
+[3DA86C8BCFEB4860]
+background: kubejs:textures/gui/quest/bg_hall.png

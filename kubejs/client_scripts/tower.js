@@ -1,7 +1,7 @@
 // 배틀타워 접수대 창. 서버가 보낸 기록을 그리고, 누른 단추만 서버에 알려요 (규칙: startup_scripts/tower.js)
-const TW_W = 200, TW_H = 222
+const TW_W = 200, TW_H = 240, TW_TOP = 18 // 위쪽 칸(도전·순위) 높이
 const TW_C = { gold: 0xFFFFD682 | 0, trim: 0xFFCE9646 | 0, bg: 0xFF2C1E3E | 0, head: 0xFF3E2A56 | 0, dark: 0xFF1C122A | 0, row: 0xFF342448 | 0, on: 0xFF5C3E7C | 0, white: 0xFFF4ECDC | 0, gray: 0xFFA898BE | 0, green: 0xFF96E678 | 0 }
-let twS = null, twWin = null
+let twS = null, twWin = null, twTab = 0
 
 function twDraw(g, mx, my) {
   const F = Client.font, RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
@@ -22,6 +22,19 @@ function twDraw(g, mx, my) {
   box(0, 0, TW_W, TW_H, TW_C.trim, TW_C.dark); box(2, 2, TW_W - 4, TW_H - 4, TW_C.bg); box(2, 2, TW_W - 4, 14, TW_C.head); box(2, 16, TW_W - 4, 1, TW_C.trim)
   let top = `최고 ${d.best}명 · 완주 ${d.clears}번`
   txt(8, 5, '배틀타워', TW_C.gold); txt(TW_W - 7 - wd(top), 5, top, TW_C.gray)
+  ;['도전', '순위'].forEach((t, i) => { let x = 5 + i * 96, on = twTab == i; box(x, 18, 94, 16, on ? TW_C.on : hit(x, 18, 94, 16) ? TW_C.row : TW_C.dark, on ? TW_C.gold : TW_C.trim); txt(x + 47 - Math.floor(wd(t) / 2), 22, t, on ? TW_C.gold : TW_C.gray) })
+  Y += TW_TOP
+  if (twTab == 1) {
+    let rt = (x, y, t, c) => txt(x - wd(t), y, t, c)
+    txt(9, 22, '순위', TW_C.gray); txt(38, 22, '이름', TW_C.gray); rt(132, 22, '최고', TW_C.gray); rt(191, 22, '완주', TW_C.gray)
+    d.rank.forEach((r, i) => {
+      let y = 33 + 21 * i, me = r[4] == '1', col = [TW_C.gold, 0xFFD6DAE2 | 0, 0xFFD69668 | 0][r[0] - 1] || TW_C.gray
+      box(5, y, TW_W - 10, 19, me ? TW_C.on : TW_C.row, me ? TW_C.gold : 0)
+      txt(17 - Math.floor(wd(r[0]) / 2), y + 6, r[0], col); txt(38, y + 6, F['plainSubstrByWidth(java.lang.String,int)'](r[1], 74), me ? TW_C.gold : TW_C.white); rt(132, y + 6, r[2] + '명', r[2] == ks.length ? TW_C.green : TW_C.white); rt(191, y + 6, r[3] + '번', TW_C.white)
+    })
+    if (!d.rank.length) txt(TW_W / 2 - Math.floor(wd('아직 기록이 없어요') / 2), 68, '아직 기록이 없어요', TW_C.gray)
+    box(5, 123, TW_W - 10, 51, TW_C.dark, TW_C.trim); txt(11, 129, '완주가 많은 사람이 위예요.', TW_C.white); txt(11, 143, '완주가 같으면 최고 기록으로 정해요.', TW_C.gray); txt(11, 157, '접속 안 한 친구의 기록도 남아요.', TW_C.gray)
+  } else {
   // 층: 꼭대기가 맨 위
   global.CV_TW.floors.slice().reverse().forEach((f, i) => {
     let y = 18 + 18 * i, now = f.ks.indexOf(cur) >= 0, done = ks.indexOf(f.ks[f.ks.length - 1]) < d.n, got = d.got.indexOf(String(f.n)) >= 0
@@ -47,6 +60,7 @@ function twDraw(g, mx, my) {
   box(8, 167, TW_W - 16, 22, TW_C.row)
   txt(12, 169, next == 1 ? '처음 완주하면' : `${next}번째 완주하면`, TW_C.white); txt(12, 179, `지금은 ${c}번 했어요`, TW_C.gray)
   global.twMore(next).forEach((r, i, l) => item(r, TW_W - 11 - 18 * (l.length - i), 170, false))
+  }
   // 단추
   twButtons().forEach((b) => { let h = hit(b.x, 196, b.w, 20); box(b.x, 196, b.w, 20, h ? b.hot : b.c, b.line); txt(b.x + Math.floor((b.w - wd(b.t)) / 2), 202, b.t, TW_C.white); if (h && b.a == 'quit') tip = [Text.of('지금까지 이긴 기록을 지우고'), Text.of('다음에 웅부터 다시 해요.')] })
   if (tip) g['renderComponentTooltip(net.minecraft.client.gui.Font,java.util.List,int,int)'](F, tip, mx, my)
@@ -57,6 +71,9 @@ const twButtons = () => {
 }
 function twClick(mx, my) {
   let X = Math.floor((Client.window.guiScaledWidth - TW_W) / 2), Y = Math.floor((Client.window.guiScaledHeight - TW_H) / 2)
+  let tab = my >= Y + 18 && my < Y + 34 ? [0, 1].find((i) => mx >= X + 5 + i * 96 && mx < X + 99 + i * 96) : undefined
+  if (tab !== undefined) { twTab = tab; Client.player.playSound('ui.button.click', 0.4, 1); return true }
+  Y += TW_TOP
   let b = twButtons().find((q) => mx >= X + q.x && mx < X + q.x + q.w && my >= Y + 196 && my < Y + 216)
   if (!b) return false
   Client.player.playSound('ui.button.click', 0.4, 1)
@@ -66,7 +83,8 @@ function twClick(mx, my) {
 }
 NetworkEvents.dataReceived('cv_tower', (event) => {
   let d = event.data
-  twS = { n: d.getInt('n'), on: d.getInt('on'), best: d.getInt('best'), clears: d.getInt('clears'), got: String(d.getString('got')).split(',') }
+  twTab = 0
+  twS = { rank: String(d.getString('rank')).split(',').filter((r) => r).map((r) => r.split('|')), n: d.getInt('n'), on: d.getInt('on'), best: d.getInt('best'), clears: d.getInt('clears'), got: String(d.getString('got')).split(',') }
   twWin = new JavaAdapter(Java.loadClass('net.minecraft.client.gui.screens.Screen'), {
     render: (g, mx, my, t) => twDraw(g, mx, my),
     mouseClicked: (mx, my, b) => b == 0 && twClick(mx, my),

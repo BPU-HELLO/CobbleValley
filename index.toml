@@ -10200,7 +10200,7 @@ preserve = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "74e46e25f633bbca68d799c108650374911a89bcbc8dac6a4d7ed68c3b640122"
+hash = "a044ee5e6d41b02f98f6a6eff642361b2c3db9b7232ed1cfb3c008c0f46014c8"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -11806,6 +11806,10 @@ file = "kubejs/assets/cvlook/optifine/cem/leader9.jem"
 hash = "d19c758b49bccc2285d03ce7542fc15f8a5531cb076beba3de86d52efa9a73f9"
 
 [[files]]
+file = "kubejs/assets/dialog/textures/dialog_background/background.png"
+hash = "def1eeef37fe845939ab47dc306b2b2d07f5d27479691150501bf2bf5ec54bd3"
+
+[[files]]
 file = "kubejs/assets/dialog/textures/portraits/cv_book.png"
 hash = "49e8f30765d5a2eb51ae0f564eeb3a940bbbc2bf57d3276cbfad29b19cf9907d"
 
@@ -12995,7 +12999,7 @@ hash = "1c7f23ab3433fbacd5cd30eda7cf59ce4d1c6b543eeac4ecded359798c5d43b7"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/gui/help/ask.png"
-hash = "04cf2e1970d09b21471f8fb41b5ba51dda5fda26945300e1e6a4875a68be8ac9"
+hash = "3e1a6843414adb37992d389cfa9941fafdb7474b5a911b446f8e0c147f7602c7"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/gui/help/bin.png"
@@ -13007,7 +13011,7 @@ hash = "d7a8347c9b3f3b814a0c2d79604c71a68a3d486296eceff2c827d75a2e4d42d8"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/gui/help/chart.png"
-hash = "fcbb54a3950a6234354bb4e0d55bb3c52338888c1c0d643b798c27701db25a4b"
+hash = "a8c112dcfd1af73111a2893a06bb48a606675c2e2ebb7f8bbb56ce76f01637ca"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/gui/help/farm.png"
@@ -13039,7 +13043,7 @@ hash = "d47e40d749e744f3270ac369548a7e69121025a85e2f1bd4593d39cd6fb82e86"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/gui/help/preset.png"
-hash = "5439dc62f3bc9876047379425546f4b401ac0f697ebdbec909cfb0ad8bc53abf"
+hash = "ee0368ff31004041646f6d860d938c0accd8d25da2da33946d245fafcdbf5bde"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/gui/help/quest.png"
@@ -13071,7 +13075,7 @@ hash = "5bd3b87b614701013765555f2da511f46b20644452e14caa618748ee9b28649c"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/gui/help/towerwin.png"
-hash = "8a9dcac5ce93538a28d8469bfaa00bd00d6299269f1fa2b8f8466c2cdaf9cc7b"
+hash = "be34d8122c303a6355f7c7d66c2e91b12ab3e855f72adf39b9ff5c0957de8860"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/gui/help/trough.png"
@@ -16103,7 +16107,7 @@ hash = "7c40f9fa27cab142c65c2226fcad663cc657fcd5f79931ec53b482280edeac1e"
 
 [[files]]
 file = "kubejs/client_scripts/battle_chart.js"
-hash = "8e323265ed36c683d281c95f1ce27dec98630150478af692e8a9c9be11959734"
+hash = "9a39a32255931ecef0fa74e85087d5d755fcf77fa987a1dd4313df23589c7391"
 
 [[files]]
 file = "kubejs/client_scripts/books.js"
@@ -16151,11 +16155,11 @@ hash = "533e710ac95d36099d76e283a533204ae68c05ebe30d41747f08a751864dc303"
 
 [[files]]
 file = "kubejs/client_scripts/tower.js"
-hash = "3080cc8b1f027fb384e00f4e7ff85f9ff292baede7b34bc495ab65e5e802eda7"
+hash = "98c10e7f9dd60f9fd3822e97a3777e8a1c72b25414e66bfa2d73baeee4ddb24e"
 
 [[files]]
 file = "kubejs/client_scripts/village.js"
-hash = "b8f2ea098740cf83ad0797a9e340a02b2f89910d431e60cb17759b527548f74c"
+hash = "da08420530e8d04989a5b762f945e837d9bbe90ee10793cf6ff66520c8623cde"
 
 [[files]]
 file = "kubejs/config/client.json"

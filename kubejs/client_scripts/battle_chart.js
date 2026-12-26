@@ -2,7 +2,8 @@
 // shortcut: 특성과 테라스탈은 계산하지 않고, 여러 마리가 나오면 첫째만 보여요
 const CH_KO = { normal: '노말', fire: '불꽃', water: '물', grass: '풀', electric: '전기', ice: '얼음', fighting: '격투', poison: '독', ground: '땅', flying: '비행', psychic: '에스퍼', bug: '벌레', rock: '바위', ghost: '고스트', dragon: '드래곤', dark: '악', steel: '강철', fairy: '페어리' }
 const CH_KEYS = Object.keys(CH_KO) // types.png 의 순서와 같아요
-const CV_C = { gold: 0xFFFFD682 | 0, trim: 0xFFCE9646 | 0, bg: 0xFF2C1E3E | 0, head: 0xFF3E2A56 | 0, dark: 0xFF1C122A | 0, row: 0xFF342448 | 0, on: 0xFF5C3E7C | 0, white: 0xFFF4ECDC | 0, gray: 0xFFA898BE | 0, green: 0xFF96E678 | 0, red: 0xFFF07878 | 0 }
+// 창 색: 나무판. 배틀타워와 게시판도 이 색을 써요
+const CV_C = { gold: 0xFFFFDC8A | 0, trim: 0xFFE0A050 | 0, bg: 0xFF6B4527 | 0, head: 0xFF85562F | 0, dark: 0xFF2E1B0E | 0, row: 0xFF5A381F | 0, on: 0xFF7E5028 | 0, white: 0xFFFFF4DC | 0, gray: 0xFFD8BC94 | 0, green: 0xFFB4F08C | 0, red: 0xFFFF9C8C | 0 }
 let chOn = false, chItems = {}
 
 // 새 창들이 같이 쓰는 그리기 도구 (상성표, 파티 프리셋, 도움말)

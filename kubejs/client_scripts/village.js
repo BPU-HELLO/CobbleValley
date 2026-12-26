@@ -1,6 +1,6 @@
 // 마을 게시판 창. 서버가 보낸 부탁을 그리고, 누른 줄만 서버에 알려요 (규칙: server_scripts/village.js)
 const VB_W = 236, VB_H = 206, VB_X = 182, VB_BW = 44
-const VB_C = { trim: 0xFFB07C48 | 0, bg: 0xFF3E2A1C | 0, head: 0xFF543A26 | 0, dark: 0xFF1C122A | 0, paper: 0xFFF0E2C4 | 0, old: 0xFFD6C29C | 0, ink: 0xFF463020 | 0, ink2: 0xFF806246 | 0, red: 0xFFC8414F | 0, off: 0xFFA8947C | 0, gold: 0xFFFFD682 | 0, white: 0xFFF4ECDC | 0, gray: 0xFFA898BE | 0, green: 0xFF3C7832 | 0 }
+const VB_C = { trim: 0xFFB07C48 | 0, bg: 0xFF3E2A1C | 0, head: 0xFF543A26 | 0, dark: 0xFF2E1B0E | 0, paper: 0xFFF0E2C4 | 0, old: 0xFFD6C29C | 0, ink: 0xFF463020 | 0, ink2: 0xFF806246 | 0, red: 0xFFC8414F | 0, off: 0xFFA8947C | 0, gold: 0xFFFFD682 | 0, white: 0xFFF4ECDC | 0, gray: 0xFFD8BC94 | 0, green: 0xFF3C7832 | 0 }
 const VB_HEART = [[1, 2, 4, 5], [0, 1, 2, 3, 4, 5, 6], [0, 1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5], [2, 3, 4], [3]]
 let vbL = null, vbWin = null
 const vbOk = (q) => q.n ? q.have >= q.n : q.have > 0

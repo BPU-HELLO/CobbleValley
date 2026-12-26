@@ -10,7 +10,7 @@
 	imprint_step_distance = 0.15
 	#Use render-model snapshots to place stamps from the visible entity shape.
 	#When disabled, bounding-box contact is used instead.
-	imprint_model_contact = true
+	imprint_model_contact = false
 	#What to do when model-contact cannot produce a usable contact shape.
 	#SKIP = skip this entity's imprint tick.
 	#BOUNDING_BOX = use the entity bounding box for this stamp.

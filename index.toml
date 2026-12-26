@@ -718,7 +718,7 @@ hash = "25baba4e198fbefd6656a38dcf0cdc3e7ccef211221b4f5218d22a778d1853fa"
 
 [[files]]
 file = "config/defaultoptions/extra/config/softimprints/softimprints-client.toml"
-hash = "4ffd9d6d8beb93af14f60f49fc1601014c4b997c4404c820eedb0cd3885c6212"
+hash = "a3a1ecde27d7618381669c7b4e92554e0a2bf8778d260077e8ddffbdfff02d30"
 
 [[files]]
 file = "config/defaultoptions/extra/config/tipsmod.json"
@@ -11371,8 +11371,7 @@ preserve = true
 
 [[files]]
 file = "config/softimprints/softimprints-client.toml"
-hash = "4ffd9d6d8beb93af14f60f49fc1601014c4b997c4404c820eedb0cd3885c6212"
-preserve = true
+hash = "a3a1ecde27d7618381669c7b4e92554e0a2bf8778d260077e8ddffbdfff02d30"
 
 [[files]]
 file = "config/sophisticatedbackpacks-common.toml"
@@ -17968,7 +17967,7 @@ hash = "6ac9881d2f79f126e3a9cfaad93cd686b2e27c0d5ccda8f290fdab4197023443"
 
 [[files]]
 file = "kubejs/server_scripts/quest_book.js"
-hash = "db0d9bca2b75bec351da58bb1b9073e9f2d01c5e3cc55616988e4f3fca486377"
+hash = "4a8201f3731226ecf9af6910dedaa5cb44f9906f8bdf74b74b37e3348e789e3d"
 
 [[files]]
 file = "kubejs/server_scripts/shipping_bin.js"
@@ -19078,11 +19077,6 @@ metafile = true
 [[files]]
 file = "mods/small-ships.pw.toml"
 hash = "921d02a072ec9644b1557eece1a090f0be59fae479e652b1ba9c5cd16afba8f7"
-metafile = true
-
-[[files]]
-file = "mods/smoothplayeranimations.pw.toml"
-hash = "f45ea4ec9c5cfabc8757c8e00f85537dbc27d67f0a83d2e62879b9453e262e7d"
 metafile = true
 
 [[files]]

@@ -18144,6 +18144,11 @@ hash = "d6c17b9756d8b9491b1813a3a999f78918e268809f904e4739719a7eed82719b"
 metafile = true
 
 [[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "3434f9ec77694349b7b83e79ef179be25c8eeae83049a75d154098edb5a19889"
+metafile = true
+
+[[files]]
 file = "mods/atmospheric.pw.toml"
 hash = "8322f6d2664b8824ea583c9cab03c386b1a4b76b0a5793c12a0876a3669063db"
 metafile = true

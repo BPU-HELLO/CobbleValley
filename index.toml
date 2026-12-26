@@ -9874,7 +9874,7 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "dd6a5935350a7e8c05d298605cd0c2460513fc1ceddc34fc26f3737d64669c26"
+hash = "1731a75fdbbbfdd356ba5b9298b76c05bdf3f0a71fa2b622badadb5c9c26aea2"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -10964,6 +10964,11 @@ preserve = true
 [[files]]
 file = "config/konkrete/locals/pt_br.local"
 hash = "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c"
+preserve = true
+
+[[files]]
+file = "config/koreanpatch.json5"
+hash = "0b9f2cbe0343ff078bc1966257f6e30d5ef1a13b77e1ef4e19762d1dd4671dcc"
 preserve = true
 
 [[files]]

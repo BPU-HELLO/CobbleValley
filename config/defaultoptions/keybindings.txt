@@ -140,7 +140,7 @@ key_key.createrailwaysnavigator.route_overlay_options:key.keyboard.r:ALT
 key_key.golemoverhaul.netherite_golem_summon:key.keyboard.g:CONTROL
 key_simplemagnets.keys.toggle:key.keyboard.h:ALT
 key_desc.seasonhud.keybind.options:key.keyboard.unknown:
-key_treechop.key.open_settings_overlay:key.keyboard.n:ALT
+key_treechop.key.open_settings_overlay:key.keyboard.unknown:
 key_quark.keybind.lock_rotation:key.keyboard.k:ALT
 key_quark.keybind.change_hotbar:key.keyboard.x:
 key_key.curios.open.desc:key.keyboard.g:ALT

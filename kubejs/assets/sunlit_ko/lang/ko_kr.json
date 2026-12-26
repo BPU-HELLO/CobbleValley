@@ -8594,7 +8594,7 @@
  "gui.search_box": "검색...",
  "gui.server_forced": "서버 강제됨: %s",
  "gui.settings": "설정",
- "gui.society_trading.shop_selector.title": "상점",
+ "gui.society_trading.shop_selector.title": "도면집",
  "gui.sophisticatedcore.label.no_search_results": "검색 결과 없음",
  "gui.sophisticatedcore.settings.buttons.export_template": "%s을 입력하여 설정 내보내기",
  "gui.sophisticatedcore.settings.buttons.export_template.additional_info": "snbt 파일로 데이터팩을 생성합니다",

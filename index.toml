@@ -10200,7 +10200,7 @@ preserve = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "53997dc6bfe552fb96d735005149dbb6693bff411becac0190e3c6fde3f1871e"
+hash = "41cebada7dd57b01adcd4416a20f94cb17b8839b6f8471c22dd68f24ce051616"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -11815,7 +11815,7 @@ hash = "49e8f30765d5a2eb51ae0f564eeb3a940bbbc2bf57d3276cbfad29b19cf9907d"
 
 [[files]]
 file = "kubejs/assets/dialog/textures/portraits/cv_carpenter.png"
-hash = "ea673f55230801204fbaaa9d6037fe2675bdcb5ab9ee01804ad1ac9ed92f0705"
+hash = "321f743d2d31b577a03fc89c63f43da654abc224021dc29efd3f9a7eea82ee36"
 
 [[files]]
 file = "kubejs/assets/dialog/textures/portraits/cv_general.png"
@@ -11887,7 +11887,7 @@ hash = "67313a89d0fc76805a87fad6b3507c8e3a7494fb275a36abdab60c478066018c"
 
 [[files]]
 file = "kubejs/assets/easy_npc/textures/entity/humanoid/security_01.png"
-hash = "4cdb335f5162ba6dad3863ad01a0c578e39d7d071ab04158ed1529f38b7ca05a"
+hash = "a44d3d2549fae299520c75f7217224a66624616e87ffdfc2969848989ccbccc1"
 
 [[files]]
 file = "kubejs/assets/easy_npc/textures/entity/humanoid_slim/mage_01.png"
@@ -12091,11 +12091,11 @@ hash = "d5de1c84a6a8876e11d2d8d637fa221fc85fff5b33f1afde1cfd7c3bcb5b9758"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "6fa94006d8fc434ab18e497b1a1f955ce333e9be9ecd0ea434f8baab4bb4d458"
+hash = "1d86c2dc507517607d6b1f8e066eb115008fd8291d0d3aa0f9f328571775680c"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/ko_kr.json"
-hash = "59e5bd37c6a9d0b5c97184060152fb64442c21a3ab746bf64d623b4d7205ad2e"
+hash = "78209300d33456e577cd67b41e8fe0ef11430506a803247f9481f1a7174ebbd5"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/blackstone_boulder.json"
@@ -12576,6 +12576,10 @@ hash = "e16c182c0c82d93d7db6be8c291f3181d68fa0965cae196ab81e4a1d20da2f2b"
 [[files]]
 file = "kubejs/assets/kubejs/models/item/tapper.json"
 hash = "756a217d0c3867470e8d9c267a6e5c58868597013bd39bff19e251bc4fe2b1f7"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/toby_hat.json"
+hash = "68a3e77d7da6866cfc76ee0876f437cbc4f2ea626982002eedb4491ed6d056da"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/tower_desk.json"
@@ -15918,6 +15922,10 @@ file = "kubejs/assets/kubejs/textures/item/title_tower.png"
 hash = "a8efd9885a3ef6e38d080de332fb8e78dfc0182b53af5d17c817028c03ff487b"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/toby_hat.png"
+hash = "122ae596e862b58954f70272054144ef4c940a3e3bfd02fc5aebbde03008a26a"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/trail_heart.png"
 hash = "cd1f5505d3687d007f34f849c1096d6ab77014e585e143ba858a600b42c45999"
 
@@ -16067,7 +16075,7 @@ hash = "6802156b8d81cc40b519f588161fa8fd4b10bd45c0dc30f4f998bc0dee56bcac"
 
 [[files]]
 file = "kubejs/assets/sunlit_ko/lang/ko_kr.json"
-hash = "757f0ce04791456441007698db88ff947c2c47a2f6e891b172e08c03a885ca8c"
+hash = "95b79d4c3ba4815482fd1fb8fe7f59c031ae8725a7c973af094377af0d46614f"
 
 [[files]]
 file = "kubejs/assets/trashslot/lang/ko_kr.json"
@@ -17803,39 +17811,39 @@ hash = "22627ad7d51423810c049325b49923c577e119dbd404a7b057db505e77c15dce"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/cv_house_barn.json"
-hash = "18cb0eb04d55987f9e4bcd8d5957177605c5859a63e7800de3ba5714e2aa90c6"
+hash = "e755b84bf8e99005f358b7a4dd2ee0ab87c261732e875980a71f7ceb8d4b4db9"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/cv_house_coop.json"
-hash = "064533476e622ed73f633ad237708bef4364d93e55cd97999a969c2db89b9101"
+hash = "a117bc745cbe62c9f27b1bc30666b91b9499618ad31cd0b1e124e3fcccc5ff81"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/cv_house_deluxe_barn.json"
-hash = "2db8fcfb4c87b3f19de6e6effe7cc531b6b503a9b5d27202d6f56d1749236c81"
+hash = "d130a104c8117c69e3f374009b2906351ee2882ca3980021fc12c8d3e499cb4e"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/cv_house_greenhouse.json"
-hash = "84831eddca495ccfddd75847811c18979479f2fa0ac5fcc038a2683c79f4d820"
+hash = "3c7255542d11eb5af5f39946af2890d5abd1d01e6fc4bc7e373f85ce8a5636fe"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/cv_house_gym.json"
-hash = "9921edb175077b847f71e9d1f1780968f13bc3d5049af54814cf152a117e9f96"
+hash = "2eb6b87370b57aa5efd985f2ed477773903f3ff9e8320c50df0067b753c868b1"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/cv_house_home.json"
-hash = "0bcdc419062d01c10046362ae0187d5d31ba9a62b94093ac491b6163d13000d7"
+hash = "70844a46881b6bbe3b062d8ea7c74310866f0c384226d677af625070e93763ef"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/cv_house_large_shed.json"
-hash = "1b947c4d8c5e737d26218ce7bbc78c65c17f323d818446aba5adc14b9b01036e"
+hash = "685e0d414f31d24ce5386911b6612ce3a4efc8a521cd539798549ab00aec226a"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/cv_house_shed.json"
-hash = "323cbfb8b06675f6e6ae1b4b9c045a419577d928d17d7ff4d682ac572efc5a97"
+hash = "f9bcb78906153077dee561b5f1cbbd9ea7f828685d08eacd26202d2e8082977b"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/cv_house_town.json"
-hash = "1c5a08c5b7b734ef9c87ed72c292533cac8d3435b51954fa6f077818084fb2cf"
+hash = "8cc5935fd3822fcf4c01c63d5f3a5f772bdda71bd096c83ad4d4ee4c65e889e7"
 
 [[files]]
 file = "kubejs/data/society_trading/shops/general.json"
@@ -17935,7 +17943,7 @@ hash = "1978a6d23636286c13ae17b95029b618204926a7f11d651d8f179f7b731fc97e"
 
 [[files]]
 file = "kubejs/server_scripts/merchants.js"
-hash = "9a802f4be8b12ad478c0f47539162918cac2d93e107a6a4d0b982fa802ed7d29"
+hash = "5aab2d918ee0bb8449851efca81ced2ff88803426ba81f90a5e20a56419f1b8f"
 
 [[files]]
 file = "kubejs/server_scripts/peaceful_surface.js"
@@ -18023,7 +18031,7 @@ hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
 file = "kubejs/startup_scripts/merchants.js"
-hash = "1b76408ce684ed800b9118f4c33c9bc18a75c3a1e2d260a56d01d51fc9ca5890"
+hash = "6a30fee02479adeda16327045e945d4e5cfd6d665bc6a65ca7de8aeacf706f2d"
 
 [[files]]
 file = "kubejs/startup_scripts/mine_bonus.js"

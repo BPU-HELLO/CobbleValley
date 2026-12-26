@@ -5,7 +5,7 @@ const MC_SHOPS = {
   seed: { name: '씨앗 상인 마일로', skin: 'FARMER_01', type: 'humanoid' },
   general: { name: '잡화 상인 행크', skin: 'KNIGHT_01', type: 'humanoid' },
   book: { name: '책 상인 셀린', skin: 'KNIGHT_02', type: 'humanoid', hat: 'kubejs:celine_hat' }, // 그림: assets/easy_npc (gen_skins)
-  carpenter: { name: '목수 상인 토비', skin: 'SECURITY_01', type: 'humanoid', selector: 'cv_carpenter' } // 도면 종류가 많아서 고르는 창부터 열어요
+  carpenter: { name: '목수 상인 토비', skin: 'SECURITY_01', type: 'humanoid', hat: 'kubejs:toby_hat', selector: 'cv_carpenter' } // 도면 종류가 많아서 고르는 창부터 열어요
 }
 const MC_KEYS = Object.keys(MC_SHOPS)
 const MC_HOMES = MC_KEYS.map((k) => `kubejs:merchant_home_${k}`)

@@ -34,3 +34,23 @@ function cvQMach(pl, id) {
   if (n >= 5) cvQ(pl, 'cv_m5')
   if (n >= 12) cvQ(pl, 'cv_m12')
 }
+
+// 나무만 다른 물건도 퀘스트에서 인정해요 (단풍나무 상자 등). 5초마다 가방을 봐요
+const CV_SAME = {
+  'minecraft:chest': (q) => q.hasTag('c:chests/wooden'),
+  'vinery:oak_wine_rack_small': (q) => String(q.id).startsWith('vinery:') && String(q.id).endsWith('_wine_rack_small')
+}
+const CV_FTBQ = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile'), CV_TEAM = Java.loadClass('dev.ftb.mods.ftbquests.quest.TeamData')
+// 스타팅은 한 번만 고를 수 있어서, 퀘스트가 열리기 전에 골랐어도 인정해요 ('첫 포켓몬 받기'의 할 일 번호)
+const CV_STARTER = '49A148BCFA119F3D', CV_MON = Java.loadClass('com.cobblemon.mod.common.Cobblemon').INSTANCE
+PlayerEvents.tick((event) => {
+  let pl = event.player, f = CV_FTBQ.INSTANCE
+  if (pl.tickCount % 100 || !f || pl.isFake()) return
+  let data = CV_TEAM.get(pl)
+  let has = (ok) => { for (let i = 0; i < 36; i++) { let q = pl.inventory.getItem(i); if (!q.isEmpty() && ok(q)) return true } return false }
+  f.getAllTasks().forEach((t) => {
+    let st = String(t.getCodeString()) == CV_STARTER, ok = !st && t.getItemStack && CV_SAME[String(t.getItemStack().id)]
+    if (!(st || ok) || data.isCompleted(t) || !data.canStartTasks(t.getQuest())) return
+    if (st ? CV_MON.getPlayerDataManager()['getGenericData(java.util.UUID)'](pl.uuid).getStarterSelected() : has(ok)) data.setProgress(t, t.getMaxProgress())
+  })
+})

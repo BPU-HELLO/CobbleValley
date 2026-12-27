@@ -9926,6 +9926,11 @@ hash = "ee4c4f849b571ddce8328359c809d74fe83b341607a10be55d0faa3fb90289b4"
 preserve = true
 
 [[files]]
+file = "config/dreamdisplays/config.yml"
+hash = "31a1ba046a1c92b69ec31ec3a643c2c08e058c5d7ee759ec941171d8f3f4ac8a"
+preserve = true
+
+[[files]]
 file = "config/dungeonconfig/dungeonconfig.json5"
 hash = "ef7bed1f286e6040a4d2c5fc5b5e21ae938986375a9e89fe47b90ba5cd230796"
 
@@ -17967,7 +17972,7 @@ hash = "6ac9881d2f79f126e3a9cfaad93cd686b2e27c0d5ccda8f290fdab4197023443"
 
 [[files]]
 file = "kubejs/server_scripts/quest_book.js"
-hash = "4a8201f3731226ecf9af6910dedaa5cb44f9906f8bdf74b74b37e3348e789e3d"
+hash = "fa85b453026e9f87b3e7fd289da61dc49b5941a492c1f49f96062bc8a6bff02b"
 
 [[files]]
 file = "kubejs/server_scripts/shipping_bin.js"
@@ -18472,6 +18477,11 @@ metafile = true
 [[files]]
 file = "mods/dramatic-doors.pw.toml"
 hash = "7b9204de0626ccbcb91201c16427cf5bc70e5990e35fe553d4709794f3b21776"
+metafile = true
+
+[[files]]
+file = "mods/dreamdisplays.pw.toml"
+hash = "6881d911f4f10e3399472b4f88278f6131beccb8e598b55a356a2385cc6ad57a"
 metafile = true
 
 [[files]]
